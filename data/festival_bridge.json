@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T08:03",
+ "generatedAt": "2026-11-29T07:07",
  "stats": {
   "en": {
    "total": 268,
@@ -44,7 +44,7 @@
    "pending": 0,
    "tbc": 3,
    "est": 1,
-   "redated": 0,
+   "redated": 3,
    "restored": 0,
    "review": 0,
    "removed": 0
@@ -1575,6 +1575,7 @@
     "ko": "추억의충장축제",
     "kv": "confirmed",
     "signals": [
+     "img",
      "tel",
      "geo",
      "date"
