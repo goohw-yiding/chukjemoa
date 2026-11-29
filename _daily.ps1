@@ -1,4 +1,4 @@
-# chukjemoa daily refresh - re-fetch last-7-day search trend, re-rank, deploy.
+﻿# chukjemoa daily refresh - re-fetch last-7-day search trend, re-rank, deploy.
 # Asked for by 2026-09-10: rankings must adjust every day.
 # Run: powershell -NoProfile -ExecutionPolicy Bypass -File C:\dev\chukjemoa\_daily.ps1
 # NOTE: keep this file ASCII-only. Windows PowerShell 5.1 mis-parses non-BOM UTF-8 Korean.
@@ -148,7 +148,22 @@ $changed = @(& git status --porcelain).Count
 if ($changed -eq 0) { W "5) no changes - skip deploy"; W "===== END ====="; exit 0 }
 W "5) deploy ($changed changed)"
 & git add -A
+$head0 = (& git rev-parse HEAD)
 & git commit -F C:\dev\chukjemoa\_daily_msg.txt --quiet
-& git push --quiet 2>&1 | Out-Null
+# 2026-11-29: commit guard can reject (e.g. a still-open festival page dropped from source data). The old script
+#   went silent and left ~1,800 staged files that blocked other tasks for a day. Now: let the guard repair what it
+#   safely can (restore those files from HEAD), retry once; if still blocked, unstage and leave a report.
+if ((& git rev-parse HEAD) -eq $head0) {
+  W "   commit blocked by guard - trying guard --fix"
+  & node _commit_guard.js --fix 2>&1 | ForEach-Object { W "   $_" }
+  if ($LASTEXITCODE -eq 0) { & git commit -F C:\dev\chukjemoa\_daily_msg.txt --quiet }
+}
+if ((& git rev-parse HEAD) -eq $head0) {
+  W "   !! still blocked - unstaged, nothing deployed (see C:\dev\_reports\commit_guard.log)"
+  & git reset -q
+  [System.IO.File]::AppendAllText("C:\dev\_reports\daily_blocked_$(Get-Date -Format yyyy-MM-dd).md", "매일 빌드 커밋이 관문에 막혀 자동수리도 못 함 - commit_guard.log 참고`r`n", [System.Text.Encoding]::UTF8)
+} else {
+  & git push --quiet 2>&1 | Out-Null
+}
 W "   $(& git log --oneline -1)"
 W "===== END ====="
