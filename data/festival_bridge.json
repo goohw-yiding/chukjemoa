@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-11-30T07:10",
+ "generatedAt": "2026-11-30T09:44",
  "stats": {
   "en": {
-   "total": 268,
+   "total": 269,
    "linked": 47,
    "confirmed": 41,
    "pending": 0,
    "tbc": 4,
    "est": 2,
-   "redated": 0,
+   "redated": 4,
    "restored": 0,
    "review": 0,
    "removed": 0
   },
   "ja": {
-   "total": 203,
+   "total": 204,
    "linked": 42,
    "confirmed": 38,
    "pending": 0,
    "tbc": 3,
    "est": 1,
-   "redated": 0,
+   "redated": 2,
    "restored": 0,
    "review": 1,
    "removed": 0
@@ -32,7 +32,7 @@
    "pending": 0,
    "tbc": 2,
    "est": 1,
-   "redated": 0,
+   "redated": 3,
    "restored": 0,
    "review": 0,
    "removed": 0
