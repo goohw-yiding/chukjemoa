@@ -18,7 +18,7 @@
 //   31일은 끝자리 1로 계산되지만 «31일에는 장이 안 선다»는 곳이 있다는 말이 있어(공식 근거는 못 찾음, 12/1)
 //   그날 일정 제목에 «열리는지 확인»을 붙인다. GA4: jangteo_ics_download { scope: market | city }.
 //
-// 홈 화면에 추가 띠 — 오일장 페이지 두 번째 방문부터, 닫으면 30일 동안 안 보인다(localStorage, 실패해도 무시).
+// 홈 화면에 추가 띠 — 오일장 페이지 두 번째 방문부터, 들어오고 12초 뒤에, 닫으면 30일 동안 안 보인다(localStorage, 실패해도 무시).
 const fs = require('fs'), path = require('path');
 
 function loadExceptions(ROOT, TODAY) {
@@ -63,7 +63,7 @@ if(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)return;
 var ios=/iphone|ipad|ipod/i.test(navigator.userAgent),dp=null;
 var b=document.createElement('div');b.id='jtc-a2hs';
 b.innerHTML='<button class="x" aria-label="닫기">×</button>📲 <b>홈 화면에 추가</b>해 두면 다음엔 검색 없이 바로 오늘 서는 장을 볼 수 있어요.'+(ios?'<br><span style="color:#d1d5db">사파리 아래 공유 버튼 → «홈 화면에 추가»</span>':'<br><span class="hw" style="color:#d1d5db">브라우저 메뉴(⋮) → «홈 화면에 추가»</span>');
-document.body.appendChild(b);
+setTimeout(function(){document.body.appendChild(b)},12000);   // 첫 화면의 «내 위치» 버튼을 가리지 않게 12초 뒤에
 b.querySelector('.x').onclick=function(){ls.setItem(D,Date.now());b.remove();try{window.cjmTrack&&cjmTrack('jangteo_a2hs',{act:'close'})}catch(e){}};
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;var g=document.createElement('button');g.className='go';g.textContent='홈 화면에 추가';g.onclick=function(){dp.prompt();try{window.cjmTrack&&cjmTrack('jangteo_a2hs',{act:'prompt'})}catch(e){}};var h=b.querySelector('.hw');if(h)h.replaceWith(g);});
 }catch(e){}})();`;
