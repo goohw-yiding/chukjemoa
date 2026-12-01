@@ -154,9 +154,23 @@ $head0 = (& git rev-parse HEAD)
 #   went silent and left ~1,800 staged files that blocked other tasks for a day. Now: let the guard repair what it
 #   safely can (restore those files from HEAD), retry once; if still blocked, unstage and leave a report.
 if ((& git rev-parse HEAD) -eq $head0) {
-  W "   commit blocked by guard - trying guard --fix"
-  & node _commit_guard.js --fix 2>&1 | ForEach-Object { W "   $_" }
-  if ($LASTEXITCODE -eq 0) { & git commit -F C:\dev\chukjemoa\_daily_msg.txt --quiet }
+  # Repair here (this file is tracked in git). _commit_guard.js is git-ignored and gets overwritten by an older copy,
+  # so a --fix mode inside it was lost on 11/30. Same rule as the guard: a deleted page whose HEAD version is a
+  # festival still running (endDate >= today) or a non-festival page without endDate is restored from HEAD.
+  W "   commit blocked by guard - restoring pages the guard protects"
+  $today = (Get-Date).ToString('yyyy-MM-dd'); $fixed = @()
+  foreach ($f in @(& git diff --cached --name-only --diff-filter=D)) {
+    if ($f -notmatch '(^|/)index\.html$') { continue }
+    $h = (& git show "HEAD:$f" 2>$null) -join "`n"
+    $m = [regex]::Match($h, '"endDate"\s*:\s*"(\d{4}-\d{2}-\d{2})')
+    $isFest = $f -match '(^|/)festival/'
+    if (($m.Success -and $m.Groups[1].Value -ge $today) -or (-not $isFest -and -not $m.Success)) { & git checkout HEAD -- "$f"; $fixed += $f }
+  }
+  W "   restored $($fixed.Count): $($fixed -join ', ')"
+  if ($fixed.Count) {
+    [System.IO.File]::AppendAllText('C:\dev\_reports\commit_guard.log', "$((Get-Date).ToString('yyyy-MM-ddTHH:mm')) KST 매일빌드 자동수리 - HEAD 판으로 되돌림: $($fixed -join ', ')`r`n", [System.Text.Encoding]::UTF8)
+    & git commit -F C:\dev\chukjemoa\_daily_msg.txt --quiet
+  }
 }
 if ((& git rev-parse HEAD) -eq $head0) {
   W "   !! still blocked - unstaged, nothing deployed (see C:\dev\_reports\commit_guard.log)"
