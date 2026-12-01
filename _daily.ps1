@@ -159,7 +159,7 @@ if ((& git rev-parse HEAD) -eq $head0) {
   # festival still running (endDate >= today) or a non-festival page without endDate is restored from HEAD.
   W "   commit blocked by guard - restoring pages the guard protects"
   $today = (Get-Date).ToString('yyyy-MM-dd'); $fixed = @()
-  foreach ($f in @(& git diff --cached --name-only --diff-filter=D)) {
+  foreach ($f in @(& git diff --cached --name-only --no-renames --diff-filter=D)) {
     if ($f -notmatch '(^|/)index\.html$') { continue }
     $h = (& git show "HEAD:$f" 2>$null) -join "`n"
     $m = [regex]::Match($h, '"endDate"\s*:\s*"(\d{4}-\d{2}-\d{2})')
