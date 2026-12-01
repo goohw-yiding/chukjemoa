@@ -21,6 +21,7 @@
 // ⚠️ build.js 의 「유령 페이지 삭제」가 /jangteo/ 하위에서 등록되지 않은 폴더를 통째로 지운다.
 //    이 모듈이 돌려주는 URL 목록을 그 keep 집합에 반드시 넣어야 한다.
 const fs = require('fs'), path = require('path');
+const JTC = require('./jangteo-cal.js');   // 📅 2026-12-01 확인된 예외·캘린더 저장·홈 화면 띠
 
 const APPROVED_FULL = new Set(['양양군', '고령군', '횡성군', '오산시', '포천시', '성주군', '강화군']);
 const MIN_BODY = 2400;   // 렌더된 본문 최소 길이(시·도 최소가 3,076자, 시·군은 그보다 작게 잡되 얇지 않게)
@@ -50,6 +51,9 @@ function build(ctx) {
   const MR = ctx.MONTHS_ROTATED || [];
   const SITE_NAME = ctx.SITE_NAME || '축제모아';
   const URLS = [];
+  const EXC = JTC.loadExceptions(ROOT, TODAY);
+  const dgOf = m => [...new Set((m.daysNum || []).map(d => d % 10))].sort((a, b) => (a || 10) - (b || 10)).join('');
+  const calM = m => [m.name, dgOf(m), m.addr || '', m.park || ''];
   URLS.meta = [];   // 시·도 페이지가 읽어 갈 목록 (시·도별 시·군 링크)
   let gate;
   try { gate = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/jangteo_gate.json'), 'utf8')); }
@@ -178,6 +182,7 @@ ${m.tel ? `☎️ ${esc(m.tel)}` : ''}
 </div>
 <div class="jsg-links"><a href="https://map.naver.com/p/search/${encodeURIComponent(m.name)}" target="_blank" rel="noopener">🗺️ 지도</a>
 <a href="https://search.naver.com/search.naver?query=${encodeURIComponent(m.name + ' 맛집')}" target="_blank" rel="noopener">🍴 근처 맛집</a></div>
+${(m.daysNum || []).length ? `<div class="jtc-row">${JTC.btn('market', '📅 이 장 장날 캘린더에 넣기', `${m.name} 장날`, `/jangteo/${slug}/`, [calM(m)], esc, withDay.indexOf(m) + 1)}</div>` : ''}
 </div>`;
 
     // ── ④ 근처 축제 (시·군 전체 기준으로 한 번만)
@@ -227,6 +232,7 @@ ${m.tel ? `☎️ ${esc(m.tel)}` : ''}
   const render = (o, nearHtml) => {
     const { city, slug, sido, withDay, noDay, soon, gapWord, soonChip, calRow, card, festHtml, faq, placesHtml } = o;
     const dnAll = [...new Set(withDay.map(m => m.daysNum.join('·')))];
+    const exc = EXC.filter(x => x.city === city);
     const content = `<main><div class="wrap">
 <h1 class="jsg-h1">${esc(city)} 장날 — 오일장 ${withDay.length}곳, 다음 장날과 파는 것</h1>
 <p class="jsg-lead">${esc(sido)} ${esc(city)}에서 <b>장날이 확인된 오일장 ${withDay.length}곳</b>입니다. 오일장은 <b>5일마다</b> 서기 때문에 날짜 끝자리만 알면 그날 장이 서는지 알 수 있습니다. ${esc(city)}의 장은 끝자리 ${dnAll.map(d => `<b>${d}일</b>`).join(', ')}에 섭니다.</p>
@@ -236,6 +242,8 @@ ${soon ? `<div class="jsg-next">
 <div class="jsg-next-d">${soon.n.d.getMonth() + 1}월 ${soon.n.d.getDate()}일 (${DOW[soon.n.d.getDay()]}) · <b>${gapWord(soon.n.gap)}</b></div>
 <div class="jsg-next-m">${esc(soon.m.name)}${soonChip}</div>
 </div>` : ''}
+${JTC.exceptionsHtml(exc, esc)}
+<div class="jtc-row">${JTC.btn('city', `📅 ${esc(city)} 장날 전부 캘린더에 넣기`, `${city} 장날`, `/jangteo/${slug}/`, withDay.map(calM), esc)}<p class="jtc-hint">누르면 앞으로 90일치 장날이 휴대폰 캘린더에 종일 일정으로 들어갑니다. 검색하지 않아도 장날 아침에 알 수 있어요.</p></div>
 
 ${/* ⚠️ 제목과 내용이 «같은 말»이어야 한다 — 두 달치로 만들었다가 석 달치로 늘리고
       제목을 안 고쳐서 「9월·10월」이라 써 놓고 11월까지 싣고 있었다(2026-09-09 라이브에서 잡음). */''}
@@ -288,6 +296,7 @@ ${nearHtml}
 ${faq.map(([q, a]) => `<p class="jsg-faq"><b>${esc(q)}</b><br>${esc(a)}</p>`).join('')}
 
 <p class="note">데이터 출처: 행정안전부 「전국전통시장표준데이터」와 한국관광공사 TourAPI 전통시장 정보(판매 품목·장날·영업시간·주차·문의처). 장날은 <b>끝자리 간격이 5일 때만</b> 오일장으로 인정했습니다. 명절·기상에 따라 쉬는 날이 있으니 방문 전 확인하세요.</p>
+<scr` + `ipt>window.JT_EXC=${JSON.stringify(exc.map(x => ({ market: x.market || '', date: x.date, status: x.status, to: x.to || '' })))};${JTC.CAL_JS}${JTC.BAND_JS}</scr` + `ipt>
 </div></main>`;
 
     const bodyLen = content.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')
@@ -304,7 +313,7 @@ ${faq.map(([q, a]) => `<p class="jsg-faq"><b>${esc(q)}</b><br>${esc(a)}</p>`).jo
         `${city} 장날은 끝자리 ${dnAll.join(', ')}일입니다. 오일장 ${withDay.length}곳의 다음 장날과 ${M}·${nextM}월 날짜, 파는 것과 영업시간·주차·문의처를 정리했습니다.`,
         `/jangteo/${slug}/`,
         // ⚠️ buyBox 를 여기 더하지 말 것 — content 가 </main> 로 끝나 본문 밖·맨 끝이 된다.
-        CSS + content + jangteoModalBB + JT_LINK_JS, { jsonld: ld }))
+        CSS + JTC.CSS + content + jangteoModalBB + JT_LINK_JS, { jsonld: ld }))
     };
   };
 

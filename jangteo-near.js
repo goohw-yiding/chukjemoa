@@ -173,7 +173,9 @@ function block({ place, sido = '', digits = '', sidos = [], esc }) {
 <p class="jtn-priv">위치는 이 휴대폰(브라우저) 안에서 거리 계산에만 씁니다. 축제모아 서버로 보내거나 저장하지 않습니다.</p>
 <div id="jtn-out" aria-live="polite"></div>
 </section>
-<scr` + `ipt>(${client.toString()})();</scr` + `ipt>`;
+<scr` + `ipt>(${client.toString()})();</scr` + `ipt>
+${JTC.CSS}<scr` + `ipt>${JTC.BAND_JS}</scr` + `ipt>`;   // 📲 2026-12-01 홈 화면에 추가 띠(jangteo-cal.js)
 }
 
+const JTC = require('./jangteo-cal.js');
 module.exports = { writeData, block };
