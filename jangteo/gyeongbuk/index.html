@@ -521,8 +521,8 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <div class="ndrop"><button class="nbtn" type="button">🎪 축제<span class="arw">▼</span></button><div class="nmenu">
 <a href="/search/">🔎 축제 검색</a>
 <a href="/festival/">📄 축제 상세 페이지</a>
-<a href="/2026-11/">📅 11월 축제</a>
 <a href="/2026-12/">📅 12·1월 겨울 축제</a>
+<a href="/2027-02/">📅 2월 축제</a>
 <a href="/trend/">🔥 인기 여행지 랭킹</a>
 <a href="/holiday/">🎌 연휴 축제</a>
 <a href="/winter/">❄️ 겨울 축제</a>
@@ -729,6 +729,27 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
   out.addEventListener('click', function (e) { if (e.target.closest('.jtn-route')) track('jangteo_route_click', { place: PLACE, method: mode }); });
   if (SIDO0) { for (var i = 0; i < sel.options.length; i++) if (sel.options[i].value === SIDO0) sel.selectedIndex = i; }
 })();</script>
+<style>
+.jtc-btn{display:inline-flex;align-items:center;gap:4px;border:1px solid #2E9E5B;background:#fff;color:#1f6f43;border-radius:999px;padding:7px 14px;font-size:.92rem;font-weight:600;cursor:pointer;margin:6px 6px 0 0}
+.jtc-btn:active{background:#eaf6ef}
+.jtc-row{margin:10px 0 4px}.jtc-hint{color:#6b7280;font-size:.85rem;margin:4px 0 0}
+.jtc-exc{border:1px solid #f59e0b;background:#fffbeb;border-radius:12px;padding:12px 14px;margin:12px 0}
+.jtc-exc-t{font-weight:700;margin-bottom:6px}.jtc-exc ul{margin:0;padding-left:18px}.jtc-src{color:#6b7280;font-size:.85rem;margin-left:6px}
+#jtc-a2hs{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#1f2937;color:#fff;border-radius:14px;padding:12px 40px 12px 14px;font-size:.92rem;line-height:1.5;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+#jtc-a2hs b{color:#86efac}#jtc-a2hs button.x{position:absolute;right:8px;top:6px;background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer}
+#jtc-a2hs button.go{margin-top:6px;background:#2E9E5B;color:#fff;border:0;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer}
+@media(min-width:900px){#jtc-a2hs{left:auto;width:380px}}
+</style><script>(function(){try{
+var K='jtc_v',D='jtc_x',ls=window.localStorage;var n=+(ls.getItem(K)||0)+1;ls.setItem(K,n);
+if(n<2)return;var x=+(ls.getItem(D)||0);if(x&&Date.now()-x<30*864e5)return;
+if(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)return;
+var ios=/iphone|ipad|ipod/i.test(navigator.userAgent),dp=null;
+var b=document.createElement('div');b.id='jtc-a2hs';
+b.innerHTML='<button class="x" aria-label="닫기">×</button>📲 <b>홈 화면에 추가</b>해 두면 다음엔 검색 없이 바로 오늘 서는 장을 볼 수 있어요.'+(ios?'<br><span style="color:#d1d5db">사파리 아래 공유 버튼 → «홈 화면에 추가»</span>':'<br><span class="hw" style="color:#d1d5db">브라우저 메뉴(⋮) → «홈 화면에 추가»</span>');
+document.body.appendChild(b);
+b.querySelector('.x').onclick=function(){ls.setItem(D,Date.now());b.remove();try{window.cjmTrack&&cjmTrack('jangteo_a2hs',{act:'close'})}catch(e){}};
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;var g=document.createElement('button');g.className='go';g.textContent='홈 화면에 추가';g.onclick=function(){dp.prompt();try{window.cjmTrack&&cjmTrack('jangteo_a2hs',{act:'prompt'})}catch(e){}};var h=b.querySelector('.hw');if(h)h.replaceWith(g);});
+}catch(e){}})();</script>
 
 
 
@@ -736,16 +757,16 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <div class="nextup-t">경북 장 보고 나서</div>
 <div class="nextup-row">
 
-<a href="/2026-11/" class="hot">🎪 11월 축제</a>
-<a href="/2026-12/">12·1월 겨울 축제</a>
+<a href="/2026-12/" class="hot">🎪 12·1월 겨울 축제</a>
+<a href="/2027-02/">2월 축제</a>
 <a href="/jangteo/">🏮 오늘 서는 오일장 전국</a>
 <a href="/holiday/">🌕 연휴에 여는 곳</a>
 </div>
 </div>
 
 <h2 class="sec">경북 시·군별 장날</h2>
-<p style="color:#6b7280;font-size:.95rem;line-height:1.8">사람들은 「경북 오일장」보다 <b>「의성장날」처럼 시·군 이름</b>으로 찾습니다. 경북에서 장날 안내를 따로 만든 17곳입니다 — 다음 장날이 언제인지, 석 달치 날짜와 파는 것까지 있습니다.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0 18px"><a href="/jangteo/uiseong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">의성군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 6곳</span></a><a href="/jangteo/goryeong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">고령군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 1곳</span></a><a href="/jangteo/yeongcheon/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">영천시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 4곳</span></a><a href="/jangteo/cheongdo/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">청도군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 3곳</span></a><a href="/jangteo/seongju/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">성주군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 1곳</span></a><a href="/jangteo/andong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">안동시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 4곳</span></a><a href="/jangteo/yeongdeok/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">영덕군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 4곳</span></a><a href="/jangteo/uljin/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">울진군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 7곳</span></a><a href="/jangteo/gyeongsan/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">경산시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 2곳</span></a><a href="/jangteo/mungyeong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">문경시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 3곳</span></a><a href="/jangteo/sangju/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">상주시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 7곳</span></a><a href="/jangteo/gyeongju/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">경주시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 11곳</span></a><a href="/jangteo/pohang/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">포항시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 7곳</span></a><a href="/jangteo/yecheon/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">예천군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 2곳</span></a><a href="/jangteo/bonghwa/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">봉화군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 3곳</span></a><a href="/jangteo/gumi/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">구미시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 5곳</span></a><a href="/jangteo/cheongsong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">청송군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 7곳</span></a></div>
+<p style="color:#6b7280;font-size:.95rem;line-height:1.8">사람들은 「경북 오일장」보다 <b>「의성장날」처럼 시·군 이름</b>으로 찾습니다. 경북에서 장날 안내를 따로 만든 18곳입니다 — 다음 장날이 언제인지, 석 달치 날짜와 파는 것까지 있습니다.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0 18px"><a href="/jangteo/uiseong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">의성군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 6곳</span></a><a href="/jangteo/goryeong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">고령군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 1곳</span></a><a href="/jangteo/yeongcheon/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">영천시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 4곳</span></a><a href="/jangteo/cheongdo/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">청도군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 3곳</span></a><a href="/jangteo/seongju/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">성주군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 1곳</span></a><a href="/jangteo/andong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">안동시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 4곳</span></a><a href="/jangteo/yeongdeok/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">영덕군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 4곳</span></a><a href="/jangteo/uljin/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">울진군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 7곳</span></a><a href="/jangteo/gyeongsan/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">경산시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 2곳</span></a><a href="/jangteo/mungyeong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">문경시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 3곳</span></a><a href="/jangteo/sangju/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">상주시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 7곳</span></a><a href="/jangteo/gyeongju/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">경주시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 11곳</span></a><a href="/jangteo/pohang/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">포항시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 7곳</span></a><a href="/jangteo/yecheon/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">예천군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 2곳</span></a><a href="/jangteo/gimcheon/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">김천시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 2곳</span></a><a href="/jangteo/bonghwa/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">봉화군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 3곳</span></a><a href="/jangteo/gumi/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">구미시 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 5곳</span></a><a href="/jangteo/cheongsong/" style="display:block;background:#f6fbfa;border:1.5px solid #dcefeb;border-radius:12px;padding:10px 13px;text-decoration:none"><b style="color:#111827;font-weight:800;font-size:.97rem">청송군 장날</b><span style="display:block;color:#6b7280;font-size:.84rem;font-weight:600;margin-top:2px">오일장 7곳</span></a></div>
 
 
 <a class="buybox" data-bb="jangteo" data-slot="main" data-place="jangteo" href="https://brand.naver.com/guung/products/12580509879?nt_source=chukjemoa&nt_medium=site&nt_detail=jangteo" target="_blank" rel="nofollow noopener"><span class="bb-ico">🛒</span><span class="bb-txt"><b>장 보러 갈 때 손이 편하려면</b><span class="bb-sub">바퀴달린 접이식 장보기 카트 · 5색</span></span><span class="bb-arrow">›</span></a><div class="bb-ups"><a class="bb-up" data-bb="jangcolors" data-slot="upsell" data-place="jangteo" href="https://brand.naver.com/guung/search?q=%EC%9E%A5%EB%B3%B4%EA%B8%B0%EC%B9%B4%ED%8A%B8&nt_source=chukjemoa&nt_medium=site&nt_detail=jangteo-jangcolors" target="_blank" rel="nofollow noopener">🎨 색상 고르기 — 네이비 · 레드 · 블랙 · 블루 · 와인</a><a class="bb-up" data-bb="jang_warm" data-slot="upsell" data-place="jangteo" href="https://link.coupang.com/a/g2cDvB1vXM" target="_blank" rel="nofollow sponsored noopener">🧊 보온보냉백 — 따뜻한 것도 찬 것도</a><a class="bb-up" data-bb="jang_coin" data-slot="upsell" data-place="jangteo" href="https://link.coupang.com/a/g3mx2u890u" target="_blank" rel="nofollow sponsored noopener">👜 미니 크로스백 — 좌판은 현금만 받는 곳이 많습니다</a></div><div class="bb-disc">※ 축제모아를 운영하는 쿠웅샵에서 직접 판매하는 상품입니다. ※ 이 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정 수수료를 제공받습니다.</div>
@@ -804,7 +825,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 축산물, 수산물, 가공식품</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1930년 개설 · 점포 39곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>1일 / 6일 / 11일 / 16일 / 21일 / 26일</b><br>
+📅 장날 <b>1일 / 6일 / 11일 / 16일 / 21일 / 26일</b> <span style="color:#9ca3af">다음 장날 12/1</span><span class="wx-chip" title="대체로 맑음">🌤 16° · 비 0%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 있음<br>
 ☎️ 054-370-6708
@@ -849,7 +870,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 축산물, 수산물, 가공식품</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1981년 개설 · 점포 140곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>1일 / 6일 / 11일 / 16일 / 21일 / 26일</b><br>
+📅 장날 <b>1일 / 6일 / 11일 / 16일 / 21일 / 26일</b> <span style="color:#9ca3af">다음 장날 12/1</span><span class="wx-chip" title="대체로 맑음">🌤 16° · 비 0%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 있음<br>
 ☎️ 054-974-0170
@@ -894,7 +915,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 수산물 · 과일 · 채소</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">포항에서 영덕 방향으로 18㎞정도 들어오면 청하소재지를 연결하는 청하 삼거리가 있고 삼거리에서 1.5㎞정도 들어오면 청하공진시장이 있다.</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>매월 1일 / 6일 / 11일 / 16일 / 21일 / 26일</b><br>
+📅 장날 <b>매월 1일 / 6일 / 11일 / 16일 / 21일 / 26일</b> <span style="color:#9ca3af">다음 장날 12/1</span><span class="wx-chip" title="맑음">☀️ 16° · 비 0%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 가능<br>
 ☎️ 청하공진시장 번영회 054-232-4002 청진리 어촌계 054-261-6684
@@ -924,7 +945,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 축산물, 수산물, 가공식품</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1925년 개설 · 점포 59곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>1일 / 6일 / 11일 / 16일 / 21일 / 26일</b><br>
+📅 장날 <b>1일 / 6일 / 11일 / 16일 / 21일 / 26일</b> <span style="color:#9ca3af">다음 장날 12/1</span><span class="wx-chip" title="맑음">☀️ 15° · 비 0%</span><br>
 🕘 점포별로 상이함 · 휴무 점포별로 상이함<br>
 🅿️ 주차 있음<br>
 ☎️ 054-373-5158
@@ -939,7 +960,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 축산물, 가공식품, 의류/신발</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1951년 개설 · 점포 82곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>1일 / 6일 / 11일 / 16일 / 21일 / 26일</b><br>
+📅 장날 <b>1일 / 6일 / 11일 / 16일 / 21일 / 26일</b> <span style="color:#9ca3af">다음 장날 12/1</span><span class="wx-chip" title="대체로 맑음">🌤 15° · 비 0%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 있음<br>
 ☎️ 상주시청 투자경제과 054-537-7407
@@ -1074,7 +1095,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 음식 · 의류 · 잡화</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">상주 중앙시장은 상주 시내에 있는 전통시장으로 조선시대부터 개설되었던 상주 읍내장의 명맥을 잇고 있다.</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>매달 2일 / 7일</b><br>
+📅 장날 <b>매달 2일 / 7일</b> <span style="color:#9ca3af">다음 장날 12/2</span><span class="wx-chip" title="구름 조금">⛅ 13° · 비 2%</span><br>
 🕘 09:00~19:00 (상점 별 상이) · 휴무 상점 별 상이<br>
 🅿️ 주차 가능 요금 (30분 500원)<br>
 ☎️ 054-535-7788
@@ -1209,7 +1230,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물 · 수산물 · 축산물 · 과일 · 특산물</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">의성전통시장은 매월 끝자리가 2일과 7일인 날에 장이 열리는 시장이다.</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>매월 2일 / 7일 / 12일 / 17일 / 22일 / 27일</b><br>
+📅 장날 <b>매월 2일 / 7일 / 12일 / 17일 / 22일 / 27일</b> <span style="color:#9ca3af">다음 장날 12/2</span><span class="wx-chip" title="구름 조금">⛅ 15° · 비 1%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 가능<br>
 ☎️ 054-834-2554
@@ -1284,7 +1305,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 수산물, 가공식품, 의류/신발</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1919년 개설 · 점포 57곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>매월 3 / 8 / 13 / 18 / 23 / 28일</b><br>
+📅 장날 <b>매월 3 / 8 / 13 / 18 / 23 / 28일</b> <span style="color:#9ca3af">다음 장날 12/3</span><span class="wx-chip" title="가랑비">🌦 20° · 비 32%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 있음<br>
 ☎️ 054-730-6233
@@ -1374,7 +1395,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 수산물 · 농산물 · 축산물 · 과일</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">신바람신녕공설시장은 1958년 9월 20일 개설되었다.</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>3일 / 8일 / 13일 / 18일 / 23일 / 28일</b><br>
+📅 장날 <b>3일 / 8일 / 13일 / 18일 / 23일 / 28일</b> <span style="color:#9ca3af">다음 장날 12/3</span><span class="wx-chip rain" title="가랑비">🌦 18° · 비 65%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 가능<br>
 ☎️ 영천시청 일자리노사과 054-330-6232
@@ -1389,7 +1410,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 곡물 · 농산물 · 참외</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">약목시장은 1914년에 개설된 시장으로, 해방 이후 965년 종합 시장형 공설 시장으로 새롭게 개설되었다.</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>3일 / 8일 / 13일 / 18일 / 23일 / 28일</b><br>
+📅 장날 <b>3일 / 8일 / 13일 / 18일 / 23일 / 28일</b> <span style="color:#9ca3af">다음 장날 12/3</span><span class="wx-chip" title="가랑비">🌦 18° · 비 51%</span><br>
 🕘 점포별로 상이함 · 휴무 점포별로 상이함<br>
 🅿️ 주차 가능<br>
 ☎️ 054-974-6460
@@ -1494,7 +1515,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 인삼 · 사과 · 인견직</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">풍기중앙시장은 풍기읍성 동문 밖 일대 저잣거리가 시장으로 발달하면서 조성되었다.</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>3일 / 8일 / 13일 / 18일 / 23일 / 28일</b><br>
+📅 장날 <b>3일 / 8일 / 13일 / 18일 / 23일 / 28일</b> <span style="color:#9ca3af">다음 장날 12/3</span><span class="wx-chip" title="가랑비">🌦 14° · 비 59%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 가능<br>
 ☎️ 영주시청 일자리경제과 054-639-6104
@@ -1539,7 +1560,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 수산물, 의류/신발, 음식점업</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1965년 개설 · 점포 67곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>3일 / 8일 / 13일 / 18일 / 23일 / 28일</b><br>
+📅 장날 <b>3일 / 8일 / 13일 / 18일 / 23일 / 28일</b> <span style="color:#9ca3af">다음 장날 12/3</span><span class="wx-chip rain" title="가랑비">🌦 14° · 비 86%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 있음<br>
 ☎️ 054-537-8912
@@ -1689,7 +1710,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 축산물, 수산물, 의류/신발</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1971년 개설 · 점포 130곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>매월 4, 9, 14, 19, 24, 29일</b><br>
+📅 장날 <b>매월 4, 9, 14, 19, 24, 29일</b> <span style="color:#9ca3af">다음 장날 12/4</span><span class="wx-chip" title="흐림">☁️ 12° · 비 2%</span><br>
 🕘 07:00~17:00 (점포별 상이함)<br>
 🅿️ 주차 있음<br>
 ☎️ 054-674-3080
@@ -1704,7 +1725,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 수산물, 가공식품, 의류/신발</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1965년 개설 · 점포 57곳 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>매월 4 / 9 / 14 / 19 / 24 / 29일</b><br>
+📅 장날 <b>매월 4 / 9 / 14 / 19 / 24 / 29일</b> <span style="color:#9ca3af">다음 장날 12/4</span><span class="wx-chip" title="흐림">☁️ 17° · 비 10%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 가능<br>
 ☎️ 054-734-0082
@@ -1719,7 +1740,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 축산물, 수산물, 가공식품</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1918년 개설 · 점포 85곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>오일장 4, 9, 14, 19, 24, 29일 / 공설시장</b><br>
+📅 장날 <b>오일장 4, 9, 14, 19, 24, 29일 / 공설시장</b> <span style="color:#9ca3af">다음 장날 12/4</span><span class="wx-chip" title="구름 조금">⛅ 13° · 비 0%</span><br>
 🕘 점포별 상이함 · 휴무 점포별 상이함<br>
 🅿️ 주차 있음<br>
 ☎️ 054-683-1058
@@ -1749,7 +1770,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 미역 · 우렁쉥이 · 넙치 · 산나물 · 약초 · 가축</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">포항에서 남쪽으로 포항제철을 지나 청림 삼거리에서 929번 지방도를 따라 오천을 지나 감포방향으로 27㎞ 지점 장기면 소재지 장기교에서 우회전하여 산서·방산 방면으로 약 100m 올라가면 장기시장이다.</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>4일 / 9일 / 14일 / 19일 / 24일 / 29일</b><br>
+📅 장날 <b>4일 / 9일 / 14일 / 19일 / 24일 / 29일</b> <span style="color:#9ca3af">다음 장날 12/4</span><span class="wx-chip" title="흐림">☁️ 17° · 비 43%</span><br>
 🕘 점포별로 상이함 · 휴무 점포별로 상이함<br>
 🅿️ 주차 가능<br>
 ☎️ 054-280-0606
@@ -1764,7 +1785,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 축산물, 수산물, 가공식품</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1912년 개설 · 점포 115곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>4일 / 9일 / 14일 / 19일 / 24일 / 29일</b><br>
+📅 장날 <b>4일 / 9일 / 14일 / 19일 / 24일 / 29일</b> <span style="color:#9ca3af">다음 장날 12/4</span><span class="wx-chip" title="흐림">☁️ 16° · 비 2%</span><br>
 🕘 점포 별로 상이함 · 휴무 점포 별로 상이함<br>
 🅿️ 주차 있음<br>
 ☎️ 054-370-6701
@@ -1794,7 +1815,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 고추 · 사과 · 산채</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">청송 오일장은 조선시대 청송 도호부 때부터 객사를 운영하면서 시장 형태로 이어오다 1920년대에 정기시장으로 발전하였다.</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>4일 / 9일 / 14일 / 19일 / 24일 / 29일</b><br>
+📅 장날 <b>4일 / 9일 / 14일 / 19일 / 24일 / 29일</b> <span style="color:#9ca3af">다음 장날 12/4</span><span class="wx-chip" title="흐림">☁️ 15° · 비 0%</span><br>
 🕘 점포별로 상이함 · 휴무 점포별로 상이함<br>
 🅿️ 주차 가능<br>
 ☎️ 054-874-3604
@@ -1959,7 +1980,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p style="margin:0 0 6px;font-size:.96rem"><b>파는 것</b> — 농산물, 축산물, 수산물, 가공식품</p>
 <p style="margin:0 0 8px;color:#374151;font-size:.95rem;line-height:1.75">1959년 개설 · 점포 30곳 · 주차 가능 · 화장실 있음</p>
 <div style="color:#6b7280;font-size:.9rem;line-height:1.8">
-📅 장날 <b>매월 5일 / 10일</b><br>
+📅 장날 <b>매월 5일 / 10일</b> <span style="color:#9ca3af">다음 장날 12/5</span><span class="wx-chip rain" title="천둥번개">⛈ 15° · 비 98%</span><br>
 🕘 - 상설시장 09:00~20:00 - 오일장 06:00~14:00 ※ 점포별 상이함 · 휴무 연중무휴<br>
 🅿️ 주차 있음<br>
 ☎️ 구미시청 일자리경제과 054-480-2622
@@ -2025,7 +2046,7 @@ window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.p
 <p>축제 일정은 주최 측 사정에 따라 변경될 수 있습니다. 방문 전 공식 홈페이지를 확인하세요.</p>
 <p><a href="/about/">소개</a> · <a href="/editorial/">편집 원칙</a> · <a href="/contact/">문의</a> · <a href="/advertise/">광고·제휴</a> · <a href="/privacy/">개인정보처리방침</a></p>
 <p>운영: 구희완(장사하는남자 장남) · 문의: goohw593@gmail.com</p>
-<p class="srcnote">축제 정보 출처: 한국관광공사 TourAPI 등 <a href="https://www.data.go.kr/" target="_blank" rel="noopener nofollow">공공데이터포털</a> 개방 데이터. 최종 갱신 2026-11-30.<br>일정·요금은 주최 측 사정으로 변경될 수 있으니 방문 전 주최 측 공식 채널에서 확인하시기 바랍니다. 잘못된 정보는 <a href="/contact/">문의</a>로 알려주시면 확인 후 정정합니다.</p>
+<p class="srcnote">축제 정보 출처: 한국관광공사 TourAPI 등 <a href="https://www.data.go.kr/" target="_blank" rel="noopener nofollow">공공데이터포털</a> 개방 데이터. 최종 갱신 2026-12-01.<br>일정·요금은 주최 측 사정으로 변경될 수 있으니 방문 전 주최 측 공식 채널에서 확인하시기 바랍니다. 잘못된 정보는 <a href="/contact/">문의</a>로 알려주시면 확인 후 정정합니다.</p>
 <p>© 2026 축제모아</p>
 </div></footer>
 <div id="festmodal" class="fmodal"><div class="fmbox">

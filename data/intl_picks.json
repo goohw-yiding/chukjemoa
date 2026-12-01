@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30",
+ "generatedAt": "2026-12-01",
  "rule": "근거 점수 2 이상 · 언어당 최대 25",
  "langs": {
   "en": [
@@ -1295,6 +1295,32 @@
     ]
    },
    {
+    "ko": "안동국제탈춤페스티벌",
+    "score": 3,
+    "commerce": false,
+    "status": "confirmed",
+    "ids": [
+     "692714"
+    ],
+    "reasons": [
+     {
+      "claim": "공자학원(ci.cn) 안동국제탈춤페스티벌 참가 기사",
+      "url": "https://ci.cn/site/1261018000/kyxw/14632",
+      "kind": "media"
+     },
+     {
+      "claim": "안동시 관광 간체 페이지 안동국제탈춤페스티벌",
+      "url": "https://www.tourandong.com/cn/sub2/sub1.cshtml",
+      "kind": "media"
+     },
+     {
+      "claim": "韩游网 2019 안동국제탈춤페스티벌 소개 기사",
+      "url": "https://www.hanyouwang.com/news/detail_6004.html",
+      "kind": "media"
+     }
+    ]
+   },
+   {
     "ko": "진도신비의바닷길축제",
     "score": 3,
     "commerce": false,
@@ -1434,27 +1460,6 @@
      {
       "claim": "인민망 한국채널 '서울 빛초롱축제 청계광장 개막' 화보 기사",
       "url": "http://korea.people.com.cn/n/2014/1121/c205167-8812462-5.html",
-      "kind": "media"
-     }
-    ]
-   },
-   {
-    "ko": "안동국제탈춤페스티벌",
-    "score": 2,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [
-     "692714"
-    ],
-    "reasons": [
-     {
-      "claim": "안동시 관광 간체 페이지 안동국제탈춤페스티벌",
-      "url": "https://www.tourandong.com/cn/sub2/sub1.cshtml",
-      "kind": "media"
-     },
-     {
-      "claim": "韩游网 2019 안동국제탈춤페스티벌 소개 기사",
-      "url": "https://www.hanyouwang.com/news/detail_6004.html",
       "kind": "media"
      }
     ]

@@ -452,5 +452,12 @@
    "/jecheon/spot/",
    "/pocheon/spot/"
   ]
+ },
+ {
+  "d": "2026-12-01",
+  "n": 1,
+  "urls": [
+   "/jangteo/gimcheon/"
+  ]
  }
 ]
