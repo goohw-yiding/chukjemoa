@@ -40,7 +40,8 @@ function exceptionsHtml(items, esc) {
 // m: [이름, 끝자리문자열(예 "27"), 주소, 주차]
 function btn(scope, label, title, url, markets, esc, i) {
   const data = JSON.stringify({ s: scope, t: title, u: url, m: markets, i: i || 0 });
-  return `<button type="button" class="jtc-btn" data-cal="${esc(data)}">${label}</button>`;
+  const at = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');   // ⚠️ 사이트 esc 는 따옴표를 안 바꾼다(12/1 라이브에서 JSON 이 깨져 버튼이 안 먹음)
+  return `<button type="button" class="jtc-btn" data-cal="${at(data)}">${label}</button>`;
 }
 
 const CSS = `<style>
