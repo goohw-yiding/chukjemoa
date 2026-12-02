@@ -78,20 +78,27 @@ if not g:
     g = GOALS["clicks90"] = {"target": t, "deadline": str(YEAR_END), "set_on": str(TODAY), "basis": f"최근 4주 주평균 {pace:.1f} → 90일 환산 {proj:.0f} ×1.2"}
     GOALS["history"].append({"date": str(TODAY), "event": "설정", "target": t, "c90": c90, "basis": g["basis"]})
     alerts.append(f"🎯 목표 새로 설정: 90일 클릭 {t} ({g['basis']})")
-if c90 >= g["target"]:
+PACE_MODE = g.get("metric") == "pace4w"   # 12/2: 90일 누적이 급감으로 창에서 기계적으로 빠지는 동안은 «최근 4주 주평균»을 목표로 쓴다
+if PACE_MODE and pace >= g["target"]:
+    old = g["target"]; t = int(math.ceil(max(old * 1.5, pace * 1.2)))
+    g.update({"target": t, "set_on": str(TODAY), "basis": f"주평균 {old} 달성(4주 {pace:.1f}) → max(×1.5, ×1.2)"})
+    GOALS["history"].append({"date": str(TODAY), "event": "자동 상향(pace4w)", "from": old, "target": t, "c90": c90, "pace4w": round(pace, 1)})
+    alerts.append(f"🎯 주평균 목표 달성 → 자동 상향 {old} → {t}")
+if not PACE_MODE and c90 >= g["target"]:
     old = g["target"]; t = max(ceil50(old * 1.5), ceil50(proj * 1.2))
     dl = g["deadline"] if datetime.date.fromisoformat(g["deadline"]) > TODAY + datetime.timedelta(days=21) else str(datetime.date(TODAY.year + (TODAY.month > 9), (TODAY.month + 2) % 12 + 1, 1) - datetime.timedelta(days=1))
     g.update({"target": t, "deadline": dl, "set_on": str(TODAY), "basis": f"{old} 달성(90일 {c90:.0f}) → max(×1.5, 4주 속도 환산 {proj:.0f}×1.2)"})
     GOALS["history"].append({"date": str(TODAY), "event": "자동 상향", "from": old, "target": t, "c90": c90})
     alerts.append(f"🎯 목표 달성 → 자동 상향 {old} → {t} (기한 {dl})")
-need_week = g["target"] * 7 / 90.0          # 기한에 90일 누적이 목표가 되려면 필요한 주평균
+need_week = g["target"] if PACE_MODE else g["target"] * 7 / 90.0          # 기한에 90일 누적이 목표가 되려면 필요한 주평균
 if pace < need_week * 0.8:
     alerts.append(f"⚠️ 속도 부족: 최근 4주 주평균 {pace:.1f} < 필요 {need_week:.1f} — 이번 회차 6번(11~20위 보강)을 2장→4장으로 늘리고, 노출 많은데 클릭 0인 페이지 제목·설명을 먼저 손본다")
 if c0 and c1 < c0 * 0.8:
     alerts.append(f"⚠️ 주간 클릭 하락 {c0:.0f}→{c1:.0f} — 원인(순위·축제 종료·색인 제외) 먼저 확인")
 GOALS["last"] = {"date": str(TODAY), "c90": c90, "pace4w": round(pace, 1), "proj90": round(proj), "weeks": wk}
 json.dump(GOALS, open(GOALS_P, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-P(f"\n90일 누적 클릭 **{c90:.0f}** / 목표 **{g['target']}** ({g['deadline']}까지, {g['set_on']} 설정) · 최근 4주 주평균 {pace:.1f}(최근→과거 {', '.join(str(int(x)) for x in wk)}) · 이 속도면 90일 {proj:.0f}\n")
+P(f"\n목표: 최근 4주 주평균 클릭 **{g['target']}** ({g['deadline']}까지, {g['set_on']} 설정) · 90일 누적 {c90:.0f}" if PACE_MODE else f"\n90일 누적 클릭 **{c90:.0f}** / 목표 **{g['target']}** ({g['deadline']}까지, {g['set_on']} 설정)")
+P(f" · 최근 4주 주평균 {pace:.1f}(최근→과거 {', '.join(str(int(x)) for x in wk)}) · 이 속도면 90일 {proj:.0f}\n")
 for a in alerts: P(f"> {a}")
 P("")
 
