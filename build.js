@@ -4262,6 +4262,17 @@ const REF_NATIONAL = [
   ['https://www.data.go.kr/', '공공데이터포털', '축제·반려동물 동반·무장애 정보 개방 데이터 원본']
 ];
 const POST_REFS = {
+  // 이주의 축제모아 Vol.12 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-12-03 확인)
+  'chukjemoa-weekly-vol12': [
+    ['https://www.news-wa.com/article/travel/tour-korea/2026/11/16/20261116500022', '뉴스와', '해운대 빛축제 11월 28일~2027년 1월 10일 해운대해수욕장·구남로, 18~23시, 무료'],
+    ['https://www.news-wa.com/article/travel/tour-korea/2026/11/30/20261130500039', '뉴스와', '양평빙송어축제 12월 5일~2027년 3월 7일 양평 수미마을(봉상2리), 10~17시, 유료'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=487431', '스페셜타임스', '크리스마스 빌리지 부산 2026 11월 26일~12월 25일 영화의전당, 유료 입장'],
+    ['https://popga.co.kr/content/magazine/506', '팝가', '크리스마스 빌리지 부산 2026 운영시간·입장권'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=487993', '스페셜타임스', '울산 크리스마스 마켓 11월 27일~12월 26일 울산대공원 정문 풍차 일대, 무료'],
+    ['https://www.newsfun.kr/news/articleView.html?idxno=225591', '뉴스펀', '2026 유성온천 크리스마스축제 12월 4~6일 유림공원, 개막일 드론 1,500대'],
+    ['https://www.webeconomy.co.kr/news/articleView.html?idxno=2397570', '웹이코노미', '2026 광복로 겨울빛 트리축제 12월 4일~2027년 1월 31일'],
+    ['https://news.knn.co.kr/news/article/193611', 'KNN', '2026 부산브릿지마라톤 12월 6일(참가 대회라 TOP5 제외)']
+  ],
   // 이주의 축제모아 Vol.11 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-11-26 확인)
   'chukjemoa-weekly-vol11': [
     ['https://www.paju.go.kr/tour/festival/festival02/festival02_2/festival02_2_01/festival02_2_01_01.jsp', '파주시', '파주장단콩축제 11월 27~29일 임진각 광장, 27일 14시 개막'],
