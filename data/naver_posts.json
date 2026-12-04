@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-04T07:05",
+ "updated": "2026-12-05T07:05",
  "posts": [
+  {
+   "id": "224504033167",
+   "title": "풍도 배편 시간·요금 — 대부도 방아머리 10시 30분, 편도 13,600원 · 12월 운항과 3월 야생화 준비",
+   "date": "2026-12-04",
+   "cat": "도시별 가볼만한곳",
+   "url": "https://blog.naver.com/goohw/224504033167",
+   "targets": [
+    "/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224503945430",
+   "title": "이번 주말 축제·장날 한눈에 (12월 5일~6일) — 양평빙송어축제 개막·부산브릿지마라톤, 주말 비 소식까지",
+   "date": "2026-12-04",
+   "cat": "이번 주 축제·주말 나들이",
+   "url": "https://blog.naver.com/goohw/224503945430",
+   "targets": [
+    "/2026-12/"
+   ],
+   "fest": "busanbeuritjimaraton"
+  },
+  {
+   "id": "224503939012",
+   "title": "양평빙송어축제 2026 일정 — 12월 5일~3월 7일, 돔송어 19,000원·운영 시간과 준비물",
+   "date": "2026-12-04",
+   "cat": "축제총정리",
+   "url": "https://blog.naver.com/goohw/224503939012",
+   "targets": [
+    "/festival/yangpyeongbingsongeochukje/"
+   ],
+   "fest": "yangpyeongbingsongeochukje"
+  },
+  {
+   "id": "224503788377",
+   "title": "함안장날 — 가야장 5·10일, 12월·1월 장날 달력과 주말 장, 말이산 고분군·함안박물관 무료로 둘러보기",
+   "date": "2026-12-04",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224503788377",
+   "targets": [
+    "/jangteo/haman/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224503751908",
+   "title": "엘리시안강촌리조트 스키장 요금 — 전철로 가는 엘리시안 강촌, 리프트·렌탈·눈썰매장과 스키 강습 (2026-27)",
+   "date": "2026-12-04",
+   "cat": "도시별 가볼만한곳",
+   "url": "https://blog.naver.com/goohw/224503751908",
+   "targets": [
+    "/winter/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224503741186",
+   "title": "덕유산케이블카 요금 — 12월부터 왕복 27,000원, 겨울 운행시간·주말 예약과 향적봉 20분 코스",
+   "date": "2026-12-04",
+   "cat": "도시별 가볼만한곳",
+   "url": "https://blog.naver.com/goohw/224503741186",
+   "targets": [
+    "/winter/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224503658577",
+   "title": "밀양 가볼만한곳 12월 — 얼음골케이블카 요금·트윈터널 8,000원, 영남루 하루 코스",
+   "date": "2026-12-04",
+   "cat": "도시별 가볼만한곳",
+   "url": "https://blog.naver.com/goohw/224503658577",
+   "targets": [
+    "/winter/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224503634723",
+   "title": "경기도축제·서울축제 이번 주말 7곳 (12월 5일~6일) — 양평빙송어축제 개막·인천 빈티지 크리스마스 마켓",
+   "date": "2026-12-04",
+   "cat": "이번 주 축제·주말 나들이",
+   "url": "https://blog.naver.com/goohw/224503634723",
+   "targets": [
+    "/2026-12/"
+   ],
+   "fest": "yangpyeongbingsongeochukje"
+  },
+  {
+   "id": "224503624241",
+   "title": "이번 주말 부산·울산·경북 축제 8곳 (12월 5일~6일) — 부산브릿지마라톤 교통통제·울산 크리스마스 마켓",
+   "date": "2026-12-04",
+   "cat": "이번 주 축제·주말 나들이",
+   "url": "https://blog.naver.com/goohw/224503624241",
+   "targets": [
+    "/winter/christmas-market/"
+   ],
+   "fest": "ulsan-keuriseumaseu-maket"
+  },
   {
    "id": "224501156392",
    "title": "전남 가볼만한곳 12월 — 순천만국가정원·순천만습지·낙안읍성·보성 녹차밭, 입장료와 1박 2일 코스",
