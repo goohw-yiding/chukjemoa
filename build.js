@@ -3255,7 +3255,7 @@ ${perfHtml}
 <div class="frel2">
 <a href="/hot/">🔥 요즘 사람 몰리는 동네</a>
 ${[9, 10, 11].includes(M) ? `<a href="/maple/">🍁 단풍 절정 시기·명소</a>` : ''}
-${[11, 12, 1, 2].includes(M) ? `<a href="/winter/light/">✨ 겨울 빛축제·눈꽃축제 일정</a>` : ''}${[11, 12].includes(M) ? `<a href="/winter/christmas-market/">🎄 크리스마스 마켓·빌리지</a>` : ''}${[11, 12, 1].includes(M) ? `<a href="/winter/sunrise/">🌅 새해 해맞이·해넘이</a>` : ''}${[12, 1, 2].includes(M) ? `<a href="/winter/ice-fishing/">🎣 얼음낚시 축제(산천어·송어·빙어)</a>` : ''}
+${[11, 12, 1, 2].includes(M) ? `<a href="/winter/light/">✨ 겨울 빛축제·눈꽃축제 일정</a>` : ''}${[11, 12].includes(M) ? `<a href="/winter/christmas-market/">🎄 크리스마스 마켓·빌리지</a>` : ''}${[11, 12, 1].includes(M) ? `<a href="/winter/sunrise/">🌅 새해 해맞이·해넘이</a>` : ''}${[12, 1, 2].includes(M) ? `<a href="/winter/ice-fishing/">🎣 얼음낚시 축제(산천어·송어·빙어)</a>` : ''}${[12, 1, 2].includes(M) ? `<a href="/winter/snow-mountain/">⛰️ 겨울 눈꽃·상고대 산행</a>` : ''}
 ${!isPast && fs.existsSync(path.join(ROOT, 'seoul', mm.key)) ? `<a href="/seoul/${mm.key}/">🏙 서울 ${mm.short} 축제·행사</a>` : ''}
 <a href="/course/">🧭 조건 넣으면 코스가 나옵니다</a>
 <a href="/jangteo/">🏮 그날 열리는 오일장</a>
@@ -7968,7 +7968,7 @@ const MOUNTAIN_URLS = [];
       busy: '🌏 외국인이 많이 찾는 지역', korbusy: '🇰🇷 한국인이 많이 찾는 지역',
       walkCta: '이 지역 걷기길 보기 →', walkH: '산 말고 완만한 길을 찾는다면',
       note: '데이터 출처: 한국관광공사(공공데이터포털) 관광지 정보 · 붐빔 지표는 한국관광공사 「한국관광 데이터랩」 지역별 방문자 수를 시·군·구 단위로 조인한 것입니다. 산 자체가 아니라 <b>그 산이 속한 시·군·구</b>의 수치라는 점에 유의하세요. 등산로 상태·입산 통제·기상은 반드시 국립공원공단·산림청·지자체 공지를 확인하시기 바랍니다.',
-      hundred: '※ 산림청이 2002년 세계 산의 해를 기념해 선정한 「100대 명산」 공식 목록은 <a href="https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/FmmntSrch/selectFmmntSrchList.do?mn=AR02_02_05_01" target="_blank" rel="noopener nofollow">산림청 홈페이지</a>에서 확인하실 수 있습니다.' },
+      hundred: '❄️ 겨울 눈꽃·상고대·설경 산행지는 <a href="/winter/snow-mountain/">겨울 산행 페이지</a>에 따로 모아 두었습니다.<br>※ 산림청이 2002년 세계 산의 해를 기념해 선정한 「100대 명산」 공식 목록은 <a href="https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/FmmntSrch/selectFmmntSrchList.do?mn=AR02_02_05_01" target="_blank" rel="noopener nofollow">산림청 홈페이지</a>에서 확인하실 수 있습니다.' },
     en: { h1: '⛰️ Mountains of Korea', sub: n => `${n} mountains across South Korea — with a crowd index showing which areas fill up in autumn and which stay quiet.`,
       title: n => `Mountains of Korea — ${n} Peaks, Crowded vs Quiet in Autumn | Chukjemoa`,
       desc: n => `Browse ${n} mountains across South Korea by region. Official Korea Tourism Organization data plus a peak-season multiplier and foreign-visitor index from tourism big data.`,

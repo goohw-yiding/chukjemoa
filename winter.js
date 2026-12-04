@@ -224,6 +224,8 @@ ${faq.map(([q, a]) => `<p style="line-height:1.8"><b>${esc(q)}</b><br>${esc(a)}<
   const sunriseUrls = require('./sunrise.js').build({ ROOT, layout, writePage, SITE_NAME });
   // 🎣 2026-11-18 AI 노출 운영: 얼음낚시 축제(산천어·송어·빙어) 질문 페이지
   const fishUrls = require('./ice-fishing.js').build({ ROOT, layout, writePage, SITE_NAME });
-  return ['/winter/', ...lightUrls, ...xmasUrls, ...sunriseUrls, ...fishUrls];
+  // ⛰️ 2026-12-04 AI 노출 실행: 겨울 눈꽃·상고대 산행 질문 페이지(data/winter_mountains.json)
+  const snowMtUrls = require('./winter-mountain.js').build({ ROOT, layout, writePage, SITE_NAME });
+  return ['/winter/', ...lightUrls, ...xmasUrls, ...sunriseUrls, ...fishUrls, ...snowMtUrls];
 }
 module.exports = { build };
