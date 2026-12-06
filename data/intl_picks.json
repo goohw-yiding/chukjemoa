@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06",
+ "generatedAt": "2026-12-07",
  "rule": "근거 점수 2 이상 · 언어당 최대 25",
  "langs": {
   "en": [
@@ -35,37 +35,6 @@
     ]
    },
    {
-    "ko": "진주남강유등축제",
-    "score": 7,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [
-     "697197"
-    ],
-    "reasons": [
-     {
-      "claim": "관광공사 데이터랩(2024): 미국인 방문 3위 축제",
-      "url": "https://v.daum.net/v/GieojnEQSF",
-      "kind": "stat"
-     },
-     {
-      "claim": "영어 여행 블로그 진주 유등축제 방문기",
-      "url": "https://everybodyhatesatourist.net/attending-jinju-lantern-festival-jinju-south-korea/",
-      "kind": "media"
-     },
-     {
-      "claim": "영문 위키백과 진주남강유등축제 문서",
-      "url": "https://en.wikipedia.org/wiki/Jinju_Namgang_Yudeung_Festival",
-      "kind": "media"
-     },
-     {
-      "claim": "트레이지 영문 2026 진주남강유등축제 투어(부산 출발)",
-      "url": "https://www.trazy.com/experience/detail/jinju-lantern-festival-from-busan",
-      "kind": "ota"
-     }
-    ]
-   },
-   {
     "ko": "수원화성문화제",
     "score": 6,
     "commerce": false,
@@ -92,30 +61,27 @@
     ]
    },
    {
-    "ko": "서울세계불꽃축제",
-    "score": 5,
+    "ko": "진주남강유등축제",
+    "score": 6,
     "commerce": false,
     "status": "confirmed",
-    "ids": [],
+    "ids": [
+     "697197"
+    ],
     "reasons": [
      {
-      "claim": "2024 외국인 축제 방문 1위(19.6%)",
-      "url": "https://v.daum.net/v/Q4UHUQHE1l",
+      "claim": "관광공사 데이터랩(2024): 미국인 방문 3위 축제",
+      "url": "https://v.daum.net/v/GieojnEQSF",
+      "kind": "stat"
+     },
+     {
+      "claim": "영어 여행 블로그 진주 유등축제 방문기",
+      "url": "https://everybodyhatesatourist.net/attending-jinju-lantern-festival-jinju-south-korea/",
       "kind": "media"
      },
      {
-      "claim": "영문 위키백과 서울세계불꽃축제 문서",
-      "url": "https://en.wikipedia.org/wiki/Seoul_International_Fireworks_Festival",
-      "kind": "media"
-     },
-     {
-      "claim": "코리아타임스 영문 서울세계불꽃축제 2026 가이드",
-      "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20260830/seoul-international-fireworks-festival-2026-guide-everything-you-need-to-know",
-      "kind": "media"
-     },
-     {
-      "claim": "트레이지 영문 서울세계불꽃축제 티켓",
-      "url": "https://www.trazy.com/experience/detail/seoul-international-fireworks-festival-ticket-package",
+      "claim": "트레이지 영문 2026 진주남강유등축제 투어(부산 출발)",
+      "url": "https://www.trazy.com/experience/detail/jinju-lantern-festival-from-busan",
       "kind": "ota"
      }
     ]
@@ -212,8 +178,32 @@
     ]
    },
    {
+    "ko": "서울세계불꽃축제",
+    "score": 4,
+    "commerce": false,
+    "status": "confirmed",
+    "ids": [],
+    "reasons": [
+     {
+      "claim": "2024 외국인 축제 방문 1위(19.6%)",
+      "url": "https://v.daum.net/v/Q4UHUQHE1l",
+      "kind": "media"
+     },
+     {
+      "claim": "코리아타임스 영문 서울세계불꽃축제 2026 가이드",
+      "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20260830/seoul-international-fireworks-festival-2026-guide-everything-you-need-to-know",
+      "kind": "media"
+     },
+     {
+      "claim": "트레이지 영문 서울세계불꽃축제 티켓",
+      "url": "https://www.trazy.com/experience/detail/seoul-international-fireworks-festival-ticket-package",
+      "kind": "ota"
+     }
+    ]
+   },
+   {
     "ko": "서울빛초롱축제",
-    "score": 5,
+    "score": 4,
     "commerce": false,
     "status": "confirmed",
     "ids": [
@@ -224,11 +214,6 @@
       "claim": "대만·싱가포르 여행사 문의",
       "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01416966638761656",
       "kind": "target"
-     },
-     {
-      "claim": "영문 위키백과 서울빛초롱축제 문서",
-      "url": "https://en.wikipedia.org/wiki/Seoul_Lantern_Festival",
-      "kind": "media"
      },
      {
       "claim": "Soul of Seoul 서울빛초롱축제 방문기",
@@ -341,32 +326,6 @@
     ]
    },
    {
-    "ko": "안동국제탈춤페스티벌",
-    "score": 3,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [
-     "697123"
-    ],
-    "reasons": [
-     {
-      "claim": "Travie 영문 기사: 안동탈춤 글로벌축제 선정",
-      "url": "https://en.travie.com/news/articleView.html?idxno=445",
-      "kind": "media"
-     },
-     {
-      "claim": "Lonely Planet: 10월 방문 이유로 안동탈춤축제 언급",
-      "url": "https://www.lonelyplanet.com/articles/best-time-to-visit-south-korea",
-      "kind": "media"
-     },
-     {
-      "claim": "영문 여행 가이드 haniseoul 2026 안동국제탈춤페스티벌 가이드",
-      "url": "https://www.haniseoul.com/travels/korea/andong-mask-dance-festival-guide",
-      "kind": "media"
-     }
-    ]
-   },
-   {
     "ko": "진도신비의바닷길축제",
     "score": 3,
     "commerce": false,
@@ -404,25 +363,6 @@
      {
       "claim": "Korea Travel Easy 평창송어축제·인제 빙어 당일투어",
       "url": "https://www.koreatraveleasy.com/product/ice-fishing-winter-activity-festivals-pyeongchang-trout-festival-inje-ice-fish-day-tour-with-shuttle-bus-package/",
-      "kind": "media"
-     }
-    ]
-   },
-   {
-    "ko": "강릉단오제",
-    "score": 2,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [],
-    "reasons": [
-     {
-      "claim": "Lonely Planet: 유네스코 강릉단오제 추천",
-      "url": "https://www.lonelyplanet.com/articles/best-time-to-visit-south-korea",
-      "kind": "media"
-     },
-     {
-      "claim": "영문 위키백과 강릉단오제",
-      "url": "https://en.wikipedia.org/wiki/Gangneung_Danoje_Festival",
       "kind": "media"
      }
     ]
@@ -491,43 +431,22 @@
     ]
    },
    {
-    "ko": "부산국제록페스티벌",
+    "ko": "안동국제탈춤페스티벌",
     "score": 2,
     "commerce": false,
     "status": "confirmed",
     "ids": [
-     "293091"
+     "697123"
     ],
     "reasons": [
      {
-      "claim": "영문 위키백과 부산국제록페스티벌",
-      "url": "https://en.wikipedia.org/wiki/Busan_Rock_Festival",
+      "claim": "Travie 영문 기사: 안동탈춤 글로벌축제 선정",
+      "url": "https://en.travie.com/news/articleView.html?idxno=445",
       "kind": "media"
      },
      {
-      "claim": "코리아타임스 영문 '부산국제록페스티벌 99팀 라인업' 기사",
-      "url": "https://www.koreatimes.co.kr/entertainment/music/20260907/busan-intl-rock-festival-goes-big-with-99-act-lineup",
-      "kind": "media"
-     }
-    ]
-   },
-   {
-    "ko": "이천도자기축제",
-    "score": 2,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [
-     "700890"
-    ],
-    "reasons": [
-     {
-      "claim": "Soul of Seoul 봄 축제 목록(이천)",
-      "url": "https://thesoulofseoul.net/complete-list-spring-festivals-korea/",
-      "kind": "media"
-     },
-     {
-      "claim": "영문 위키백과 이천도자기축제",
-      "url": "https://en.wikipedia.org/wiki/Icheon_Ceramic_Festival",
+      "claim": "Lonely Planet: 10월 방문 이유로 안동탈춤축제 언급",
+      "url": "https://www.lonelyplanet.com/articles/best-time-to-visit-south-korea",
       "kind": "media"
      }
     ]
@@ -552,16 +471,11 @@
   "ja": [
    {
     "ko": "부산불꽃축제",
-    "score": 10,
+    "score": 7,
     "commerce": false,
     "status": "confirmed",
     "ids": [],
     "reasons": [
-     {
-      "claim": "한큐교통사 부산불꽃축제 관람 투어",
-      "url": "https://www.hankyu-travel.com/tour/detail_i.php?p_course_id=KT3386&p_hei=10",
-      "kind": "agency"
-     },
      {
       "claim": "니시테쓰여행 부산 불꽃 투어(후쿠오카 출발)",
       "url": "https://www.nishitetsutravel.jp/seoul-pusantour/pusan-hanabi",
@@ -575,11 +489,6 @@
      {
       "claim": "4travel 한국 축제 순위(부산 불꽃)",
       "url": "https://4travel.jp/overseas/area/asia/korea/event",
-      "kind": "media"
-     },
-     {
-      "claim": "일본어 위키백과 부산불꽃축제(釜山花火大会) 문서",
-      "url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E5%B1%B1%E8%8A%B1%E7%81%AB%E5%A4%A7%E4%BC%9A",
       "kind": "media"
      },
      {
@@ -734,35 +643,6 @@
     ]
    },
    {
-    "ko": "연등회",
-    "score": 4,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [],
-    "reasons": [
-     {
-      "claim": "서울나비 일본어 연등회 소개",
-      "url": "https://www.seoulnavi.com/miru/1808/",
-      "kind": "media"
-     },
-     {
-      "claim": "일본어 블로그(아메바) 연등회 방문기",
-      "url": "https://ameblo.jp/loadtokorea/entry-12966516677.html",
-      "kind": "media"
-     },
-     {
-      "claim": "AFPBB 일본어판 서울 연등회 보도",
-      "url": "https://www.afpbb.com/articles/-/3635469",
-      "kind": "media"
-     },
-     {
-      "claim": "일본어 위키백과 연등회(燃灯会) 문서",
-      "url": "https://ja.wikipedia.org/wiki/%E7%87%83%E7%81%AF%E4%BC%9A",
-      "kind": "media"
-     }
-    ]
-   },
-   {
     "ko": "포항국제불빛축제",
     "score": 4,
     "commerce": false,
@@ -820,6 +700,30 @@
       "claim": "서울신문: 충남도, 일본 방문해 대백제전(백제문화제) 일본인 관광객 유치 프로모션",
       "url": "https://www.seoul.co.kr/news/society/2023/05/28/20230528500028",
       "kind": "target"
+     }
+    ]
+   },
+   {
+    "ko": "연등회",
+    "score": 3,
+    "commerce": false,
+    "status": "confirmed",
+    "ids": [],
+    "reasons": [
+     {
+      "claim": "서울나비 일본어 연등회 소개",
+      "url": "https://www.seoulnavi.com/miru/1808/",
+      "kind": "media"
+     },
+     {
+      "claim": "일본어 블로그(아메바) 연등회 방문기",
+      "url": "https://ameblo.jp/loadtokorea/entry-12966516677.html",
+      "kind": "media"
+     },
+     {
+      "claim": "AFPBB 일본어판 서울 연등회 보도",
+      "url": "https://www.afpbb.com/articles/-/3635469",
+      "kind": "media"
      }
     ]
    },
@@ -948,27 +852,6 @@
      {
       "claim": "서울나비 '지방 이벤트 연간 정보'(일본어)에 강릉단오제 수록",
       "url": "https://www.seoulnavi.com/special/5048476",
-      "kind": "media"
-     }
-    ]
-   },
-   {
-    "ko": "강릉커피축제",
-    "score": 2,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [
-     "2007560"
-    ],
-    "reasons": [
-     {
-      "claim": "서울나비 '지방 이벤트 연간 정보'(일본어)에 강릉커피축제 수록",
-      "url": "https://www.seoulnavi.com/special/5048476",
-      "kind": "media"
-     },
-     {
-      "claim": "강릉시 일본어 뉴스레터 커피 특집(커피축제 언급)",
-      "url": "https://www.gn.go.kr/tour/E-NewsLetter/2518/jpn/1page.html",
       "kind": "media"
      }
     ]
@@ -1193,61 +1076,6 @@
     ]
    },
    {
-    "ko": "대구치맥페스티벌",
-    "score": 4,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [
-     "1827968"
-    ],
-    "reasons": [
-     {
-      "claim": "신랑 기사: 대구치맥페스티벌이 중국인 관광객용 열차 등 유치 시도(사드 여파로 취소)",
-      "url": "https://mil.sina.cn/2016-07-30/detail-ifxunuyk4144333.d.html",
-      "kind": "media"
-     },
-     {
-      "claim": "중국어 한국여행 사이트 韩游网 대구치맥페스티벌 소개",
-      "url": "https://www.hanyouwang.com/news/detail_5720.html",
-      "kind": "media"
-     },
-     {
-      "claim": "경북일보: 대구시, 치맥페스티벌에 중국 왕홍 초청해 중국 SNS 홍보 + 대구-홍콩 직항 탑승객 대상 글로벌존 연계 프로모션",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4077182",
-      "kind": "target"
-     }
-    ]
-   },
-   {
-    "ko": "연등회",
-    "score": 4,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [],
-    "reasons": [
-     {
-      "claim": "서울시 중문(간체) 공식사이트 연등회 소개",
-      "url": "https://chinese.seoul.go.kr/%E7%87%83%E7%81%AF%E4%BC%9A/",
-      "kind": "media"
-     },
-     {
-      "claim": "중국어 위키백과(간체) 연등회 문서",
-      "url": "https://zh.wikipedia.org/zh-hans/%E7%87%83%E7%81%AF%E4%BC%9A",
-      "kind": "media"
-     },
-     {
-      "claim": "아주경제 중문판 2025 연등회 서울 개최 기사",
-      "url": "https://www.ajudaily.com/view/20250427091105992",
-      "kind": "media"
-     },
-     {
-      "claim": "중국어 한국여행 사이트 韩游网 연등회 소개",
-      "url": "https://www.hanyouwang.com/news/detail_5671.html",
-      "kind": "media"
-     }
-    ]
-   },
-   {
     "ko": "진주남강유등축제",
     "score": 4,
     "commerce": false,
@@ -1295,28 +1123,23 @@
     ]
    },
    {
-    "ko": "안동국제탈춤페스티벌",
+    "ko": "대구치맥페스티벌",
     "score": 3,
     "commerce": false,
     "status": "confirmed",
     "ids": [
-     "692714"
+     "1827968"
     ],
     "reasons": [
      {
-      "claim": "공자학원(ci.cn) 안동국제탈춤페스티벌 참가 기사",
-      "url": "https://ci.cn/site/1261018000/kyxw/14632",
+      "claim": "신랑 기사: 대구치맥페스티벌이 중국인 관광객용 열차 등 유치 시도(사드 여파로 취소)",
+      "url": "https://mil.sina.cn/2016-07-30/detail-ifxunuyk4144333.d.html",
       "kind": "media"
      },
      {
-      "claim": "안동시 관광 간체 페이지 안동국제탈춤페스티벌",
-      "url": "https://www.tourandong.com/cn/sub2/sub1.cshtml",
-      "kind": "media"
-     },
-     {
-      "claim": "韩游网 2019 안동국제탈춤페스티벌 소개 기사",
-      "url": "https://www.hanyouwang.com/news/detail_6004.html",
-      "kind": "media"
+      "claim": "경북일보: 대구시, 치맥페스티벌에 중국 왕홍 초청해 중국 SNS 홍보 + 대구-홍콩 직항 탑승객 대상 글로벌존 연계 프로모션",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4077182",
+      "kind": "target"
      }
     ]
    },
@@ -1340,48 +1163,6 @@
      {
       "claim": "신화망 '한국판 모세의 기적 진도 신비의 바닷길' 화보",
       "url": "http://www.xinhuanet.com/world/2016-04/12/c_128884072.htm",
-      "kind": "media"
-     }
-    ]
-   },
-   {
-    "ko": "평창송어축제",
-    "score": 3,
-    "commerce": false,
-    "status": "est",
-    "ids": [
-     "873710"
-    ],
-    "reasons": [
-     {
-      "claim": "韩游网 '평창 겨울축제 개막'(평창송어축제) 기사",
-      "url": "https://www.hanyouwang.com/news/detail_5006.html",
-      "kind": "media"
-     },
-     {
-      "claim": "트레이지 간체 평창송어축제 당일투어",
-      "url": "https://www.trazy.com/zh-CN/experience/detail/pyeongchang-trout-festival-ice-fishing-shuttle-bus-package",
-      "kind": "ota"
-     }
-    ]
-   },
-   {
-    "ko": "강릉단오제",
-    "score": 2,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [
-     "1812008"
-    ],
-    "reasons": [
-     {
-      "claim": "중국어 위키백과(간체) 강릉단오제 문서",
-      "url": "https://zh.wikipedia.org/zh-hans/%E6%B1%9F%E9%99%B5%E7%AB%AF%E5%8D%88%E7%A5%AD",
-      "kind": "media"
-     },
-     {
-      "claim": "인민망 한국채널 '강릉단오제, 한국 제사문화 체험' 화보 기사",
-      "url": "http://korea.people.com.cn/n/2015/0619/c205551-8909000-2.html",
       "kind": "media"
      }
     ]
@@ -1465,23 +1246,58 @@
     ]
    },
    {
-    "ko": "진해군항제",
+    "ko": "안동국제탈춤페스티벌",
     "score": 2,
     "commerce": false,
     "status": "confirmed",
     "ids": [
-     "702171"
+     "692714"
     ],
     "reasons": [
      {
-      "claim": "중국어 위키백과(간체) 진해군항제 문서",
-      "url": "https://zh.wikipedia.org/zh-cn/%E9%95%87%E6%B5%B7%E5%86%9B%E6%B8%AF%E8%8A%82",
+      "claim": "공자학원(ci.cn) 안동국제탈춤페스티벌 참가 기사",
+      "url": "https://ci.cn/site/1261018000/kyxw/14632",
       "kind": "media"
      },
      {
-      "claim": "신화망 '한국 진해: 벚꽃 만개' 사진 기사(2026.4)",
-      "url": "https://www.news.cn/photo/20260402/408e629b6954493cba474e5c4bdea2cc/c.html",
+      "claim": "안동시 관광 간체 페이지 안동국제탈춤페스티벌",
+      "url": "https://www.tourandong.com/cn/sub2/sub1.cshtml",
       "kind": "media"
+     }
+    ]
+   },
+   {
+    "ko": "연등회",
+    "score": 2,
+    "commerce": false,
+    "status": "confirmed",
+    "ids": [],
+    "reasons": [
+     {
+      "claim": "서울시 중문(간체) 공식사이트 연등회 소개",
+      "url": "https://chinese.seoul.go.kr/%E7%87%83%E7%81%AF%E4%BC%9A/",
+      "kind": "media"
+     },
+     {
+      "claim": "아주경제 중문판 2025 연등회 서울 개최 기사",
+      "url": "https://www.ajudaily.com/view/20250427091105992",
+      "kind": "media"
+     }
+    ]
+   },
+   {
+    "ko": "평창송어축제",
+    "score": 2,
+    "commerce": false,
+    "status": "est",
+    "ids": [
+     "873710"
+    ],
+    "reasons": [
+     {
+      "claim": "트레이지 간체 평창송어축제 당일투어",
+      "url": "https://www.trazy.com/zh-CN/experience/detail/pyeongchang-trout-festival-ice-fishing-shuttle-bus-package",
+      "kind": "ota"
      }
     ]
    }
@@ -1529,37 +1345,6 @@
     ]
    },
    {
-    "ko": "진해군항제",
-    "score": 8,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [
-     "701457"
-    ],
-    "reasons": [
-     {
-      "claim": "대만 可樂旅遊 한국 벚꽃 상품(진해)",
-      "url": "https://www.colatour.com.tw/webDM/theme/flower/kr_sakura.html",
-      "kind": "agency"
-     },
-     {
-      "claim": "대만 전세기 관광객 진해군항제 방문(2026-04)",
-      "url": "https://v.daum.net/v/20260403113146070",
-      "kind": "agency"
-     },
-     {
-      "claim": "동남여행 2026 한국 벚꽃 상품 중 진해 벚꽃(鎮海賞櫻) 단체여행",
-      "url": "https://www.settour.com.tw/act/mkt/flower/kr.html",
-      "kind": "agency"
-     },
-     {
-      "claim": "트레이지 번체 진해 벚꽃 당일투어",
-      "url": "https://www.trazy.com/zh-TW/experience/detail/jinhae-cherry-blossom-tour-seoul-busan",
-      "kind": "ota"
-     }
-    ]
-   },
-   {
     "ko": "서울세계불꽃축제",
     "score": 7,
     "commerce": false,
@@ -1585,6 +1370,32 @@
       "claim": "인사이트: 서울관광재단·한화, 서울세계불꽃축제 해외 초청석으로 대만 관광객 유치 패키지",
       "url": "https://www.insight.co.kr/news/566114",
       "kind": "target"
+     }
+    ]
+   },
+   {
+    "ko": "진해군항제",
+    "score": 6,
+    "commerce": false,
+    "status": "confirmed",
+    "ids": [
+     "701457"
+    ],
+    "reasons": [
+     {
+      "claim": "대만 전세기 관광객 진해군항제 방문(2026-04)",
+      "url": "https://v.daum.net/v/20260403113146070",
+      "kind": "agency"
+     },
+     {
+      "claim": "동남여행 2026 한국 벚꽃 상품 중 진해 벚꽃(鎮海賞櫻) 단체여행",
+      "url": "https://www.settour.com.tw/act/mkt/flower/kr.html",
+      "kind": "agency"
+     },
+     {
+      "claim": "트레이지 번체 진해 벚꽃 당일투어",
+      "url": "https://www.trazy.com/zh-TW/experience/detail/jinhae-cherry-blossom-tour-seoul-busan",
+      "kind": "ota"
      }
     ]
    },
@@ -1799,30 +1610,6 @@
     ]
    },
    {
-    "ko": "강릉단오제",
-    "score": 3,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [],
-    "reasons": [
-     {
-      "claim": "Yahoo 대만 뉴스 '대만·한국 단오 차이, 강릉단오제' 기사",
-      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E9%9F%93%E7%AB%AF%E5%8D%88%E5%A4%A7%E4%B8%8D%E5%90%8C-%E6%B1%9F%E9%99%B5%E7%AB%AF%E5%8D%88%E7%A5%AD-%E9%9F%93%E5%9C%8B%E7%8D%A8%E7%89%B9%E7%9A%84%E9%9D%9E%E7%89%A9%E8%B3%AA%E6%96%87%E5%8C%96%E9%81%BA%E7%94%A2-011240899.html",
-      "kind": "media"
-     },
-     {
-      "claim": "대만 여행잡지 MOOK '한국 최고(最古) 단오제례' 기사(강릉)",
-      "url": "https://www.mook.com.tw/article/5481",
-      "kind": "media"
-     },
-     {
-      "claim": "중국어 위키백과(대만 정체) 강릉단오제",
-      "url": "https://zh.wikipedia.org/zh-tw/%E6%B1%9F%E9%99%B5%E7%AB%AF%E5%8D%88%E7%A5%AD",
-      "kind": "media"
-     }
-    ]
-   },
-   {
     "ko": "진도신비의바닷길축제",
     "score": 3,
     "commerce": false,
@@ -1980,25 +1767,6 @@
      {
       "claim": "대기원시보(번체) 안동국제탈춤페스티벌 10월 개최 기사",
       "url": "https://www.epochtimes.com/b5/23/9/7/n14069137.htm",
-      "kind": "media"
-     }
-    ]
-   },
-   {
-    "ko": "연등회",
-    "score": 2,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [],
-    "reasons": [
-     {
-      "claim": "서울시 번체 공식사이트 광화문 연등회 소개",
-      "url": "https://tchinese.seoul.go.kr/%E5%85%89%E5%8C%96%E9%96%80%E7%87%83%E7%87%88%E6%9C%83/",
-      "kind": "media"
-     },
-     {
-      "claim": "중국어 위키백과(대만 정체) 연등회 문서",
-      "url": "https://zh.wikipedia.org/zh-tw/%E7%87%83%E7%81%AF%E4%BC%9A",
       "kind": "media"
      }
     ]

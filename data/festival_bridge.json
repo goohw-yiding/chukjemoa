@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T09:34",
+ "generatedAt": "2026-12-07T07:10",
  "stats": {
   "en": {
    "total": 269,
@@ -164,7 +164,6 @@
     "kv": "confirmed",
     "signals": [
      "img",
-     "geo",
      "date"
     ],
     "apiId": "507599"
@@ -626,7 +625,6 @@
     "kv": "confirmed",
     "signals": [
      "img",
-     "geo",
      "date"
     ],
     "apiId": "507599"
@@ -1112,7 +1110,6 @@
     "kv": "confirmed",
     "signals": [
      "img",
-     "geo",
      "date"
     ],
     "apiId": "507599"
@@ -1544,7 +1541,6 @@
     "kv": "confirmed",
     "signals": [
      "img",
-     "geo",
      "date"
     ],
     "apiId": "507599"
