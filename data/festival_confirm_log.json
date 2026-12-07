@@ -2864,5 +2864,44 @@
   "at": "2026-12-07",
   "name": "인천어린이과학관 과학으로 자라는 어린이",
   "note": "두 번째 근거 없음 — kyeongin 1762586 1곳뿐. incheon.go.kr ecopia 3065059는 다른 행사"
+ },
+ {
+  "at": "2026-12-07",
+  "name": "부산크리스마스트리문화축제",
+  "from": "2026-12-05~2027-01-03",
+  "to": "2026-12-04~2027-01-31",
+  "place": "부산 중구 광복로·광복중앙로 일원",
+  "confirm": "교차확인(조사자 2곳 + 검증자 1곳, 기계 검증 통과)",
+  "sources": [
+   "https://www.joongdo.co.kr/web/view.php?key=20261130010010524",
+   "https://www.jungannews.com/news/article.html?no=915623",
+   "https://www.specialtimes.co.kr/news/articleView.html?idxno=492837"
+  ]
+ },
+ {
+  "at": "2026-12-07",
+  "name": "평창송어축제",
+  "from": "2026-12-31~2027-02-01",
+  "to": "2027-01-01~2027-01-31",
+  "place": "평창군 진부면 오대천 일원",
+  "confirm": "교차확인(조사자 2곳 + 검증자 1곳, 기계 검증 통과)",
+  "sources": [
+   "https://festival700.or.kr/",
+   "https://www.segye.com/newsView/20261128503335",
+   "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=97309"
+  ]
+ },
+ {
+  "at": "2026-12-07",
+  "name": "아침고요수목원 오색별빛정원전",
+  "from": "2026-12-04~2027-03-14",
+  "to": "2026-12-04~2027-03-14",
+  "place": "가평 아침고요수목원",
+  "confirm": "교차확인(조사자 2곳 + 검증자 1곳, 기계 검증 통과)",
+  "sources": [
+   "https://www.youngnong.co.kr/news/articleView.html?idxno=71730",
+   "https://www.ardentnews.co.kr/news/articleView.html?idxno=22401",
+   "https://thetravelnews.co.kr/2026/12/gapyeong-morning-calm-light-festival/"
+  ]
  }
 ]

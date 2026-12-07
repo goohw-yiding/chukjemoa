@@ -1263,7 +1263,7 @@
   "name": "평창송어축제",
   "region": "강원",
   "city": "평창군",
-  "place": "진부면 오대천 일원",
+  "place": "평창군 진부면 오대천 일원",
   "start": "2027-01-01",
   "end": "2027-01-31",
   "month": [
@@ -1271,8 +1271,13 @@
   ],
   "category": "눈",
   "desc": "얼음낚시로 즐기는 송어 축제",
-  "confirmed": false,
-  "pending": true
+  "confirmed": true,
+  "sources": [
+   "https://festival700.or.kr/",
+   "https://www.segye.com/newsView/20261128503335",
+   "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=97309"
+  ],
+  "verifiedAt": "2026-12-07"
  },
  {
   "name": "인제빙어축제",
@@ -1306,7 +1311,7 @@
   "name": "아침고요수목원 오색별빛정원전",
   "region": "경기",
   "city": "가평군",
-  "place": "아침고요수목원",
+  "place": "가평 아침고요수목원",
   "start": "2026-12-04",
   "end": "2027-03-14",
   "month": [
@@ -1317,14 +1322,19 @@
   ],
   "category": "빛",
   "desc": "수목원 전체를 밝히는 별빛 정원",
-  "confirmed": false,
-  "pending": true
+  "confirmed": true,
+  "sources": [
+   "https://www.youngnong.co.kr/news/articleView.html?idxno=71730",
+   "https://www.ardentnews.co.kr/news/articleView.html?idxno=22401",
+   "https://thetravelnews.co.kr/2026/12/gapyeong-morning-calm-light-festival/"
+  ],
+  "verifiedAt": "2026-12-07"
  },
  {
   "name": "부산크리스마스트리문화축제",
   "region": "부산",
   "city": "중구",
-  "place": "광복로 일원",
+  "place": "부산 중구 광복로·광복중앙로 일원",
   "start": "2026-12-04",
   "end": "2027-01-31",
   "month": [
@@ -1333,8 +1343,13 @@
   ],
   "category": "빛",
   "desc": "광복로 거리 밝히는 트리 축제",
-  "confirmed": false,
-  "pending": true
+  "confirmed": true,
+  "sources": [
+   "https://www.joongdo.co.kr/web/view.php?key=20261130010010524",
+   "https://www.jungannews.com/news/article.html?no=915623",
+   "https://www.specialtimes.co.kr/news/articleView.html?idxno=492837"
+  ],
+  "verifiedAt": "2026-12-07"
  },
  {
   "name": "호미곶한민족해맞이축전",
