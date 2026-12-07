@@ -1264,15 +1264,15 @@
   "region": "강원",
   "city": "평창군",
   "place": "진부면 오대천 일원",
-  "start": "2026-12-31",
-  "end": "2027-02-01",
+  "start": "2027-01-01",
+  "end": "2027-01-31",
   "month": [
-   12,
    1
   ],
   "category": "눈",
   "desc": "얼음낚시로 즐기는 송어 축제",
-  "confirmed": false
+  "confirmed": false,
+  "pending": true
  },
  {
   "name": "인제빙어축제",
@@ -1311,26 +1311,30 @@
   "end": "2027-03-14",
   "month": [
    12,
-   1
+   1,
+   2,
+   3
   ],
   "category": "빛",
   "desc": "수목원 전체를 밝히는 별빛 정원",
-  "confirmed": false
+  "confirmed": false,
+  "pending": true
  },
  {
   "name": "부산크리스마스트리문화축제",
   "region": "부산",
   "city": "중구",
   "place": "광복로 일원",
-  "start": "2026-12-05",
-  "end": "2027-01-03",
+  "start": "2026-12-04",
+  "end": "2027-01-31",
   "month": [
    12,
    1
   ],
   "category": "빛",
   "desc": "광복로 거리 밝히는 트리 축제",
-  "confirmed": false
+  "confirmed": false,
+  "pending": true
  },
  {
   "name": "호미곶한민족해맞이축전",
