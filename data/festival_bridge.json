@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-07T07:10",
+ "generatedAt": "2026-12-08T07:06",
  "stats": {
   "en": {
-   "total": 269,
-   "linked": 47,
-   "confirmed": 41,
+   "total": 266,
+   "linked": 48,
+   "confirmed": 42,
    "pending": 0,
-   "tbc": 4,
-   "est": 2,
+   "tbc": 5,
+   "est": 1,
    "redated": 0,
    "restored": 0,
    "review": 0,
    "removed": 0
   },
   "ja": {
-   "total": 204,
+   "total": 197,
    "linked": 43,
-   "confirmed": 39,
+   "confirmed": 40,
    "pending": 0,
    "tbc": 3,
-   "est": 1,
+   "est": 0,
    "redated": 0,
    "restored": 0,
    "review": 0,
    "removed": 0
   },
   "zh": {
-   "total": 169,
+   "total": 163,
    "linked": 34,
-   "confirmed": 31,
+   "confirmed": 32,
    "pending": 0,
    "tbc": 2,
-   "est": 1,
+   "est": 0,
    "redated": 0,
    "restored": 0,
    "review": 0,
@@ -40,10 +40,10 @@
   "tw": {
    "total": 161,
    "linked": 36,
-   "confirmed": 32,
+   "confirmed": 33,
    "pending": 0,
    "tbc": 3,
-   "est": 1,
+   "est": 0,
    "redated": 0,
    "restored": 0,
    "review": 0,
@@ -137,9 +137,19 @@
     ],
     "apiId": "507454"
    },
+   "655023": {
+    "ko": "영동곶감축제",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "650690"
+   },
    "661861": {
     "ko": "평창송어축제",
-    "kv": "est",
+    "kv": "confirmed",
     "signals": [
      "img",
      "tel",
@@ -611,7 +621,7 @@
    },
    "650031": {
     "ko": "평창송어축제",
-    "kv": "est",
+    "kv": "confirmed",
     "signals": [
      "img",
      "tel",
@@ -1222,7 +1232,7 @@
    },
    "873710": {
     "ko": "평창송어축제",
-    "kv": "est",
+    "kv": "confirmed",
     "signals": [
      "img",
      "tel",
@@ -1589,7 +1599,7 @@
    },
    "874760": {
     "ko": "평창송어축제",
-    "kv": "est",
+    "kv": "confirmed",
     "signals": [
      "img",
      "tel",

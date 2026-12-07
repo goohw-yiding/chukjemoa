@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-07T07:10",
+ "updated": "2026-12-08T07:06",
  "posts": [
+  {
+   "id": "224507127287",
+   "title": "영덕장날 — 이번 주 경상 오일장(12/7~12/13) 날짜와 수요일 영덕장·일요일 강구장, 대게거리·해맞이공원",
+   "date": "2026-12-07",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224507127287",
+   "targets": [
+    "/jangteo/yeongdeok/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224507052723",
+   "title": "순창장날 — 이번 주 전라 오일장(12/7~12/13) 날짜와 금요일 순창장·일요일 복흥장, 강천산 5,000원",
+   "date": "2026-12-07",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224507052723",
+   "targets": [
+    "/jangteo/sunchang/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224506976089",
+   "title": "영동장날 — 이번 주 충청 오일장(12/7~12/13) 날짜와 수요일 영동장·일요일 추풍령장, 와인터널 5,000원",
+   "date": "2026-12-07",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224506976089",
+   "targets": [
+    "/jangteo/yeongdong/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224506890222",
+   "title": "고성장날 — 이번 주 강원 오일장(12/7~12/13) 날짜와 토요일 간성장, 떡메치기·화진포·통일전망대 요금",
+   "date": "2026-12-07",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224506890222",
+   "targets": [
+    "/jangteo/goseong/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224506822664",
+   "title": "안성장날 — 이번 주 수도권 오일장(12/7~12/13) 날짜와 토요일 안성장, 장터국밥·안성맞춤박물관 코스",
+   "date": "2026-12-07",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224506822664",
+   "targets": [
+    "/jangteo/anseong/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224506757239",
+   "title": "함평 겨울빛축제 2026 일정 — 12월 18일~31일 무료, 오후 4~9시·이승기 개막 공연과 주차",
+   "date": "2026-12-07",
+   "cat": "축제총정리",
+   "url": "https://blog.naver.com/goohw/224506757239",
+   "targets": [
+    "/winter/light/"
+   ],
+   "fest": null
+  },
   {
    "id": "224506304748",
    "title": "무주장날 — 반딧불장터 1·6일, 12월·1월 장날 달력과 주말 장, 반디랜드·머루와인동굴 요금",
@@ -98,7 +164,7 @@
    "targets": [
     "/2026-12/"
    ],
-   "fest": "busanbeuritjimaraton"
+   "fest": "yangpyeongbingsongeochukje"
   },
   {
    "id": "224503939012",

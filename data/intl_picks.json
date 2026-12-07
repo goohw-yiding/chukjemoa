@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "rule": "근거 점수 2 이상 · 언어당 최대 25",
  "langs": {
   "en": [
@@ -350,7 +350,7 @@
     "ko": "평창송어축제",
     "score": 3,
     "commerce": false,
-    "status": "est",
+    "status": "confirmed",
     "ids": [
      "661861"
     ],
@@ -778,7 +778,7 @@
     "ko": "평창송어축제",
     "score": 3,
     "commerce": false,
-    "status": "est",
+    "status": "confirmed",
     "ids": [
      "650031"
     ],
@@ -1289,7 +1289,7 @@
     "ko": "평창송어축제",
     "score": 2,
     "commerce": false,
-    "status": "est",
+    "status": "confirmed",
     "ids": [
      "873710"
     ],
@@ -1552,7 +1552,7 @@
     "ko": "평창송어축제",
     "score": 4,
     "commerce": false,
-    "status": "est",
+    "status": "confirmed",
     "ids": [
      "874760"
     ],
