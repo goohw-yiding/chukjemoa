@@ -20,6 +20,7 @@ const KEY = (() => {
   }
   throw new Error('apikeys.json 의 kakao_rest 없음');
 })();
+const { parseAddr } = require('./region.js');
 const OUT = path.join(__dirname, 'data', 'train_station_geo.json');
 
 function get(p) {
@@ -60,8 +61,9 @@ const q = n => FIX[n] || (n.replace(/\(.*\)$/, '') + '역');
     out[n] = {
       x: +(+pick.x).toFixed(6), y: +(+pick.y).toFixed(6),
       place: pick.place_name, addr: pick.address_name,
-      sido: (pick.address_name || '').split(' ')[0] || '',
-      sigungu: (pick.address_name || '').split(' ')[1] || ''
+      // ⚠️ 자체 split 파서 금지 — 「전남광주통합특별시」가 그대로 sido에 들어갔다(2026-12-08). region.js 로 판정.
+      sido: parseAddr(pick.address_name || '').sido || '',
+      sigungu: parseAddr(pick.address_name || '').sigungu || ''
     };
     await new Promise(r2 => setTimeout(r2, 90));
   }
