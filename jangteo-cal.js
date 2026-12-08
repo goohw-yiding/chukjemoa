@@ -47,6 +47,7 @@ function btn(scope, label, title, url, markets, esc, i) {
 const CSS = `<style>
 .jtc-btn{display:inline-flex;align-items:center;gap:4px;border:1px solid #2E9E5B;background:#fff;color:#1f6f43;border-radius:999px;padding:7px 14px;font-size:.92rem;font-weight:600;cursor:pointer;margin:6px 6px 0 0}
 .jtc-btn:active{background:#eaf6ef}
+.jtc-season{background:#f0fdf4;border-left:4px solid #2E9E5B;border-radius:8px;padding:10px 12px;margin:12px 0;font-size:.95rem;line-height:1.7}.jtc-season a{color:#4b5563;font-size:.85rem}
 .jtc-row{margin:10px 0 4px}.jtc-hint{color:#6b7280;font-size:.85rem;margin:4px 0 0}
 .jtc-exc{border:1px solid #f59e0b;background:#fffbeb;border-radius:12px;padding:12px 14px;margin:12px 0}
 .jtc-exc-t{font-weight:700;margin-bottom:6px}.jtc-exc ul{margin:0;padding-left:18px}.jtc-src{color:#6b7280;font-size:.85rem;margin-left:6px}
@@ -96,4 +97,21 @@ document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.targe
  var h=b.parentNode&&b.parentNode.querySelector('.jtc-hint');if(h)h.textContent='받은 파일을 열면 휴대폰 캘린더에 앞으로 90일 장날이 들어갑니다.';}catch(e){}
 });})();`;
 
-module.exports = { loadExceptions, exceptionsHtml, btn, CSS, BAND_JS, CAL_JS };
+// 🥬 2026-12-08 P4 — «이달 제철» 한 줄. data/jangteo_season.json 의 그 달 품목(정부 기관 선정, 출처 있는 것만).
+//   시장 «파는 것»(공공데이터 famous)에 그 품목이 있으면 시장 이름을 같이 적는다 — 없으면 전국 목록만.
+function loadSeason(ROOT, TODAY) {
+  try { const j = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/jangteo_season.json'), 'utf8'));
+    return (j.months || {})[TODAY.slice(0, 7)] || []; } catch (e) { return []; }
+}
+function seasonHtml(items, markets, M, esc) {
+  items = (items || []).filter(x => x && x.name && x.src && x.checked);
+  if (!items.length) return '';
+  const groups = {}; items.forEach(x => { (groups[x.by] = groups[x.by] || []).push(x); });
+  const list = Object.keys(groups).map(by => `<b>${groups[by].map(x => esc(x.name)).join('·')}</b>(<a href="${esc(groups[by][0].src)}" target="_blank" rel="noopener nofollow">${esc(by)}</a>)`).join(' · ');
+  const hit = [];
+  // «굴비»는 굴이 아니다 — 굴 뒤에 «비»가 오면 빼고 센다
+  (markets || []).forEach(m => { const f = String(m.famous || ''); const got = items.filter(x => new RegExp(x.name + (x.name === '굴' ? '(?!비)' : '')).test(f)).map(x => x.name); if (got.length) hit.push(`${esc(m.name)}(${got.map(esc).join('·')})`); });
+  return `<p class="jtc-season">🥬 <b>${M}월 제철</b> — ${list}.${hit.length ? ` 이 지역 장 가운데 <b>${hit.slice(0, 3).join(', ')}</b>은 공공데이터에 판매 품목으로 올라 있습니다.` : ''}</p>`;
+}
+
+module.exports = { loadExceptions, exceptionsHtml, btn, CSS, BAND_JS, CAL_JS, loadSeason, seasonHtml };

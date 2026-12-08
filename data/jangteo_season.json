@@ -1,0 +1,11 @@
+{
+  "about": "오일장 시·군 페이지의 «이달 제철» 한 줄. 정부 기관이 고른 품목만 넣는다(출처 src·확인일 checked 필수). 출처 없는 품목은 넣지 않는다. 그 달 키(YYYY-MM)가 없으면 페이지에 아무것도 안 나온다 — 매달 말에 다음 달 것을 넣을 것. 설명은 jangteo-cal.js 의 seasonHtml.",
+  "months": {
+    "2026-12": [
+      { "name": "굴", "kind": "수산물", "by": "해양수산부 12월 이달의 수산물", "src": "https://www.wikitree.co.kr/articles/1179693", "checked": "2026-12-08", "note": "해수부 11/30 발표를 보도한 기사(2026-12-02)" },
+      { "name": "숭어", "kind": "수산물", "by": "해양수산부 12월 이달의 수산물", "src": "https://www.wikitree.co.kr/articles/1179693", "checked": "2026-12-08", "note": "해수부 11/30 발표를 보도한 기사(2026-12-02)" },
+      { "name": "감귤", "kind": "농산물", "by": "농림축산식품부 12월 이달의 농산물", "src": "https://m.korea.kr/news/policyNewsView.do?newsId=148909013", "checked": "2026-12-08", "note": "정책브리핑 2022-12-02 게시분(농식품부·농정원). 2026년 12월 선정 목록은 아직 못 찾음" },
+      { "name": "고구마", "kind": "농산물", "by": "농림축산식품부 12월 이달의 농산물", "src": "https://m.korea.kr/news/policyNewsView.do?newsId=148909013", "checked": "2026-12-08", "note": "정책브리핑 2022-12-02 게시분(농식품부·농정원). 2026년 12월 선정 목록은 아직 못 찾음" }
+    ]
+  }
+}

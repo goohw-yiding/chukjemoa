@@ -52,6 +52,7 @@ function build(ctx) {
   const SITE_NAME = ctx.SITE_NAME || '축제모아';
   const URLS = [];
   const EXC = JTC.loadExceptions(ROOT, TODAY);
+  const SEASON = JTC.loadSeason(ROOT, TODAY);
   const dgOf = m => [...new Set((m.daysNum || []).map(d => d % 10))].sort((a, b) => (a || 10) - (b || 10)).join('');
   const calM = m => [m.name, dgOf(m), m.addr || '', m.park || ''];
   URLS.meta = [];   // 시·도 페이지가 읽어 갈 목록 (시·도별 시·군 링크)
@@ -243,6 +244,7 @@ ${soon ? `<div class="jsg-next">
 <div class="jsg-next-m">${esc(soon.m.name)}${soonChip}</div>
 </div>` : ''}
 ${JTC.exceptionsHtml(exc, esc)}
+${JTC.seasonHtml(SEASON, withDay, M, esc)}
 <div class="jtc-row">${JTC.btn('city', `📅 ${esc(city)} 장날 전부 캘린더에 넣기`, `${city} 장날`, `/jangteo/${slug}/`, withDay.map(calM), esc)}<p class="jtc-hint">누르면 앞으로 90일치 장날이 휴대폰 캘린더에 종일 일정으로 들어갑니다. 검색하지 않아도 장날 아침에 알 수 있어요.</p></div>
 
 ${/* ⚠️ 제목과 내용이 «같은 말»이어야 한다 — 두 달치로 만들었다가 석 달치로 늘리고
