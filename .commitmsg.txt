@@ -1,9 +1,9 @@
-영어 주간 12/2: 목표 지표를 4주 주평균으로 재설정, 겨울 축제 5장 보강(빛초롱·광화문마켓·서울라이트 종료일 교정·평창송어+Creatrip 15802·양평빙송어)
+ja 주간(12/8): 겨울 행사 날짜 대조 7건(맞음 5·미확인 2), 일본어 이름 3건, 크리스마스 연휴에 서울라이트 DDP
 
-- en_goals.json: 사이트 전체 구글 급감 미회복(12/1 판정) → 90일 누적 대신 최근 4주 주평균 클릭 3(2027-01-31) 목표, _en_agenda.py pace4w 모드
-- festivals_en_fix.json: 1121607·3043397·4135897(종료 1/3→1/10)·661861(aff Creatrip 15802, until 20270128)·1876890 note/desc, 끝난 3건 note 정리(항목 유지)
-- festivals_en_checked.json: 9건 기록(맞음 4·교정 1·미확인 4)
-- en/ 재빌드
+- 맞음: 서울라이트 DDP 겨울 2640874(메인 12/17~31, 코리아타임스 12/2·서울시 미디어허브 11/25) · 럭키칠곡 크리스마스 마켓 4153641(12/1~1/10, 마켓 12/5·12/24~26 — 대구신문·대경일보 12/1, 12/1 미확인 해소) · 횡성 트윙클 크리스마스가든 4181749(12/18~27, 강원도민일보 12/2) · 온천천 빛축제 3434800(12/18~2/10, 브릿지경제 12/1) · 영동곶감축제 650690(2027-01-22~24, 국제뉴스 10/13)
+- 미확인: 익산 크리스마스 마켓 4178087 · 울산 성남동 눈꽃축제 2933428 (달력 그대로)
+- 일본어 이름(fix name.ja): ソウルライトDDP · 温泉川光祭り · 永同干し柿祭り
+- /ja/closed/christmas/: 「ソウルライトDDP」 한 줄 추가(ja-holiday.js EXTRA christmas)
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_012MFxCKkaXMk9rfvY1BkLSS
+Claude-Session: https://claude.ai/code/session_012MFxCKDQYU647abzRoy9Zq
