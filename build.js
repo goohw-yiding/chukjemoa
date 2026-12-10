@@ -4262,6 +4262,17 @@ const REF_NATIONAL = [
   ['https://www.data.go.kr/', '공공데이터포털', '축제·반려동물 동반·무장애 정보 개방 데이터 원본']
 ];
 const POST_REFS = {
+  // 이주의 축제모아 Vol.13 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-12-10 확인)
+  'chukjemoa-weekly-vol13': [
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=488467', '스페셜타임스', '해운대 빛축제(제13회) 11월 28일~2027년 1월 10일 구남로·해운대해수욕장 일대, 18~23시, 무료'],
+    ['https://www.news-wa.com/article/travel/tour-korea/2026/11/30/20261130500039', '뉴스와', '양평빙송어축제 12월 5일~2027년 3월 7일 양평 수미마을(봉상2리), 10~17시, 유료'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=493852', '스페셜타임스', '서울빛초롱축제 12월 11일~2027년 1월 31일 청계광장~삼일교, 18~23시, 무료'],
+    ['https://www.heraldk.com/article/2026120318410752787', '헤럴드경제', '서울빛초롱축제·광화문 마켓 12월 11일 개막, 12월 12일 서울윈터페스티벌 개막식'],
+    ['https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732', '한국관광공사', '2026 서울빛초롱축제 안내(12월 11일~2027년 1월 31일, 청계천)'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=487993', '스페셜타임스', '울산 크리스마스 마켓 11월 27일~12월 26일 울산대공원 풍차 일대, 18~22시, 무료, 금·토 운영'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=487431', '스페셜타임스', '크리스마스 빌리지 부산 2026 11월 26일~12월 25일 영화의전당, 유료 티켓'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=493849', '스페셜타임스', '논산양촌곶감축제(제24회) 12월 11~13일 양촌리 체육공원, 10~18시']
+  ],
   // 이주의 축제모아 Vol.12 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-12-03 확인)
   'chukjemoa-weekly-vol12': [
     ['https://www.news-wa.com/article/travel/tour-korea/2026/11/16/20261116500022', '뉴스와', '해운대 빛축제 11월 28일~2027년 1월 10일 해운대해수욕장·구남로, 18~23시, 무료'],
