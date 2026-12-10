@@ -1,1 +1,24 @@
-{}
+{
+ "호미곶한민족해맞이축전": {
+  "start": "2026-12-31",
+  "end": "2027-01-01",
+  "place": "",
+  "sources": [
+   "https://www.hidomin.com/news/articleView.html?idxno=732124",
+   "https://www.kpinews.kr/newsView/1065593256965235"
+  ],
+  "proposedAt": "2026-12-10",
+  "from": "2026-12-31~2027-01-01"
+ },
+ "2026 캠핑요리축제": {
+  "start": "2026-06-12",
+  "end": "2026-06-14",
+  "place": "",
+  "sources": [
+   "https://campingcook.isplus.com/",
+   "https://www.ktriptips.com/kor/festival/2812160"
+  ],
+  "proposedAt": "2026-12-10",
+  "from": "2026-06-12~2026-06-14"
+ }
+}

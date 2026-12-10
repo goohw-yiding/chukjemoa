@@ -1364,7 +1364,8 @@
   ],
   "category": "기타",
   "desc": "한반도 최동단 새해 일출 축전",
-  "confirmed": false
+  "confirmed": false,
+  "pending": true
  },
  {
   "name": "성산일출축제",
@@ -2549,7 +2550,8 @@
   "category": "문화",
   "desc": "2026 캠핑요리축제는 일간스포츠와 이데일리가 공동 주최하는 캠핑 체류형 요리 축제이다. 2026년 6월 12일부터 6월 14일까지 3일간 경기도 파주시 평화누리캠핑장에서 개최되며 전국의 캠핑 참가",
   "confirmed": false,
-  "apiSource": "TourAPI «2026 캠핑요리축제» id 2812160"
+  "apiSource": "TourAPI «2026 캠핑요리축제» id 2812160",
+  "pending": true
  },
  {
   "name": "음성품바축제",
