@@ -1364,8 +1364,13 @@
   ],
   "category": "기타",
   "desc": "한반도 최동단 새해 일출 축전",
-  "confirmed": false,
-  "pending": true
+  "confirmed": true,
+  "sources": [
+   "https://www.hidomin.com/news/articleView.html?idxno=732124",
+   "https://www.kpinews.kr/newsView/1065593256965235",
+   "https://www.reportera.co.kr/travel/pohang-homigot-new-year-sunrise/"
+  ],
+  "verifiedAt": "2026-12-10"
  },
  {
   "name": "성산일출축제",
@@ -2541,7 +2546,7 @@
   "name": "2026 캠핑요리축제",
   "region": "경기",
   "city": "파주시",
-  "place": "경기도 파주시 문산읍 마정리 1153-3",
+  "place": "파주 평화누리캠핑장",
   "start": "2026-06-12",
   "end": "2026-06-14",
   "month": [
@@ -2549,9 +2554,14 @@
   ],
   "category": "문화",
   "desc": "2026 캠핑요리축제는 일간스포츠와 이데일리가 공동 주최하는 캠핑 체류형 요리 축제이다. 2026년 6월 12일부터 6월 14일까지 3일간 경기도 파주시 평화누리캠핑장에서 개최되며 전국의 캠핑 참가",
-  "confirmed": false,
+  "confirmed": true,
   "apiSource": "TourAPI «2026 캠핑요리축제» id 2812160",
-  "pending": true
+  "sources": [
+   "https://campingcook.isplus.com/",
+   "https://www.ktriptips.com/kor/festival/2812160",
+   "http://www.sukbakmagazine.com/news/articleView.html?idxno=68456"
+  ],
+  "verifiedAt": "2026-12-10"
  },
  {
   "name": "음성품바축제",

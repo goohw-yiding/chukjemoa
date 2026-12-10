@@ -2958,5 +2958,31 @@
   "at": "2026-12-10",
   "name": "인천어린이과학관 과학으로 자라는 어린이",
   "note": "두 번째 근거 없음 — ktriptips 1806117은 제목이 «신나는 어린이날»(2026-05-05, 공공데이터 동일 출처). kyeongin 1762586 외 독립 자료 없음"
+ },
+ {
+  "at": "2026-12-10",
+  "name": "호미곶한민족해맞이축전",
+  "from": "2026-12-31~2027-01-01",
+  "to": "2026-12-31~2027-01-01",
+  "place": "호미곶 해맞이광장",
+  "confirm": "교차확인(조사자 2곳 + 검증자 1곳, 기계 검증 통과)",
+  "sources": [
+   "https://www.hidomin.com/news/articleView.html?idxno=732124",
+   "https://www.kpinews.kr/newsView/1065593256965235",
+   "https://www.reportera.co.kr/travel/pohang-homigot-new-year-sunrise/"
+  ]
+ },
+ {
+  "at": "2026-12-10",
+  "name": "2026 캠핑요리축제",
+  "from": "2026-06-12~2026-06-14",
+  "to": "2026-06-12~2026-06-14",
+  "place": "파주 평화누리캠핑장",
+  "confirm": "교차확인(조사자 2곳 + 검증자 1곳, 기계 검증 통과)",
+  "sources": [
+   "https://campingcook.isplus.com/",
+   "https://www.ktriptips.com/kor/festival/2812160",
+   "http://www.sukbakmagazine.com/news/articleView.html?idxno=68456"
+  ]
  }
 ]
