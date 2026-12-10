@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T07:05",
+ "generatedAt": "2026-12-10T16:17",
  "stats": {
   "en": {
    "total": 266,
@@ -151,7 +151,6 @@
     "ko": "평창송어축제",
     "kv": "confirmed",
     "signals": [
-     "img",
      "tel",
      "geo",
      "date"
@@ -623,7 +622,6 @@
     "ko": "평창송어축제",
     "kv": "confirmed",
     "signals": [
-     "img",
      "tel",
      "geo",
      "date"
@@ -1234,7 +1232,6 @@
     "ko": "평창송어축제",
     "kv": "confirmed",
     "signals": [
-     "img",
      "tel",
      "geo",
      "date"
@@ -1601,7 +1598,6 @@
     "ko": "평창송어축제",
     "kv": "confirmed",
     "signals": [
-     "img",
      "tel",
      "geo",
      "date"
