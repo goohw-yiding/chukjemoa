@@ -62,6 +62,19 @@
       "ja": true
     }
   },
+  "650690": {
+    "name": {
+      "ja": "永同干し柿祭り",
+      "tw": "永同柿餅節",
+      "zh": "永同柿饼节"
+    },
+    "src_ja": "공식 일본어 명칭 없음 — 永同(일본어 TourAPI 永同蘭渓国楽祭り 표기) + 곶감=干し柿 뜻 번역. 2027-01-22~24 확인(국제뉴스 10/13)",
+    "at_ja": "2026-12-08",
+    "src": "https://www.gukjenews.com/news/articleView.html?idxno=3719485",
+    "at": "2026-12-08",
+    "src_zh": "공식 중문 명칭 없음 — 영동=永同 + 곶감=柿餅(논산 양촌곶감과 같은 표기) 뜻 번역",
+    "at_zh": "2026-12-11"
+  },
   "952988": {
     "name": {
       "ja": "百済文化祭",
@@ -71,6 +84,16 @@
     "at": "2026-10-06",
     "src": "name only (날짜는 그대로) — 宮中文化祝典: japanese.korea.net 표기, 나머지는 뜻 번역",
     "src_zh": "백제문화제재단 중문 https://www.baekje.org/chn/"
+  },
+  "1032770": {
+    "name": {
+      "tw": "釜山國際魔術節",
+      "zh": "釜山国际魔术节"
+    },
+    "src_zh": "공식 중문 명칭 없음 — 뜻 번역(부산·국제·매직·페스티벌)",
+    "at_zh": "2026-12-11",
+    "src": "name only (날짜는 그대로)",
+    "at": "2026-12-11"
   },
   "1095732": {
     "name": {
@@ -143,6 +166,15 @@
     "at": "2026-10-13",
     "src": "name only (날짜는 그대로)",
     "src_zh": "인천공항 공식 중문 페이지 https://www.airport.kr/ap_ch/1732/subview.do 「王室出行」"
+  },
+  "2640874": {
+    "name": {
+      "ja": "ソウルライトDDP"
+    },
+    "src_ja": "공식 일본어 명칭 없음 — 행사명 「Seoul Light DDP」 음역(일본어 TourAPI 「ソウルライト光化門」 표기 방식). 2026-12-17~12-31 확인(코리아타임스 12/2·서울시 미디어허브 11/25)",
+    "at_ja": "2026-12-08",
+    "src": "https://www.koreatimes.co.kr/lifestyle/people-events/20261202/dongdaemun-design-plaza-to-transform-into-giant-christmas-gift-box-for-seoul-light-festival",
+    "at": "2026-12-08"
   },
   "2641128": {
     "name": {
@@ -251,6 +283,19 @@
     "src_zh": "뜻 번역(관광공사 咸平蝴蝶節/咸平蝴蝶庆典 표기 방식에 맞춤 — 공식 중문명 못 찾음)",
     "at_zh": "2026-11-20"
   },
+  "3434800": {
+    "name": {
+      "ja": "温泉川光祭り",
+      "tw": "溫泉川燈光節",
+      "zh": "温泉川灯光节"
+    },
+    "src_ja": "공식 일본어 명칭 없음 — 온천천(温泉川) 한자 + 뜻 번역. 2026-12-18~2027-02-10 확인(동래구 발표, 브릿지경제 12/1)",
+    "at_ja": "2026-12-08",
+    "src": "https://www.viva100.com/article/20261201501291",
+    "at": "2026-12-08",
+    "src_zh": "공식 중문 명칭 없음 — 온천천=溫泉川(동래 온천천) + 빛 축제 뜻 번역. 2026-12-18~2027-02-10 확인(부산시 12/2)",
+    "at_zh": "2026-12-11"
+  },
   "3437916": {
     "name": {
       "ja": "クリスマスビレッジ釜山"
@@ -329,32 +374,5 @@
     "src": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500625",
     "at": "2026-11-03"
   },
-  "_readme": "외국어(중국어·일본어·스페인어) 달력 교정 — intl.js 가 매일 빌드 때 읽는다. {TourAPI 국문 id: {start:'YYYY-MM-DD', end, src:'공식 근거 URL', at:'확인일', cancel:true(취소·연기), name:{tw,zh,ja,es}(공식 번역이 없을 때 붙이는 이름)}}. 공식 발표로 확인한 것만 넣는다. 영어는 festivals_en_fix.json 이 따로 있다.",
-  "2640874": {
-    "name": {
-      "ja": "ソウルライトDDP"
-    },
-    "src_ja": "공식 일본어 명칭 없음 — 행사명 「Seoul Light DDP」 음역(일본어 TourAPI 「ソウルライト光化門」 표기 방식). 2026-12-17~12-31 확인(코리아타임스 12/2·서울시 미디어허브 11/25)",
-    "at_ja": "2026-12-08",
-    "src": "https://www.koreatimes.co.kr/lifestyle/people-events/20261202/dongdaemun-design-plaza-to-transform-into-giant-christmas-gift-box-for-seoul-light-festival",
-    "at": "2026-12-08"
-  },
-  "3434800": {
-    "name": {
-      "ja": "温泉川光祭り"
-    },
-    "src_ja": "공식 일본어 명칭 없음 — 온천천(温泉川) 한자 + 뜻 번역. 2026-12-18~2027-02-10 확인(동래구 발표, 브릿지경제 12/1)",
-    "at_ja": "2026-12-08",
-    "src": "https://www.viva100.com/article/20261201501291",
-    "at": "2026-12-08"
-  },
-  "650690": {
-    "name": {
-      "ja": "永同干し柿祭り"
-    },
-    "src_ja": "공식 일본어 명칭 없음 — 永同(일본어 TourAPI 永同蘭渓国楽祭り 표기) + 곶감=干し柿 뜻 번역. 2027-01-22~24 확인(국제뉴스 10/13)",
-    "at_ja": "2026-12-08",
-    "src": "https://www.gukjenews.com/news/articleView.html?idxno=3719485",
-    "at": "2026-12-08"
-  }
+  "_readme": "외국어(중국어·일본어·스페인어) 달력 교정 — intl.js 가 매일 빌드 때 읽는다. {TourAPI 국문 id: {start:'YYYY-MM-DD', end, src:'공식 근거 URL', at:'확인일', cancel:true(취소·연기), name:{tw,zh,ja,es}(공식 번역이 없을 때 붙이는 이름)}}. 공식 발표로 확인한 것만 넣는다. 영어는 festivals_en_fix.json 이 따로 있다."
 }
