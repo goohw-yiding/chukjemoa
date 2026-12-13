@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-13T09:35",
+ "generatedAt": "2026-12-14T07:12",
  "stats": {
   "en": {
    "total": 266,
-   "linked": 48,
+   "linked": 47,
    "confirmed": 42,
    "pending": 0,
-   "tbc": 5,
+   "tbc": 4,
    "est": 1,
    "redated": 0,
-   "restored": 0,
+   "restored": 1,
    "review": 0,
    "removed": 0
   },
   "ja": {
    "total": 197,
-   "linked": 43,
+   "linked": 42,
    "confirmed": 40,
    "pending": 0,
-   "tbc": 3,
+   "tbc": 2,
    "est": 0,
    "redated": 0,
-   "restored": 0,
+   "restored": 1,
    "review": 0,
    "removed": 0
   },
@@ -457,17 +457,6 @@
      "date"
     ],
     "apiId": "142197"
-   },
-   "2523275": {
-    "ko": "안성 동막골 빙어축제",
-    "kv": "tbc",
-    "signals": [
-     "img",
-     "tel",
-     "geo",
-     "date"
-    ],
-    "apiId": "1765272"
    },
    "2550244": {
     "ko": "홍천강 별빛음악 맥주축제",
@@ -932,16 +921,6 @@
      "date"
     ],
     "apiId": "142197"
-   },
-   "2521629": {
-    "ko": "안성 동막골 빙어축제",
-    "kv": "tbc",
-    "signals": [
-     "img",
-     "geo",
-     "date"
-    ],
-    "apiId": "1765272"
    },
    "2544581": {
     "ko": "임실N치즈축제",
