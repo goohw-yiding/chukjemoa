@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T09:50",
+ "generatedAt": "2026-12-15T07:06",
  "stats": {
   "en": {
    "total": 498,
@@ -8,9 +8,9 @@
    "pending": 0,
    "tbc": 10,
    "est": 1,
-   "redated": 4,
+   "redated": 0,
    "restored": 0,
-   "review": 9,
+   "review": 4,
    "removed": 0
   },
   "ja": {
@@ -20,9 +20,9 @@
    "pending": 0,
    "tbc": 8,
    "est": 0,
-   "redated": 3,
+   "redated": 0,
    "restored": 0,
-   "review": 10,
+   "review": 4,
    "removed": 0
   },
   "zh": {
@@ -32,9 +32,9 @@
    "pending": 0,
    "tbc": 8,
    "est": 0,
-   "redated": 3,
+   "redated": 0,
    "restored": 0,
-   "review": 11,
+   "review": 5,
    "removed": 0
   },
   "tw": {
@@ -2178,38 +2178,11 @@
   },
   {
    "lang": "en",
-   "id": "4191049",
-   "title": "The 22nd Busan Urban Agriculture Expo",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "강서 낙동강30리 벚꽃축제"
-   ]
-  },
-  {
-   "lang": "en",
    "id": "4189711",
    "title": "Incheon Children Science Museum: Play Your Way into Science!",
    "why": "신호 1개(geo)뿐",
    "ko": [
     "인천어린이과학관 과학으로 자라는 어린이"
-   ]
-  },
-  {
-   "lang": "en",
-   "id": "4190469",
-   "title": "104th Children's Day Celebration",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
-   ]
-  },
-  {
-   "lang": "en",
-   "id": "4190973",
-   "title": "2026 Young Choreographers Creative Performance",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "D.FESTA 거리공연축제"
    ]
   },
   {
@@ -2223,29 +2196,11 @@
   },
   {
    "lang": "en",
-   "id": "4190052",
-   "title": "Comic World SUMMER 2026",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "MyK FESTA(마이케이 페스타)"
-   ]
-  },
-  {
-   "lang": "en",
    "id": "4191117",
    "title": "The 4th Dadaepo Sunset Film Festival",
    "why": "신호 1개(geo)뿐",
    "ko": [
     "부산바다축제"
-   ]
-  },
-  {
-   "lang": "en",
-   "id": "4190664",
-   "title": "Seoul Plaza, Where Culture Flows",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
    ]
   },
   {
@@ -2259,47 +2214,11 @@
   },
   {
    "lang": "ja",
-   "id": "4191050",
-   "title": "第22回釜山都市農業博覧会",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "강서 낙동강30리 벚꽃축제"
-   ]
-  },
-  {
-   "lang": "ja",
    "id": "4189712",
    "title": "仁川子ども科学館 遊んでいるうちに科学！",
    "why": "신호 1개(geo)뿐",
    "ko": [
     "인천어린이과학관 과학으로 자라는 어린이"
-   ]
-  },
-  {
-   "lang": "ja",
-   "id": "4188743",
-   "title": "2026 釜山国際ボートショー",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 대한민국 과학축제 with 부산과학축전"
-   ]
-  },
-  {
-   "lang": "ja",
-   "id": "4190470",
-   "title": "第104回こどもの日記念行事",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
-   ]
-  },
-  {
-   "lang": "ja",
-   "id": "4190974",
-   "title": "2026若手振付家創作公演",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "D.FESTA 거리공연축제"
    ]
   },
   {
@@ -2313,29 +2232,11 @@
   },
   {
    "lang": "ja",
-   "id": "4190054",
-   "title": "コミックワールド SUMMER 2026",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "MyK FESTA(마이케이 페스타)"
-   ]
-  },
-  {
-   "lang": "ja",
    "id": "4191118",
    "title": "第4回多大浦サンセット映画祭",
    "why": "신호 1개(geo)뿐",
    "ko": [
     "부산바다축제"
-   ]
-  },
-  {
-   "lang": "ja",
-   "id": "4190665",
-   "title": "文化が流れるソウル広場",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
    ]
   },
   {
@@ -2349,15 +2250,6 @@
   },
   {
    "lang": "zh",
-   "id": "4191051",
-   "title": "第22届釜山城市农业博览会",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "강서 낙동강30리 벚꽃축제"
-   ]
-  },
-  {
-   "lang": "zh",
    "id": "4189713",
    "title": "仁川儿童科学馆 玩着玩着就学到科学！",
    "why": "신호 1개(geo)뿐",
@@ -2367,47 +2259,11 @@
   },
   {
    "lang": "zh",
-   "id": "4188744",
-   "title": "2026釜山国际游艇展",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 대한민국 과학축제 with 부산과학축전"
-   ]
-  },
-  {
-   "lang": "zh",
-   "id": "4190471",
-   "title": "第104届儿童节纪念活动",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
-   ]
-  },
-  {
-   "lang": "zh",
-   "id": "4190975",
-   "title": "2026青年编舞家原创演出",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "D.FESTA 거리공연축제"
-   ]
-  },
-  {
-   "lang": "zh",
    "id": "4191019",
    "title": "2026龙谷舞蹈节",
    "why": "신호 1개(geo)뿐",
    "ko": [
     "작당페스타"
-   ]
-  },
-  {
-   "lang": "zh",
-   "id": "4190056",
-   "title": "漫画世界 SUMMER 2026",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "MyK FESTA(마이케이 페스타)"
    ]
   },
   {
@@ -2426,15 +2282,6 @@
    "why": "신호 1개(geo)뿐",
    "ko": [
     "부산바다축제"
-   ]
-  },
-  {
-   "lang": "zh",
-   "id": "4190666",
-   "title": "文化流淌的首尔广场",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
    ]
   }
  ],
