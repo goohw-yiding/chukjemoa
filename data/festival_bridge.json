@@ -1,40 +1,40 @@
 {
- "generatedAt": "2026-12-14T07:12",
+ "generatedAt": "2026-12-14T09:50",
  "stats": {
   "en": {
-   "total": 266,
-   "linked": 47,
-   "confirmed": 42,
+   "total": 498,
+   "linked": 62,
+   "confirmed": 51,
    "pending": 0,
-   "tbc": 4,
+   "tbc": 10,
    "est": 1,
-   "redated": 0,
-   "restored": 1,
-   "review": 0,
+   "redated": 4,
+   "restored": 0,
+   "review": 9,
    "removed": 0
   },
   "ja": {
-   "total": 197,
-   "linked": 42,
-   "confirmed": 40,
+   "total": 457,
+   "linked": 55,
+   "confirmed": 47,
    "pending": 0,
-   "tbc": 2,
+   "tbc": 8,
    "est": 0,
-   "redated": 0,
-   "restored": 1,
-   "review": 0,
+   "redated": 3,
+   "restored": 0,
+   "review": 10,
    "removed": 0
   },
   "zh": {
-   "total": 163,
-   "linked": 34,
-   "confirmed": 32,
+   "total": 429,
+   "linked": 48,
+   "confirmed": 40,
    "pending": 0,
-   "tbc": 2,
+   "tbc": 8,
    "est": 0,
-   "redated": 0,
+   "redated": 3,
    "restored": 0,
-   "review": 0,
+   "review": 11,
    "removed": 0
   },
   "tw": {
@@ -541,6 +541,166 @@
      "date"
     ],
     "apiId": "141578"
+   },
+   "4189640": {
+    "ko": "2026 서울식품유통대전(K푸드쇼)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3491755"
+   },
+   "4189653": {
+    "ko": "제25회 의정부음악극축제",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "141865"
+   },
+   "4189723": {
+    "ko": "ING 페스티벌",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "4058500"
+   },
+   "4189743": {
+    "ko": "2026 공예주간",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3113022"
+   },
+   "4189870": {
+    "ko": "불로초 원정대, 불로초를 찾아라!",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3488961"
+   },
+   "4190431": {
+    "ko": "2026 대한민국 과학축제 with 부산과학축전",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "2740921"
+   },
+   "4190513": {
+    "ko": "2026 캠핑요리축제",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "2812160"
+   },
+   "4190564": {
+    "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4071535"
+   },
+   "4190753": {
+    "ko": "클리퍼 레이스 기항지 행사 포트위크(PORT WEEK)",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4013337"
+   },
+   "4190765": {
+    "ko": "MyK FESTA(마이케이 페스타)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3488940"
+   },
+   "4191153": {
+    "ko": "경기도 문화사계 \"봄\" 경기 상상해 봄 페스타",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3512510"
+   },
+   "4191161": {
+    "ko": "2026 대한민국불교문화엑스포",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "2807078"
+   },
+   "4191169": {
+    "ko": "인천어린이과학관 과학으로 자라는 어린이",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "1806117"
+   },
+   "4191173": {
+    "ko": "2026 실경역사뮤지컬 의기논개",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "4058499"
+   },
+   "4234094": {
+    "ko": "사상 가로공원 벚꽃야장(野/夜) 페스티벌",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4041281"
    }
   },
   "ja": {
@@ -983,6 +1143,144 @@
      "date"
     ],
     "apiId": "141578"
+   },
+   "4189724": {
+    "ko": "ING 페스티벌",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "4058500"
+   },
+   "4189744": {
+    "ko": "2026 공예주간",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3113022"
+   },
+   "4189872": {
+    "ko": "불로초 원정대, 불로초를 찾아라!",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3488961"
+   },
+   "4190432": {
+    "ko": "2026 대한민국 과학축제 with 부산과학축전",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "2740921"
+   },
+   "4190514": {
+    "ko": "2026 캠핑요리축제",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "2812160"
+   },
+   "4190565": {
+    "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4071535"
+   },
+   "4190754": {
+    "ko": "클리퍼 레이스 기항지 행사 포트위크(PORT WEEK)",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4013337"
+   },
+   "4190766": {
+    "ko": "MyK FESTA(마이케이 페스타)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3488940"
+   },
+   "4191154": {
+    "ko": "경기도 문화사계 \"봄\" 경기 상상해 봄 페스타",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3512510"
+   },
+   "4191162": {
+    "ko": "2026 대한민국불교문화엑스포",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "2807078"
+   },
+   "4191170": {
+    "ko": "인천어린이과학관 과학으로 자라는 어린이",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "1806117"
+   },
+   "4191174": {
+    "ko": "2026 실경역사뮤지컬 의기논개",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "4058499"
+   },
+   "4234081": {
+    "ko": "사상 가로공원 벚꽃야장(野/夜) 페스티벌",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4041281"
    }
   },
   "zh": {
@@ -1340,6 +1638,155 @@
      "date"
     ],
     "apiId": "141578"
+   },
+   "4189654": {
+    "ko": "제25회 의정부음악극축제",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "141865"
+   },
+   "4189725": {
+    "ko": "ING 페스티벌",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "4058500"
+   },
+   "4189745": {
+    "ko": "2026 공예주간",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3113022"
+   },
+   "4189873": {
+    "ko": "불로초 원정대, 불로초를 찾아라!",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3488961"
+   },
+   "4190433": {
+    "ko": "2026 대한민국 과학축제 with 부산과학축전",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "2740921"
+   },
+   "4190515": {
+    "ko": "2026 캠핑요리축제",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "2812160"
+   },
+   "4190566": {
+    "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4071535"
+   },
+   "4190755": {
+    "ko": "클리퍼 레이스 기항지 행사 포트위크(PORT WEEK)",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4013337"
+   },
+   "4190767": {
+    "ko": "MyK FESTA(마이케이 페스타)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3488940"
+   },
+   "4191155": {
+    "ko": "경기도 문화사계 \"봄\" 경기 상상해 봄 페스타",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3512510"
+   },
+   "4191163": {
+    "ko": "2026 대한민국불교문화엑스포",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "2807078"
+   },
+   "4191171": {
+    "ko": "인천어린이과학관 과학으로 자라는 어린이",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "1806117"
+   },
+   "4191175": {
+    "ko": "2026 실경역사뮤지컬 의기논개",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "4058499"
+   },
+   "4234091": {
+    "ko": "사상 가로공원 벚꽃야장(野/夜) 페스티벌",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4041281"
    }
   },
   "tw": {
@@ -1719,7 +2166,278 @@
    }
   }
  },
- "review": [],
+ "review": [
+  {
+   "lang": "en",
+   "id": "4190688",
+   "title": "2025 K-Wave Dance Festival",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "차 없는 잠수교 뚜벅뚜벅 축제"
+   ]
+  },
+  {
+   "lang": "en",
+   "id": "4191049",
+   "title": "The 22nd Busan Urban Agriculture Expo",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "강서 낙동강30리 벚꽃축제"
+   ]
+  },
+  {
+   "lang": "en",
+   "id": "4189711",
+   "title": "Incheon Children Science Museum: Play Your Way into Science!",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "인천어린이과학관 과학으로 자라는 어린이"
+   ]
+  },
+  {
+   "lang": "en",
+   "id": "4190469",
+   "title": "104th Children's Day Celebration",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
+   ]
+  },
+  {
+   "lang": "en",
+   "id": "4190973",
+   "title": "2026 Young Choreographers Creative Performance",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "D.FESTA 거리공연축제"
+   ]
+  },
+  {
+   "lang": "en",
+   "id": "4191017",
+   "title": "2026 Yonggol Dance Festa",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "작당페스타"
+   ]
+  },
+  {
+   "lang": "en",
+   "id": "4190052",
+   "title": "Comic World SUMMER 2026",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "MyK FESTA(마이케이 페스타)"
+   ]
+  },
+  {
+   "lang": "en",
+   "id": "4191117",
+   "title": "The 4th Dadaepo Sunset Film Festival",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "부산바다축제"
+   ]
+  },
+  {
+   "lang": "en",
+   "id": "4190664",
+   "title": "Seoul Plaza, Where Culture Flows",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4190689",
+   "title": "2025 K-ウェーブダンスフェスティバル",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "차 없는 잠수교 뚜벅뚜벅 축제"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4191050",
+   "title": "第22回釜山都市農業博覧会",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "강서 낙동강30리 벚꽃축제"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4189712",
+   "title": "仁川子ども科学館 遊んでいるうちに科学！",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "인천어린이과학관 과학으로 자라는 어린이"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4188743",
+   "title": "2026 釜山国際ボートショー",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 대한민국 과학축제 with 부산과학축전"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4190470",
+   "title": "第104回こどもの日記念行事",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4190974",
+   "title": "2026若手振付家創作公演",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "D.FESTA 거리공연축제"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4191018",
+   "title": "2026 ヨンゴルダンスフェスタ",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "작당페스타"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4190054",
+   "title": "コミックワールド SUMMER 2026",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "MyK FESTA(마이케이 페스타)"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4191118",
+   "title": "第4回多大浦サンセット映画祭",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "부산바다축제"
+   ]
+  },
+  {
+   "lang": "ja",
+   "id": "4190665",
+   "title": "文化が流れるソウル広場",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4190690",
+   "title": "2025 K-Wave舞蹈节",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "차 없는 잠수교 뚜벅뚜벅 축제"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4191051",
+   "title": "第22届釜山城市农业博览会",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "강서 낙동강30리 벚꽃축제"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4189713",
+   "title": "仁川儿童科学馆 玩着玩着就学到科学！",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "인천어린이과학관 과학으로 자라는 어린이"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4188744",
+   "title": "2026釜山国际游艇展",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 대한민국 과학축제 with 부산과학축전"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4190471",
+   "title": "第104届儿童节纪念活动",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4190975",
+   "title": "2026青年编舞家原创演出",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "D.FESTA 거리공연축제"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4191019",
+   "title": "2026龙谷舞蹈节",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "작당페스타"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4190056",
+   "title": "漫画世界 SUMMER 2026",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "MyK FESTA(마이케이 페스타)"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4191119",
+   "title": "第4届多大浦日落电影节",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "부산바다축제"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4188818",
+   "title": "2026星海釜山“夜间露营野餐”",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "부산바다축제"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "4190666",
+   "title": "文化流淌的首尔广场",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
+   ]
+  }
+ ],
  "removed": [],
  "conflicts": []
 }
