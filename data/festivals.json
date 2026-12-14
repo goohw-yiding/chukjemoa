@@ -1187,14 +1187,16 @@
   "city": "청양군",
   "place": "정산면 알프스마을",
   "start": "2026-12-24",
-  "end": "2027-02-21",
+  "end": "2027-02-14",
   "month": [
    12,
-   1
+   1,
+   2
   ],
   "category": "눈",
   "desc": "거대 얼음분수와 눈썰매 겨울왕국",
-  "confirmed": false
+  "confirmed": false,
+  "pending": true
  },
  {
   "name": "화천산천어축제",
@@ -1377,7 +1379,7 @@
   "region": "제주",
   "city": "서귀포시",
   "place": "성산일출봉 일원",
-  "start": "2026-12-30",
+  "start": "2026-12-31",
   "end": "2027-01-01",
   "month": [
    12,
@@ -1385,7 +1387,8 @@
   ],
   "category": "기타",
   "desc": "성산일출봉에서 맞는 새해 해돋이",
-  "confirmed": false
+  "confirmed": false,
+  "pending": true
  },
  {
   "name": "온천천 빛 축제",
@@ -1972,7 +1975,8 @@
   ],
   "category": "전통",
   "desc": "‘궁중문화축전’은 매년 봄·가을 서울의 5대 궁궐(경복궁·창덕궁·덕수궁·창경궁·경희궁)과 종묘에서 펼쳐지는 국내 최대 국가유산 축제다. 궁궐을 무대로 공연·전시·체험·의례 재현 등 한국 전통문화를 ",
-  "confirmed": false
+  "confirmed": false,
+  "pending": true
  },
  {
   "name": "골체오름 벚꽃축제",
