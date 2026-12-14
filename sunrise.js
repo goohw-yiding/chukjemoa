@@ -17,8 +17,9 @@ function build({ ROOT, layout, writePage, SITE_NAME }) {
   const kindOf = t => /해맞이|해돋이|일출/.test(t) ? (/해넘이/.test(t) ? 'both' : 'rise') : (/해넘이/.test(t) ? 'set' : 'bell');
   const stem = s => String(s || '').replace(/(특별자치)?(시|군|구)$/, '');
   const key = (title, sido, sig) => {
-    let t = String(title || '').replace(/제\s*\d+\s*회/g, '').replace(/20\d\d(년)?/g, '').replace(/병오년|정미년|신년|새해/g, '')
+    let t = String(title || '').replace(/제\s*\d+\s*회/g, '').replace(/20\d\d(년)?/g, '').replace(/새해맞이/g, '해맞이').replace(/병오년|정미년|신년|새해/g, '')
       .replace(/해돋이/g, '해맞이').replace(/[\s·.:,'"()\-]/g, '').replace(/(축제|행사|축전)$/, '');
+    const sg = String(sig || '').replace(/\s/g, ''); if (sg && t.startsWith(sg)) t = t.slice(sg.length);   // 2026-12-14: «광진구 아차산 새해맞이»와 «아차산 해맞이»가 두 줄로 나뉘던 것
     const st = stem(sig); if (st && st.length >= 2 && t.startsWith(st)) t = t.slice(st.length);
     return t + '|' + String(sido || '').slice(0, 2) + stem(sig);
   };

@@ -2799,5 +2799,25 @@
    "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=91513"
   ],
   "verifiedAt": "2026-10-22"
+ },
+ {
+  "name": "보신각 제야의 종 타종행사",
+  "region": "서울",
+  "city": "종로구",
+  "place": "보신각 일대",
+  "start": "2026-12-31",
+  "end": "2027-01-01",
+  "month": [
+   12,
+   1
+  ],
+  "category": "기타",
+  "desc": "12월 31일 밤 보신각에서 33번 울리는 새해맞이 타종. 지난해에는 밤 11시~새벽 0시 20분, 주변 도로 통제와 지하철·버스 새벽 2시 연장 운행이 있었다(올해 세부는 서울시 발표 후 갱신).",
+  "confirmed": true,
+  "sources": [
+   "https://mediahub.seoul.go.kr/archives/2019920",
+   "https://www.seoul.go.kr/news/news_report.do?nttNo=449188"
+  ],
+  "verifiedAt": "2026-12-14"
  }
 ]
