@@ -62,6 +62,41 @@
    "evidence": "BIG 건축 전시(MATERIALISM)로 청계천 빛초롱축제와 다른 행사",
    "title": "MATERIALISM | Curated Exhibition by the Bjarke Ingels Group",
    "at": "2026-11-16"
+  },
+  "4190052": {
+   "ko": "MyK FESTA(마이케이 페스타)",
+   "decision": "reject",
+   "evidence": "코믹월드(만화 동인 행사)는 MyK FESTA와 다른 행사",
+   "title": "Comic World SUMMER 2026",
+   "at": "2026-12-14"
+  },
+  "4190469": {
+   "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+   "decision": "reject",
+   "evidence": "어린이날 기념행사는 농촌여행 페스티벌과 다른 행사",
+   "title": "104th Children's Day Celebration",
+   "at": "2026-12-14"
+  },
+  "4190664": {
+   "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+   "decision": "reject",
+   "evidence": "서울광장 상설 문화행사는 농촌여행 페스티벌과 다른 행사",
+   "title": "Seoul Plaza, Where Culture Flows",
+   "at": "2026-12-14"
+  },
+  "4190973": {
+   "ko": "D.FESTA 거리공연축제",
+   "decision": "reject",
+   "evidence": "청년안무가 창작공연은 D.FESTA 거리공연축제와 다른 공연",
+   "title": "2026 Young Choreographers Creative Performance",
+   "at": "2026-12-14"
+  },
+  "4191049": {
+   "ko": "강서 낙동강30리 벚꽃축제",
+   "decision": "reject",
+   "evidence": "도시농업박람회는 벚꽃축제와 다른 행사",
+   "title": "The 22nd Busan Urban Agriculture Expo",
+   "at": "2026-12-14"
   }
  },
  "ja": {
@@ -106,6 +141,48 @@
    "evidence": "광화문 미디어파사드 '서울라이트 광화문'은 청계천 빛초롱축제와 별개 행사",
    "title": "ソウルライト光化門",
    "at": "2026-11-16"
+  },
+  "4188743": {
+   "ko": "2026 대한민국 과학축제 with 부산과학축전",
+   "decision": "reject",
+   "evidence": "부산국제보트쇼는 과학축제와 다른 행사",
+   "title": "2026 釜山国際ボートショー",
+   "at": "2026-12-14"
+  },
+  "4190054": {
+   "ko": "MyK FESTA(마이케이 페스타)",
+   "decision": "reject",
+   "evidence": "코믹월드(만화 동인 행사)는 MyK FESTA와 다른 행사",
+   "title": "コミックワールド SUMMER 2026",
+   "at": "2026-12-14"
+  },
+  "4190470": {
+   "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+   "decision": "reject",
+   "evidence": "어린이날 기념행사는 농촌여행 페스티벌과 다른 행사",
+   "title": "第104回こどもの日記念行事",
+   "at": "2026-12-14"
+  },
+  "4190665": {
+   "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+   "decision": "reject",
+   "evidence": "서울광장 상설 문화행사는 농촌여행 페스티벌과 다른 행사",
+   "title": "文化が流れるソウル広場",
+   "at": "2026-12-14"
+  },
+  "4190974": {
+   "ko": "D.FESTA 거리공연축제",
+   "decision": "reject",
+   "evidence": "청년안무가 창작공연은 D.FESTA 거리공연축제와 다른 공연",
+   "title": "2026若手振付家創作公演",
+   "at": "2026-12-14"
+  },
+  "4191050": {
+   "ko": "강서 낙동강30리 벚꽃축제",
+   "decision": "reject",
+   "evidence": "도시농업박람회는 벚꽃축제와 다른 행사",
+   "title": "第22回釜山都市農業博覧会",
+   "at": "2026-12-14"
   }
  },
  "tw": {
@@ -180,6 +257,48 @@
    "evidence": "서울라이트 광화문은 광화문 외벽 미디어파사드 쇼로, 청계천 등불 축제인 서울빛초롱축제와 서울윈터페스타 안의 별개 프로그램(서울시 보도자료 news.seoul.go.kr/culture/archives/531388)",
    "title": "首尔光影节·光化门",
    "at": "2026-11-09"
+  },
+  "4188744": {
+   "ko": "2026 대한민국 과학축제 with 부산과학축전",
+   "decision": "reject",
+   "evidence": "부산국제보트쇼는 과학축제와 다른 행사",
+   "title": "2026釜山国际游艇展",
+   "at": "2026-12-14"
+  },
+  "4190056": {
+   "ko": "MyK FESTA(마이케이 페스타)",
+   "decision": "reject",
+   "evidence": "코믹월드(만화 동인 행사)는 MyK FESTA와 다른 행사",
+   "title": "漫画世界 SUMMER 2026",
+   "at": "2026-12-14"
+  },
+  "4190471": {
+   "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+   "decision": "reject",
+   "evidence": "어린이날 기념행사는 농촌여행 페스티벌과 다른 행사",
+   "title": "第104届儿童节纪念活动",
+   "at": "2026-12-14"
+  },
+  "4190666": {
+   "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+   "decision": "reject",
+   "evidence": "서울광장 상설 문화행사는 농촌여행 페스티벌과 다른 행사",
+   "title": "文化流淌的首尔广场",
+   "at": "2026-12-14"
+  },
+  "4190975": {
+   "ko": "D.FESTA 거리공연축제",
+   "decision": "reject",
+   "evidence": "청년안무가 창작공연은 D.FESTA 거리공연축제와 다른 공연",
+   "title": "2026青年编舞家原创演出",
+   "at": "2026-12-14"
+  },
+  "4191051": {
+   "ko": "강서 낙동강30리 벚꽃축제",
+   "decision": "reject",
+   "evidence": "도시농업박람회는 벚꽃축제와 다른 행사",
+   "title": "第22届釜山城市农业博览会",
+   "at": "2026-12-14"
   }
  }
 }

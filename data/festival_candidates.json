@@ -1,15 +1,4 @@
 {
- "성산일출축제": {
-  "start": "2026-12-31",
-  "end": "2027-01-01",
-  "place": "",
-  "sources": [
-   "https://sunrisefestival.kr",
-   "https://www.asiae.co.kr/article/2026121313343762300"
-  ],
-  "proposedAt": "2026-12-14",
-  "from": "2026-12-30~2027-01-01"
- },
  "궁중문화축전": {
   "start": "2026-04-25",
   "end": "2026-05-03",
@@ -20,16 +9,5 @@
   ],
   "proposedAt": "2026-12-14",
   "from": "2026-04-25~2026-05-03"
- },
- "청양칠갑산얼음분수축제": {
-  "start": "2026-12-24",
-  "end": "2027-02-14",
-  "place": "",
-  "sources": [
-   "http://www.cctimes.kr/news/articleView.html?idxno=941939",
-   "https://www.todaychungnam.net/news/articleView.html?idxno=482996"
-  ],
-  "proposedAt": "2026-12-14",
-  "from": "2026-12-24~2027-02-21"
  }
 }

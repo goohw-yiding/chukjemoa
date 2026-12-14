@@ -1185,7 +1185,7 @@
   "name": "청양칠갑산얼음분수축제",
   "region": "충남",
   "city": "청양군",
-  "place": "정산면 알프스마을",
+  "place": "청양 알프스마을 일원",
   "start": "2026-12-24",
   "end": "2027-02-14",
   "month": [
@@ -1195,8 +1195,13 @@
   ],
   "category": "눈",
   "desc": "거대 얼음분수와 눈썰매 겨울왕국",
-  "confirmed": false,
-  "pending": true
+  "confirmed": true,
+  "sources": [
+   "http://www.cctimes.kr/news/articleView.html?idxno=941939",
+   "https://www.todaychungnam.net/news/articleView.html?idxno=482996",
+   "https://www.dtoday.co.kr/news/articleView.html?idxno=810118"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  {
   "name": "화천산천어축제",
@@ -1387,8 +1392,13 @@
   ],
   "category": "기타",
   "desc": "성산일출봉에서 맞는 새해 해돋이",
-  "confirmed": false,
-  "pending": true
+  "confirmed": true,
+  "sources": [
+   "https://sunrisefestival.kr",
+   "https://www.asiae.co.kr/article/2026121313343762300",
+   "https://view.asiae.co.kr/article/2026121313343762300"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  {
   "name": "온천천 빛 축제",
