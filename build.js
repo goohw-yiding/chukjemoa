@@ -70,6 +70,8 @@ const BRAND_LD = [
 // ⚠️ toISOString()은 UTC라 KST 오전 9시 이전에 빌드하면 날짜가 하루 밀린다(지난 축제가 남고 sitemap lastmod가 어제로 찍힘).
 //    그래서 KST로 고정해서 뽑는다.
 const TODAY = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+// 🧪 2026-12-15 오일장 제목 실험 — data/jangteo_title_exp.json 의 experiment 에 든 slug 만 새 제목(비우면 원복)
+const JT_TITLE_EXP = (() => { try { return new Set(JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'jangteo_title_exp.json'), 'utf8')).experiment || []); } catch (e) { return new Set(); } })();
 // 2026-11-03 구글 회복안 1차 정리 목록(layout 의 pruned · 사이트맵 NOINDEX_URLS 에서 쓴다)
 const PRUNE_NOINDEX = new Set((() => { try { return JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'data', 'prune_noindex.json'), 'utf8')).paths || []; } catch (e) { return []; } })());
 
@@ -3959,8 +3961,8 @@ ${faq.map(([q, a]) => `<p style="line-height:1.8"><b>${esc(q)}</b><br>${esc(a)}<
     writePage('jangteo/' + SLUG[sido], layout(
       // 「경북 오늘 장날」33노출·클릭 0(순위 9.0)처럼 «지역 + 오늘 장날»이 실제로 검색된다.
       // 시·도 페이지 제목에도 그 말을 앞으로 뺀다(2026-08-31 GSC 실측).
-      `${sido} 오늘 장날 — 오일장 ${withDay.length}곳 장날·영업시간 총정리 | ${SITE_NAME}`,
-      `${sido} 오일장 ${withDay.length}곳의 장날을 끝자리별로 정리했습니다. ${Object.entries(endCnt).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, n]) => `${k}일장 ${n}곳`).join(' · ')}. 판매 품목과 영업시간·휴무·주차·문의처까지 한곳에.`,
+      JT_TITLE_EXP.has(SLUG[sido]) ? `${sido} 오늘 장날 — 내 근처 장 거리순 찾기 · 오일장 ${withDay.length}곳 | ${SITE_NAME}` : `${sido} 오늘 장날 — 오일장 ${withDay.length}곳 장날·영업시간 총정리 | ${SITE_NAME}`,
+      JT_TITLE_EXP.has(SLUG[sido]) ? `${sido} 오일장 ${withDay.length}곳 가운데 오늘·내일·이번 주말 서는 장을 내 위치에서 가까운 순으로 찾고 네이버 지도 길찾기까지. 끝자리별 장날·판매 품목·영업시간·주차도 한곳에.` : `${sido} 오일장 ${withDay.length}곳의 장날을 끝자리별로 정리했습니다. ${Object.entries(endCnt).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, n]) => `${k}일장 ${n}곳`).join(' · ')}. 판매 품목과 영업시간·휴무·주차·문의처까지 한곳에.`,
       // ⚠️ 2026-08-31: 시·도별 오일장 9페이지에 «구매박스가 아예 없었다». 허브(/jangteo/)에만 카트가
       //    붙어 있고 하위는 비어 있었다 — GA4로 보면 전남·충북·경북 페이지에 실제 세션이 들어온다.
       //    그리고 시장 카드를 눌렀을 때 뜨는 모달(placemodal)도 CJM_BUYBOX 가 없어 빈 채로 떴다.
@@ -4060,8 +4062,8 @@ ${faq.map(([q, ans]) => `<p style="line-height:1.8"><b>${esc(q)}</b><br>${esc(an
     const ld = `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, ans]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: ans } })) })}</script>`;
     writePage('jangteo/' + slug, layout(
       // 제목 앞머리는 «사람이 실제로 치는 말»이다 — 「3일장날」「8일장날」이 각각 월 1,150·180 이다.
-      `${alias} — 끝자리 ${a === 5 || b === 10 ? '5·0' : `${a}·${b}`} 오일장 ${mine.length}곳 장날 총정리 | ${SITE_NAME}`,
-      `끝자리가 ${endTxt}인 날에 서는 전국 오일장 ${mine.length}곳. 이번 달은 ${thisMonth}에 섭니다. ${sidoLine}. 파는 것·영업시간·주차·문의처까지 한곳에.`,
+      JT_TITLE_EXP.has(slug) ? `${alias} — 내 근처 ${a}·${b}일장 거리순 찾기 · 전국 ${mine.length}곳 | ${SITE_NAME}` : `${alias} — 끝자리 ${a === 5 || b === 10 ? '5·0' : `${a}·${b}`} 오일장 ${mine.length}곳 장날 총정리 | ${SITE_NAME}`,
+      JT_TITLE_EXP.has(slug) ? `끝자리가 ${endTxt}인 날 서는 전국 오일장 ${mine.length}곳 — 다음 장날에 내 위치에서 가까운 장을 거리순으로 찾고 네이버 지도 길찾기까지. 이번 달은 ${thisMonth}에 섭니다.` : `끝자리가 ${endTxt}인 날에 서는 전국 오일장 ${mine.length}곳. 이번 달은 ${thisMonth}에 섭니다. ${sidoLine}. 파는 것·영업시간·주차·문의처까지 한곳에.`,
       `/jangteo/${slug}/`,
       // ⚠️ buyBox 를 여기 더하지 말 것 — 본문 밖·맨 끝이 된다. 이미 본문 안에 있다.
       content + jangteoModalBB + JT_LINK_JS, { jsonld: ld }));

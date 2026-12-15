@@ -21,6 +21,8 @@
 // ⚠️ build.js 의 「유령 페이지 삭제」가 /jangteo/ 하위에서 등록되지 않은 폴더를 통째로 지운다.
 //    이 모듈이 돌려주는 URL 목록을 그 keep 집합에 반드시 넣어야 한다.
 const fs = require('fs'), path = require('path');
+// 🧪 2026-12-15 오일장 제목 실험 — data/jangteo_title_exp.json 의 experiment 에 든 slug 만 새 제목(비우면 원복)
+const JT_TITLE_EXP = (() => { try { return new Set(JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'jangteo_title_exp.json'), 'utf8')).experiment || []); } catch (e) { return new Set(); } })();
 const JTC = require('./jangteo-cal.js');   // 📅 2026-12-01 확인된 예외·캘린더 저장·홈 화면 띠
 
 const APPROVED_FULL = new Set(['양양군', '고령군', '횡성군', '오산시', '포천시', '성주군', '강화군']);
@@ -311,8 +313,8 @@ ${faq.map(([q, a]) => `<p class="jsg-faq"><b>${esc(q)}</b><br>${esc(a)}</p>`).jo
       bodyLen,
       write: () => writePage('jangteo/' + slug, layout(
         // ⭐ 「○○장날」이 「○○오일장」보다 2~4배 크다 — 제목 맨 앞에 그 말을 둔다.
-        `${city} 장날 — 오일장 ${withDay.length}곳 날짜·파는 것·영업시간 | ${SITE_NAME}`,
-        `${city} 장날은 끝자리 ${dnAll.join(', ')}일입니다. 오일장 ${withDay.length}곳의 다음 장날과 ${M}·${nextM}월 날짜, 파는 것과 영업시간·주차·문의처를 정리했습니다.`,
+        JT_TITLE_EXP.has(slug) ? `${city} 장날 — 다음 장날·캘린더 저장, 오일장 ${withDay.length}곳 | ${SITE_NAME}` : `${city} 장날 — 오일장 ${withDay.length}곳 날짜·파는 것·영업시간 | ${SITE_NAME}`,
+        JT_TITLE_EXP.has(slug) ? `${city} 장날은 끝자리 ${dnAll.join(', ')}일입니다. 오일장 ${withDay.length}곳의 다음 장날을 보고, 장날을 휴대폰 캘린더에 한 번에 넣을 수 있습니다. 파는 것·영업시간·주차·문의처까지.` : `${city} 장날은 끝자리 ${dnAll.join(', ')}일입니다. 오일장 ${withDay.length}곳의 다음 장날과 ${M}·${nextM}월 날짜, 파는 것과 영업시간·주차·문의처를 정리했습니다.`,
         `/jangteo/${slug}/`,
         // ⚠️ buyBox 를 여기 더하지 말 것 — content 가 </main> 로 끝나 본문 밖·맨 끝이 된다.
         CSS + JTC.CSS + content + jangteoModalBB + JT_LINK_JS, { jsonld: ld }))
