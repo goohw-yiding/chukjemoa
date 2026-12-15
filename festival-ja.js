@@ -37,6 +37,24 @@ const INTRO = (() => {
   catch (e) { return {}; }
 })();
 
+// 🎄 2026-12-15 — 서울윈터페스티벌 2026-27 시즌: TourAPI(fest_intro_ja.json)의 운영시간이 2025 시즌 값인 3곳을 서울시 올해 발표로 덮어쓴다.
+//    근거: 서울시 미디어허브 archives/2020235·2020319(2026-12), news.seoul.go.kr archives/535603. 시즌이 끝나면(ended) 안 나온다.
+const SEASON = {
+  '4135181': { // 서울라이트 광화문
+    playtime: '毎日18:00〜23:00（ソウル市の開幕発表。17:30開始と書く資料もあります）',
+    box: `<div class="fov"><h2>2026年12月〜2027年1月の最新情報（ソウル市発表）</h2>
+<ul class="fprog">
+<li>光化門メディアファサード（光化門の門楼に映像を映すショー）：2026年12月11日〜2027年1月3日。毎日18:00から30分おきに1日10回上映（最終回は22:30）、作品は6点です。1月4日以降は門楼への上映はありません。</li>
+<li>光化門広場の光の造形作品と体験プログラム：2027年1月10日まで。世宗大王像の北側から光化門まで、高さ7.3mの入口の造形「光の源」や長さ30mの光のトンネルなどが続きます。</li>
+<li>新年カウントダウン：12月31日の夜〜1月1日0:30、光化門広場北側の野外ステージ。0時には光化門・明洞一帯の屋外大型画面16か所でカウントダウン映像が流れます。</li>
+</ul>
+<p style="color:#9aa3af;font-size:.82rem;margin-top:10px">出典：ソウル市（ソウルメディアハブ、2026年12月の発表）。下の「この祭りについて」は2025〜2026年シーズンの韓国観光公社の原文です。</p></div>
+`
+  },
+  '3039340': { playtime: '日〜木曜 17:30〜22:00、金・土曜 17:30〜22:30（ソウル市の2026年発表）' }, // 광화문 마켓
+  '1956428': { playtime: '毎日18:00〜23:00（ソウル市の2026年発表）' } // 서울빛초롱축제
+};
+
 // 일본어 제목은 한자·가나라 그대로 슬러그를 못 만든다.
 // → 좌표로 이어진 한국어 원제를 로마자로 옮겨 슬러그를 만든다(영문판과 같은 규칙이라 URL이 일관된다).
 function slugify(t) {
@@ -185,7 +203,8 @@ ${(() => {
       const q = INTRO[String(f.id)] || {};
       const rows = [];
       if (q.fee) rows.push(`<dt>🎫 料金</dt><dd>${esc(q.fee)}</dd>`);
-      if (q.playtime) rows.push(`<dt>🕘 開催時間</dt><dd>${esc(q.playtime)}</dd>`);
+      const pt = (!ended && (SEASON[String(f.id)] || {}).playtime) || q.playtime;
+      if (pt) rows.push(`<dt>🕘 開催時間</dt><dd>${esc(pt)}</dd>`);
       if (q.spend) rows.push(`<dt>⏱️ 所要時間</dt><dd>${esc(q.spend)}</dd>`);
       if (q.place && !String(f.addr || '').includes(q.place)) rows.push(`<dt>🎪 会場</dt><dd>${esc(q.place)}</dd>`);
       if (q.age) rows.push(`<dt>👥 対象年齢</dt><dd>${esc(q.age)}</dd>`);
@@ -194,7 +213,7 @@ ${(() => {
     })()}
 ${f.tel ? `<dt>☎️ 問い合わせ</dt><dd>${esc(f.tel)}</dd>` : ''}
 </dl></div>
-${/* 2026-10-13 — 「🎫 料金 有料」 사실 바로 뒤에만 클룩(광고 표시·대가 고지). 상품을 확인한 축제만 klook.js FIREWORKS 에 있다 */ (!ended && (INTRO[String(f.id)] || {}).fee) ? require('./klook.js').fireworks(f._slug, TODAY8) : ''}${/* 2026-10-27 — 「コリアグランドセール 2027」 검색이 이 TourAPI 페이지(9.7위)로 들어온다 → 정리 페이지 /ja/grandsale/ 로 안내 */ (!ended && String(f.id) === '2758742') ? `<p class="gs-link">👉 2027年の日程（2026年12月23日〜2027年2月13日・53日間）、7つの特典分野、期間中の韓国・日本の祝日と旧正月の休業日、12〜2月のソウルの気温は <a href="/ja/grandsale/"><strong>コリアグランドセール 2027 まとめ</strong></a> に一覧にしています。</p>\n` : ''}
+${/* 2026-10-13 — 「🎫 料金 有料」 사실 바로 뒤에만 클룩(광고 표시·대가 고지). 상품을 확인한 축제만 klook.js FIREWORKS 에 있다 */ (!ended && (INTRO[String(f.id)] || {}).fee) ? require('./klook.js').fireworks(f._slug, TODAY8) : ''}${/* 2026-10-27 — 「コリアグランドセール 2027」 검색이 이 TourAPI 페이지(9.7위)로 들어온다 → 정리 페이지 /ja/grandsale/ 로 안내 */ (!ended && String(f.id) === '2758742') ? `<p class="gs-link">👉 2027年の日程（2026年12月23日〜2027年2月13日・53日間）、7つの特典分野、期間中の韓国・日本の祝日と旧正月の休業日、12〜2月のソウルの気温は <a href="/ja/grandsale/"><strong>コリアグランドセール 2027 まとめ</strong></a> に一覧にしています。</p>\n` : ''}${(!ended && (SEASON[String(f.id)] || {}).box) || ''}
 ${ended ? `<div class="fend"><h2>⚠️ 上の日程はすでに終了しています</h2>
 <p>掲載されているのは公式に確認できた直近の日程です。韓国の祭りは毎年ほぼ同じ時期に開かれる年中行事が多いのですが、次回の日程はまだ公表されていません。旅行を決める前に公式サイトでご確認ください。</p></div>` : ''}
 <div class="fov"><h2>この祭りについて</h2><p>${esc(f.ov)}</p>
@@ -254,7 +273,7 @@ ${mapScript('ja')}
     //   링크·내부 이동은 살아 있으므로 404가 생기지 않는다.
     const skipIndex = tooThin || ended;
     writePage('ja/festival/' + f._slug, layout(
-      String(f.id) === '2758742' ? `コリアグランドセール 2027（12/23〜2/13）— 会場・ウェルカムセンター | 축제모아` : `${f.title} — 日程・場所・アクセス | 축제모아`,
+      String(f.id) === '2758742' ? `コリアグランドセール 2027（12/23〜2/13）— 会場・ウェルカムセンター | 축제모아` : String(f.id) === '4135181' ? `ソウルライト光化門 2026-27 — 日程・ファサード上映時間・アクセス | 축제모아` : `${f.title} — 日程・場所・アクセス | 축제모아`,
       String(f.ov || '').slice(0, 110),
       urlPath, content, { lang: 'ja', jsonld: ld, noindex: skipIndex }));
     if (skipIndex) thinOut.push(urlPath); else urls.push(urlPath);
