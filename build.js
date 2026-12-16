@@ -6953,17 +6953,40 @@ if (holidays.length && apiFests.length) {
       : `<p class="note">이 기간에 등록된 축제가 아직 없어요. <a href="/search/">전체 축제 검색에서 찾아보기 →</a></p>`;
     return `<section style="margin:26px 0"><h2 class="sec" style="margin-bottom:2px">🎌 ${esc(label)}</h2><p class="page-sub" style="margin:2px 0 14px">${range} · 이 연휴에 열리는 축제 ${list.length}곳</p>${body}</section>`;
   }).join('\n');
+  // 2026-12-16 연간 검색 달력(«설 연휴 가볼만한곳» 오름 1월 중순): 설 연휴가 70일 안이면 제목·h1을 설 중심으로, «알아 둘 것» 상자를 띄운다.
+  //   상자 내용은 공식 근거가 있는 것만 — 올해 발표 전인 것(고궁 무료·통행료 면제)은 «지난해까지» 사례로만 적고, 발표되면 여기 문구를 고친다.
+  const WD = '일월화수목금토';
+  const mdw = d => (d.getMonth() + 1) + '/' + d.getDate() + '(' + WD[d.getDay()] + ')';
+  const HY = today.getMonth() === 11 ? today.getFullYear() + 1 : today.getFullYear();
+  const seol = upcoming.find(x => x.names.some(n => /설날/.test(n)));
+  const seolSoon = seol && (seol.start - today) / 86400000 <= 70;
+  let SEOL_BOX = '';
+  if (seolSoon) {
+    const ds = []; for (let d = new Date(seol.start); d <= seol.end; d.setDate(d.getDate() + 1)) ds.push(new Date(d));
+    // 특일정보는 설 앞날·설날·다음 날 사흘을 모두 «설날»로 적는다 → 대체공휴일을 뺀 «설날» 날들의 가운데가 설 당일
+    const seolDays = ds.filter(d => /설날/.test(holName[isoOf(d)] || '') && !/대체/.test(holName[isoOf(d)] || ''));
+    const seolDay = seolDays.length ? seolDays[Math.floor(seolDays.length / 2)] : null;
+    const subst = ds.filter(d => /대체/.test(holName[isoOf(d)] || ''));
+    SEOL_BOX = `<div class="ansbox" style="margin:10px 0 6px"><p><b>${seol.start.getFullYear()} 설 연휴 알아 둘 것</b></p><ul style="margin:6px 0 0 18px;line-height:1.8;font-size:.95rem">`
+      + `<li>연휴: <b>${mdw(seol.start)}~${mdw(seol.end)} ${ds.length}일</b>${seolDay ? ` · 설날 ${mdw(seolDay)}` : ''}${subst.length ? ` · 대체공휴일 ${subst.map(mdw).join(', ')}` : ''} <small>(한국천문연구원 특일정보)</small></li>`
+      + `<li>국립중앙박물관은 <b>설날 당일 휴관</b>합니다. <small>(<a href="https://www.museum.go.kr/MUSEUM/contents/M0101000000.do" target="_blank" rel="noopener nofollow">관람 안내</a>)</small></li>`
+      + `<li>4대궁·종묘·조선왕릉은 지난해까지 설 연휴에 <b>무료 개방</b>해 왔습니다(창덕궁 후원 제외). ${seol.start.getFullYear()}년 설은 아직 발표 전입니다. <small>(<a href="https://www.korea.kr/news/policyNewsView.do?newsId=148939011" target="_blank" rel="noopener nofollow">2025 설 정책브리핑</a>)</small></li>`
+      + `<li>고속도로 통행료도 지난해까지 설 연휴에 <b>면제</b>해 왔습니다. 올해 면제 여부·기간은 국토교통부 발표 후 확인하세요. <small>(<a href="https://www.korea.kr/news/policyNewsView.do?newsId=148925613" target="_blank" rel="noopener nofollow">2024 설 국토교통부</a>)</small></li>`
+      + `</ul></div>`;
+  }
+  const HOL_TITLE = seolSoon ? `${seol.start.getFullYear()} 설 연휴(${(seol.start.getMonth() + 1)}/${seol.start.getDate()}~${(seol.end.getMonth() + 1)}/${seol.end.getDate()}) 가볼만한 곳·열리는 축제 — 연휴별 축제 총정리` : `${HY} 연휴에 갈 축제 — 설날·추석·광복절 황금연휴 축제 총정리`;
   const holContent = `<main><div class="wrap">
 <style>.page-sub{color:#6b7280;font-size:.95rem}</style>
-<h1 style="font-size:1.5rem;font-weight:900;margin:8px 0 4px">🎌 2026 연휴에 갈 축제</h1>
+<h1 style="font-size:1.5rem;font-weight:900;margin:8px 0 4px">🎌 ${seolSoon ? esc(HOL_TITLE.split(' — ')[0]) : HY + ' 연휴에 갈 축제'}</h1>
 <p class="page-sub" style="margin-bottom:8px">다가오는 공휴일·연휴에 맞춰 전국에서 열리는 축제를 모았어요. 황금연휴 나들이 계획을 한눈에 — 설날·추석·광복절·개천절·한글날 등 공휴일 기준입니다.</p>
+${SEOL_BOX}
 ${sections || '<p class="note">다가오는 연휴 정보를 준비 중이에요.</p>'}
 <p class="note" style="margin-top:20px">공휴일 데이터: 한국천문연구원 특일정보(공공데이터포털). 축제 일정은 변경될 수 있으니 방문 전 공식 홈페이지를 확인하세요. 카드를 누르면 상세정보와 지도·검색 링크가 표시됩니다.</p>
 </div></main>`;
   const holJsonLd = upcoming.slice(0, 3).flatMap(b => apiFests.filter(f => yd(f.start) <= b.end && yd(f.end) >= b.start).slice(0, 5)).map(f => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Event', name: f.title, startDate: String(f.start).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3'), endDate: String(f.end).replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3'), eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', description: evDesc(f), location: { '@type': 'Place', name: (f.sido || '') + (f.sigungu ? ' ' + f.sigungu : ''), address: { '@type': 'PostalAddress', addressRegion: f.sido, addressLocality: f.sigungu || undefined, streetAddress: f.addr || undefined, addressCountry: 'KR' } }, image: [f.img ? String(f.img).replace(/^http:/, 'https:') : SITE + '/img/cat2-firework-a.webp'], url: SITE + '/holiday/' })}</script>`).join('\n');
   // ⚠️ 2026-08-31: 연휴 페이지에 구매박스가 없었다. 「추석연휴」는 네이버 월 59,800회짜리 말이고
   //    연휴 = 짐 싸서 멀리 가는 날이라 캐리어·여권지갑·차량거치대가 맞는 자리다(월별 페이지와 다르다).
-  writePage('holiday', layout('2026 연휴에 갈 축제 — 설날·추석·광복절 황금연휴 축제 총정리 | ' + SITE_NAME, '2026 공휴일·연휴에 열리는 전국 축제를 한눈에. 설날·추석·광복절·개천절·한글날 연휴 나들이 계획을 축제모아에서.', '/holiday/', holContent + renderBuyBox('tripcost', ['carriers', 'car'], 'holiday'), { jsonld: holJsonLd }));
+  writePage('holiday', layout(HOL_TITLE + ' | ' + SITE_NAME, seolSoon ? `${seol.start.getFullYear()} 설 연휴 ${(seol.start.getMonth() + 1)}/${seol.start.getDate()}~${(seol.end.getMonth() + 1)}/${seol.end.getDate()}에 열리는 전국 축제와 설날 휴관·고궁 무료 개방·통행료 등 알아 둘 것. 연휴별 축제를 한눈에.` : `${HY} 공휴일·연휴에 열리는 전국 축제를 한눈에. 설날·추석·광복절·개천절·한글날 연휴 나들이 계획을 축제모아에서.`, '/holiday/', holContent + renderBuyBox('tripcost', ['carriers', 'car'], 'holiday'), { jsonld: holJsonLd }));
 }
 
 if (apiTrails.length) {
