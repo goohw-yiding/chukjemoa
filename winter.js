@@ -171,7 +171,7 @@ ${isLive ? `<p style="color:#374151;font-size:1rem;line-height:1.8">이 페이�
 <b>${isLive ? '«12월·1월·2월» 예년 목록의 날짜는 «예년 기준»입니다.' : '이 페이지의 날짜는 전부 «예년 기준»입니다.'}</b> 해마다 요일과 날씨에 따라 며칠씩 달라지고, 얼음 축제는 결빙이 늦으면 개막 자체가 밀립니다. 출발 전 주최 측 공식 채널 확인이 필요합니다.
 </div>
 
-<p style="font-size:.97rem"><a href="/winter/light/" style="color:#0a6c63;font-weight:800">✨ 빛축제·눈꽃(얼음)축제만 따로 보기 — 날짜를 고르면 그날 열리는 곳 →</a><br><a href="/winter/christmas-market/" style="color:#0a6c63;font-weight:800">🎄 크리스마스 마켓·빌리지만 따로 보기 — 날짜·지역별 →</a><br><a href="/winter/sunrise/" style="color:#0a6c63;font-weight:800">🌅 새해 해맞이·해넘이 행사만 따로 보기 — 지역별 →</a><br><a href="/winter/ice-fishing/" style="color:#0a6c63;font-weight:800">🎣 얼음낚시 축제(산천어·송어·빙어)만 따로 보기 — 주말별·요금 →</a><br><a href="/onsen/" style="color:#0a6c63;font-weight:800">♨️ 겨울 온천 어디로? 전국 온천·스파와 지정 온천 관광지 — 지역별 →</a>${isLive ? `<br><a href="/2026-12/" style="color:#0a6c63;font-weight:800">📅 12·1월 겨울 축제 월별 일정 →</a><br><a href="/2027-02/" style="color:#0a6c63;font-weight:800">📅 2월 축제 일정 →</a><br><a href="/seoul/2026-12/" style="color:#0a6c63;font-weight:800">🏙 서울 12월 전시·공연·축제 →</a><br><a href="/kids/" style="color:#0a6c63;font-weight:800">👨‍👩‍👧 아이와 가볼만한 축제 →</a>` : ''}</p>
+<p style="font-size:.97rem"><a href="/winter/light/" style="color:#0a6c63;font-weight:800">✨ 빛축제·눈꽃(얼음)축제만 따로 보기 — 날짜를 고르면 그날 열리는 곳 →</a><br><a href="/winter/christmas-market/" style="color:#0a6c63;font-weight:800">🎄 크리스마스 마켓·빌리지만 따로 보기 — 날짜·지역별 →</a><br><a href="/winter/sunrise/" style="color:#0a6c63;font-weight:800">🌅 새해 해맞이·해넘이 행사만 따로 보기 — 지역별 →</a><br><a href="/winter/ice-fishing/" style="color:#0a6c63;font-weight:800">🎣 얼음낚시 축제(산천어·송어·빙어)만 따로 보기 — 주말별·요금 →</a><br><a href="/winter/daeboreum/" style="color:#0a6c63;font-weight:800">🌕 2027 정월대보름 언제? 달 뜨는 시각·달집태우기 행사 →</a><br><a href="/onsen/" style="color:#0a6c63;font-weight:800">♨️ 겨울 온천 어디로? 전국 온천·스파와 지정 온천 관광지 — 지역별 →</a>${isLive ? `<br><a href="/2026-12/" style="color:#0a6c63;font-weight:800">📅 12·1월 겨울 축제 월별 일정 →</a><br><a href="/2027-02/" style="color:#0a6c63;font-weight:800">📅 2월 축제 일정 →</a><br><a href="/seoul/2026-12/" style="color:#0a6c63;font-weight:800">🏙 서울 12월 전시·공연·축제 →</a><br><a href="/kids/" style="color:#0a6c63;font-weight:800">👨‍👩‍👧 아이와 가볼만한 축제 →</a>` : ''}</p>
 ${wkHtml}
 
 ${liveBlock}
@@ -226,6 +226,8 @@ ${faq.map(([q, a]) => `<p style="line-height:1.8"><b>${esc(q)}</b><br>${esc(a)}<
   const fishUrls = require('./ice-fishing.js').build({ ROOT, layout, writePage, SITE_NAME });
   // ⛰️ 2026-12-04 AI 노출 실행: 겨울 눈꽃·상고대 산행 질문 페이지(data/winter_mountains.json)
   const snowMtUrls = require('./winter-mountain.js').build({ ROOT, layout, writePage, SITE_NAME });
-  return ['/winter/', ...lightUrls, ...xmasUrls, ...sunriseUrls, ...fishUrls, ...snowMtUrls];
+  // 🌕 2026-12-16 AI 노출 실행: 정월대보름 날짜·달 뜨는 시각·행사 질문 페이지(data/daeboreum.json)
+  const boreumUrls = require('./daeboreum.js').build({ ROOT, layout, writePage, SITE_NAME });
+  return ['/winter/', ...lightUrls, ...xmasUrls, ...sunriseUrls, ...fishUrls, ...snowMtUrls, ...boreumUrls];
 }
 module.exports = { build };
