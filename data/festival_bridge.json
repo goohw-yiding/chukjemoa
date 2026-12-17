@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:33",
+ "generatedAt": "2026-12-18T07:06",
  "stats": {
   "en": {
    "total": 498,
@@ -10,7 +10,7 @@
    "est": 1,
    "redated": 0,
    "restored": 0,
-   "review": 4,
+   "review": 3,
    "removed": 0
   },
   "ja": {
@@ -22,7 +22,7 @@
    "est": 0,
    "redated": 0,
    "restored": 0,
-   "review": 4,
+   "review": 3,
    "removed": 0
   },
   "zh": {
@@ -34,19 +34,19 @@
    "est": 0,
    "redated": 0,
    "restored": 0,
-   "review": 5,
+   "review": 3,
    "removed": 0
   },
   "tw": {
-   "total": 161,
-   "linked": 36,
-   "confirmed": 33,
+   "total": 426,
+   "linked": 51,
+   "confirmed": 42,
    "pending": 0,
-   "tbc": 3,
+   "tbc": 9,
    "est": 0,
-   "redated": 0,
+   "redated": 3,
    "restored": 0,
-   "review": 0,
+   "review": 11,
    "removed": 0
   }
  },
@@ -1974,6 +1974,7 @@
     "kv": "confirmed",
     "signals": [
      "img",
+     "geo",
      "date"
     ],
     "apiId": "507599"
@@ -2024,6 +2025,7 @@
     "ko": "평창송어축제",
     "kv": "confirmed",
     "signals": [
+     "img",
      "tel",
      "geo",
      "date"
@@ -2163,6 +2165,165 @@
      "date"
     ],
     "apiId": "141578"
+   },
+   "4188749": {
+    "ko": "제14회 디아스포라영화제",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "3097834"
+   },
+   "4189655": {
+    "ko": "제25회 의정부음악극축제",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "141865"
+   },
+   "4189726": {
+    "ko": "ING 페스티벌",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "4058500"
+   },
+   "4189746": {
+    "ko": "2026 공예주간",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3113022"
+   },
+   "4189876": {
+    "ko": "불로초 원정대, 불로초를 찾아라!",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3488961"
+   },
+   "4190434": {
+    "ko": "2026 대한민국 과학축제 with 부산과학축전",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "2740921"
+   },
+   "4190516": {
+    "ko": "2026 캠핑요리축제",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "2812160"
+   },
+   "4190567": {
+    "ko": "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4071535"
+   },
+   "4190756": {
+    "ko": "클리퍼 레이스 기항지 행사 포트위크(PORT WEEK)",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4013337"
+   },
+   "4190768": {
+    "ko": "MyK FESTA(마이케이 페스타)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3488940"
+   },
+   "4191156": {
+    "ko": "경기도 문화사계 \"봄\" 경기 상상해 봄 페스타",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "3512510"
+   },
+   "4191164": {
+    "ko": "2026 대한민국불교문화엑스포",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "2807078"
+   },
+   "4191172": {
+    "ko": "인천어린이과학관 과학으로 자라는 어린이",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "1806117"
+   },
+   "4191176": {
+    "ko": "2026 실경역사뮤지컬 의기논개",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel",
+     "geo",
+     "date"
+    ],
+    "apiId": "4058499"
+   },
+   "4234087": {
+    "ko": "사상 가로공원 벚꽃야장(野/夜) 페스티벌",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "geo",
+     "date"
+    ],
+    "apiId": "4041281"
    }
   }
  },
@@ -2195,15 +2356,6 @@
    ]
   },
   {
-   "lang": "en",
-   "id": "4191117",
-   "title": "The 4th Dadaepo Sunset Film Festival",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "부산바다축제"
-   ]
-  },
-  {
    "lang": "ja",
    "id": "4190689",
    "title": "2025 K-ウェーブダンスフェスティバル",
@@ -2228,15 +2380,6 @@
    "why": "신호 1개(geo)뿐",
    "ko": [
     "작당페스타"
-   ]
-  },
-  {
-   "lang": "ja",
-   "id": "4191118",
-   "title": "第4回多大浦サンセット映画祭",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "부산바다축제"
    ]
   },
   {
@@ -2267,21 +2410,102 @@
    ]
   },
   {
-   "lang": "zh",
-   "id": "4191119",
-   "title": "第4届多大浦日落电影节",
+   "lang": "tw",
+   "id": "4190691",
+   "title": "2025 K-Wave舞蹈節",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "차 없는 잠수교 뚜벅뚜벅 축제"
+   ]
+  },
+  {
+   "lang": "tw",
+   "id": "4191052",
+   "title": "第22屆釜山都市農業博覽會",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "강서 낙동강30리 벚꽃축제"
+   ]
+  },
+  {
+   "lang": "tw",
+   "id": "4189714",
+   "title": "仁川兒童科學館 玩著玩著就學會科學！",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "인천어린이과학관 과학으로 자라는 어린이"
+   ]
+  },
+  {
+   "lang": "tw",
+   "id": "4188745",
+   "title": "2026釜山國際遊艇展",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 대한민국 과학축제 with 부산과학축전"
+   ]
+  },
+  {
+   "lang": "tw",
+   "id": "4190472",
+   "title": "第104屆兒童節紀念活動",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
+   ]
+  },
+  {
+   "lang": "tw",
+   "id": "4190976",
+   "title": "2026青年編舞家創作公演",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "D.FESTA 거리공연축제"
+   ]
+  },
+  {
+   "lang": "tw",
+   "id": "4191020",
+   "title": "2026龍谷舞蹈節",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "작당페스타"
+   ]
+  },
+  {
+   "lang": "tw",
+   "id": "4190058",
+   "title": "漫畫世界 SUMMER 2026",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "MyK FESTA(마이케이 페스타)"
+   ]
+  },
+  {
+   "lang": "tw",
+   "id": "4191120",
+   "title": "第4屆多大浦夕陽電影節",
    "why": "신호 1개(geo)뿐",
    "ko": [
     "부산바다축제"
    ]
   },
   {
-   "lang": "zh",
-   "id": "4188818",
-   "title": "2026星海釜山“夜间露营野餐”",
+   "lang": "tw",
+   "id": "4188819",
+   "title": "2026星海釜山「夜間露營野餐」",
    "why": "신호 1개(geo)뿐",
    "ko": [
     "부산바다축제"
+   ]
+  },
+  {
+   "lang": "tw",
+   "id": "4190667",
+   "title": "文化流淌的首爾廣場",
+   "why": "신호 1개(geo)뿐",
+   "ko": [
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
    ]
   }
  ],
