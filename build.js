@@ -4267,6 +4267,21 @@ const REF_NATIONAL = [
   ['https://www.data.go.kr/', '공공데이터포털', '축제·반려동물 동반·무장애 정보 개방 데이터 원본']
 ];
 const POST_REFS = {
+  // 이주의 축제모아 Vol.14 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-12-17 확인)
+  'chukjemoa-weekly-vol14': [
+    ['https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_2_1.jsp?cid=3432658', '한국관광공사', '2026 함평 겨울빛축제 12월 18~31일 함평엑스포공원·함평읍 시가지, 16~21시, 야간경관은 2027년 1월 17일까지'],
+    ['https://news.mtn.co.kr/article/2026121418021968282', '머니투데이방송', '함평 겨울빛축제 18~31일 엑스포공원·읍 시가지, 올해 3회째'],
+    ['https://www.wikitree.co.kr/articles/1182961', '위키트리', '함평 겨울빛축제 거리 공연 18~20일·24~27일'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=487993', '스페셜타임스', '울산 크리스마스 마켓 11월 27일~12월 26일 울산대공원 풍차 일원, 18~22시, 무료'],
+    ['https://info.koreacharts.com/tour/3578130/contents.html', '코리아차트', '울산 크리스마스 마켓 평소 금·토 운영, 성탄 주간 12월 23~26일 나흘 운영'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=487431', '스페셜타임스', '크리스마스 빌리지 부산 2026 11월 26일~12월 25일 영화의전당, 유료, 평일 16~22시·주말 11~22시'],
+    ['https://www.busan.go.kr/eng/bsnews01/1766202', '부산광역시', 'Christmas Village Busan 2026 영화의전당 야외광장 11월 26일~12월 25일'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=493848', '스페셜타임스', '광화문 마켓 12월 11일~2027년 1월 10일 광화문광장·세종로공원, 일~목 17:30~22:00·금토 17:30~22:30, 무료'],
+    ['https://mediahub.seoul.go.kr/archives/2020346', '서울시 미디어허브', '2026 서울윈터페스티벌 광화문 마켓 12월 11일~2027년 1월 10일, 서울빛초롱축제 18~23시'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=494352', '스페셜타임스', '청계천의 빛 12월 11~31일 청계광장 일대, 18~22시, 무료, 경향신문사 주최'],
+    ['https://news.mtn.co.kr/article/2026120810443655557', '머니투데이방송', '2026 ACC 윈터 페스타 12월 18~27일 아시아문화광장'],
+    ['https://www.wikitree.co.kr/articles/1180197', '위키트리', '2026년 성탄절 12월 25일(금), 25~27일 3일 연휴']
+  ],
   // 이주의 축제모아 Vol.13 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-12-10 확인)
   'chukjemoa-weekly-vol13': [
     ['https://www.specialtimes.co.kr/news/articleView.html?idxno=488467', '스페셜타임스', '해운대 빛축제(제13회) 11월 28일~2027년 1월 10일 구남로·해운대해수욕장 일대, 18~23시, 무료'],
