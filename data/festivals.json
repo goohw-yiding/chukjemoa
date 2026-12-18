@@ -2812,12 +2812,89 @@
    1
   ],
   "category": "기타",
-  "desc": "12월 31일 밤 보신각에서 33번 울리는 새해맞이 타종. 지난해에는 밤 11시~새벽 0시 20분, 주변 도로 통제와 지하철·버스 새벽 2시 연장 운행이 있었다(올해 세부는 서울시 발표 후 갱신).",
+  "desc": "2026년 12월 31일 밤 11시 15분~2027년 1월 1일 0시 25분, 보신각 일대에서 33번 타종(무료). 교통 통제·지하철 막차 연장·종각역 무정차는 서울시가 추후 공지(지난해에는 지하철·버스 새벽 2시 연장).",
   "confirmed": true,
   "sources": [
    "https://mediahub.seoul.go.kr/archives/2019920",
-   "https://www.seoul.go.kr/news/news_report.do?nttNo=449188"
+   "https://www.seoul.go.kr/news/news_report.do?nttNo=449188",
+   "https://www.gukjenews.com/news/articleView.html?idxno=3782918"
   ],
-  "verifiedAt": "2026-12-14"
+  "verifiedAt": "2026-12-18"
+ },
+ {
+  "month": [
+   12,
+   1
+  ],
+  "category": "기타",
+  "confirmed": true,
+  "verifiedAt": "2026-12-18",
+  "name": "강릉 해돋이 행사",
+  "region": "강원",
+  "city": "강릉시",
+  "place": "경포해변·정동진",
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "desc": "새해 첫날 경포 «소원맞이 배 띄우기», 정동진 «모래시계 회전식». 같은 밤 주문진 도깨비 방파제에서 1월 1일 0시 불꽃놀이.",
+  "sources": [
+   "https://www.reporternside.com/news/articleView.html?idxno=441455"
+  ]
+ },
+ {
+  "month": [
+   12,
+   1
+  ],
+  "category": "기타",
+  "confirmed": true,
+  "verifiedAt": "2026-12-18",
+  "name": "꽃지 해넘이 행사",
+  "region": "충남",
+  "city": "태안군",
+  "place": "꽃지해수욕장",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "desc": "서해안 3대 낙조 명소 꽃지에서 12월 31일 해넘이 행사.",
+  "sources": [
+   "https://www.viva100.com/article/20261125500430"
+  ]
+ },
+ {
+  "month": [
+   12,
+   1
+  ],
+  "category": "기타",
+  "confirmed": true,
+  "verifiedAt": "2026-12-18",
+  "name": "백화산 해맞이 행사",
+  "region": "충남",
+  "city": "태안군",
+  "place": "백화산 정상",
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "desc": "태안읍 백화산 정상에서 새해 첫날 해맞이.",
+  "sources": [
+   "https://www.viva100.com/article/20261125500430"
+  ]
+ },
+ {
+  "month": [
+   12,
+   1
+  ],
+  "category": "기타",
+  "confirmed": true,
+  "verifiedAt": "2026-12-18",
+  "name": "연포 해맞이 행사",
+  "region": "충남",
+  "city": "태안군",
+  "place": "연포해수욕장",
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "desc": "근흥면 연포해수욕장에서 새해 첫날 해맞이.",
+  "sources": [
+   "https://www.viva100.com/article/20261125500430"
+  ]
  }
 ]
