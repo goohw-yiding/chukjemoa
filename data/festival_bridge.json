@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:06",
+ "generatedAt": "2026-12-18T09:25",
  "stats": {
   "en": {
    "total": 498,
@@ -44,7 +44,7 @@
    "pending": 0,
    "tbc": 9,
    "est": 0,
-   "redated": 3,
+   "redated": 0,
    "restored": 0,
    "review": 11,
    "removed": 0
