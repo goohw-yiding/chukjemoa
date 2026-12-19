@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19",
+ "generatedAt": "2026-12-20",
  "rule": "근거 점수 2 이상 · 언어당 최대 25",
  "langs": {
   "en": [
@@ -289,27 +289,6 @@
     ]
    },
    {
-    "ko": "태백 해바라기축제",
-    "score": 4,
-    "commerce": false,
-    "status": "confirmed",
-    "ids": [
-     "1074722"
-    ],
-    "reasons": [
-     {
-      "claim": "MYGOODLIFE 영문 태백 해바라기축제 투어 상품",
-      "url": "https://my-goodlife.com/en/products/taebaek-sunflower-festival-tour-3073",
-      "kind": "ota"
-     },
-     {
-      "claim": "Adventure Korea 태백 해바라기축제 트립",
-      "url": "https://adventurekorea.com/taebaek-sunflower/",
-      "kind": "ota"
-     }
-    ]
-   },
-   {
     "ko": "춘천마임축제",
     "score": 3,
     "commerce": false,
@@ -448,6 +427,22 @@
       "claim": "Lonely Planet: 10월 방문 이유로 안동탈춤축제 언급",
       "url": "https://www.lonelyplanet.com/articles/best-time-to-visit-south-korea",
       "kind": "media"
+     }
+    ]
+   },
+   {
+    "ko": "태백 해바라기축제",
+    "score": 2,
+    "commerce": false,
+    "status": "confirmed",
+    "ids": [
+     "1074722"
+    ],
+    "reasons": [
+     {
+      "claim": "Adventure Korea 태백 해바라기축제 트립",
+      "url": "https://adventurekorea.com/taebaek-sunflower/",
+      "kind": "ota"
      }
     ]
    },
