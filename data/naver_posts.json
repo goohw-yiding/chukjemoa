@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-21T07:14",
+ "updated": "2026-12-22T07:06",
  "posts": [
+  {
+   "id": "224525637826",
+   "title": "동해 가볼만한곳 겨울 바다 8곳, 추암 일출부터 묵호등대·황금박쥐동굴까지 하루 코스",
+   "date": "2026-12-21",
+   "cat": "도시별 가볼만한곳",
+   "url": "https://blog.naver.com/goohw/224525637826",
+   "targets": [
+    "/winter/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224524672150",
+   "title": "간절곶 해맞이 2027 — 12월 31일 행사 시간·일출 7시 31분·주차·셔틀 총정리",
+   "date": "2026-12-21",
+   "cat": "축제총정리",
+   "url": "https://blog.naver.com/goohw/224524672150",
+   "targets": [
+    "/winter/"
+   ],
+   "fest": "ganjeolgot-haemaji"
+  },
+  {
+   "id": "224524660214",
+   "title": "이번 주말 강원 크리스마스 나들이 5곳 (12월 26일~27일) — 강릉 크리스마스 겨울축제·화천 얼음조각광장",
+   "date": "2026-12-21",
+   "cat": "이번 주 축제·주말 나들이",
+   "url": "https://blog.naver.com/goohw/224524660214",
+   "targets": [
+    "/2026-12/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224524648726",
+   "title": "화성장날 — 이번 주 수도권 오일장 (12/21~12/27) 날짜와 화성 남양·사강·조암·발안 시장 소개",
+   "date": "2026-12-21",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224524648726",
+   "targets": [
+    "/jangteo/gyeonggi/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224524637845",
+   "title": "진도장날 — 이번 주 전라 오일장 (12/21~12/27) 날짜와 진도조금시장 소개",
+   "date": "2026-12-21",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224524637845",
+   "targets": [
+    "/jangteo/jindo/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224524628034",
+   "title": "보은장날 — 이번 주 충청 오일장 (12/21~12/27) 날짜와 보은장 소개",
+   "date": "2026-12-21",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224524628034",
+   "targets": [
+    "/jangteo/boeun/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224524619089",
+   "title": "광주장날 — 이번 주 수도권 오일장 (12/21~12/27) 날짜와 광주 경안시장 소개",
+   "date": "2026-12-21",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224524619089",
+   "targets": [
+    "/jangteo/gyeonggi/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224524610188",
+   "title": "양구장날 — 이번 주 강원 오일장 (12/21~12/27) 날짜와 양구중앙시장 소개",
+   "date": "2026-12-21",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224524610188",
+   "targets": [
+    "/jangteo/yanggu/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224524601952",
+   "title": "함양장날 — 이번 주 경상 오일장 (12/21~12/27) 날짜와 지리산함양시장 소개",
+   "date": "2026-12-21",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224524601952",
+   "targets": [
+    "/jangteo/hamyang/"
+   ],
+   "fest": null
+  },
   {
    "id": "224523131171",
    "title": "화천산천어축제 2027 — 1월 9일~31일 얼음낚시 요금·예약·주차 총정리",
