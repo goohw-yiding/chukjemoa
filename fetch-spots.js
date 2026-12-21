@@ -12,9 +12,9 @@ const DET2 = 'https://apis.data.go.kr/B551011/KorService2/detailIntro2';   // �
 
 // 테마별 카테고리(TourAPI 분류코드)
 const THEMES = {
-  maple:  { file: 'maple.json',  cat1: 'A01', cat2: 'A0101', cat3: 'A01010400' }, // 산 (단풍)
-  flower: { file: 'flower.json', cat1: 'A01', cat2: 'A0101', cat3: 'A01010700' }, // 수목원 (봄 꽃·정원)
-  onsen:  { file: 'onsen.json',  cat1: 'A02', cat2: 'A0202', cat3: 'A02020300' }, // 온천/스파 (겨울)
+  maple:  { file: 'maple.json',  cat1: 'A01', cat2: 'A0101', cat3: 'A01010400', lcls: 'lclsSystm1=NA&lclsSystm2=NA01&lclsSystm3=NA010100' }, // 산 (단풍) — 새 코드: 산·고개·오름·봉우리
+  flower: { file: 'flower.json', cat1: 'A01', cat2: 'A0101', cat3: 'A01010700', lcls: 'lclsSystm1=NA&lclsSystm2=NA04&lclsSystm3=NA040700' }, // 수목원 (봄 꽃·정원) — 새 코드: 수목원ㆍ정원
+  onsen:  { file: 'onsen.json',  cat1: 'A02', cat2: 'A0202', cat3: 'A02020300', lcls: 'lclsSystm1=EX&lclsSystm2=EX05&lclsSystm3=EX050100' }, // 온천/스파 (겨울) — 새 코드: 온천/사우나/스파
 };
 
 // ⚠️ 여기 있던 표는 '전남광주통합특별시':'광주' 로 뭉뚱그려 두고 있었다.
@@ -35,9 +35,12 @@ function get(url){
 async function fetchTheme(key){
   const T = THEMES[key];
   if(!T){ console.error('알 수 없는 테마:', key, '(maple|flower|onsen)'); return; }
+  // ⚠️ 2026-12-21: 관광공사가 옛 분류코드(cat1~3)를 비우고 새 분류체계(lclsSystm1~3)로 옮기는 중 — 옛 코드만으로는 계곡 181→4곳·단풍 306→18·꽃 75→5·온천 40→3으로 줄었다.
+  //    새 코드를 먼저, 옛 코드도 같이 조회해 contentid 로 합친다(옮기는 도중 어느 쪽에만 있는 곳이 있을 수 있다).
   const rows=100; let page=1, total=Infinity, all=[];
+  for (const Q of [T.lcls, `cat1=${T.cat1}&cat2=${T.cat2}&cat3=${T.cat3}`]) { page=1; total=Infinity;
   while ((page-1)*rows < total){
-    const url = `${LIST}?serviceKey=${KEY}&MobileOS=ETC&MobileApp=chukjemoa&_type=json&numOfRows=${rows}&pageNo=${page}&contentTypeId=12&cat1=${T.cat1}&cat2=${T.cat2}&cat3=${T.cat3}&arrange=A`;
+    const url = `${LIST}?serviceKey=${KEY}&MobileOS=ETC&MobileApp=chukjemoa&_type=json&numOfRows=${rows}&pageNo=${page}&contentTypeId=12&${Q}&arrange=A`;
     let txt; try { txt = await get(url); } catch(e){ console.error('req err p'+page, e.message); break; }
     let j; try { j = JSON.parse(txt); } catch(e){ console.error('parse err p'+page, txt.slice(0,150)); break; }
     const body = j.response && j.response.body;
@@ -50,6 +53,7 @@ async function fetchTheme(key){
     process.stdout.write(`\r[${key}] 목록 page ${page} / total ${total} (got ${all.length})`);
     if (items.length < rows) break;
     page++; if (page>100) break;
+  }
   }
   console.log('');
   const seen=new Set(); const out=[];

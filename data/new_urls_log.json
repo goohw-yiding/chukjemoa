@@ -513,5 +513,15 @@
   "urls": [
    "/winter/daeboreum/"
   ]
+ },
+ {
+  "d": "2026-12-21",
+  "n": 4,
+  "urls": [
+   "/en/trip/third-time/",
+   "/ja/trip/third-time/",
+   "/zh/trip/third-time/",
+   "/tw/trip/third-time/"
+  ]
  }
 ]

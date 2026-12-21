@@ -28,9 +28,12 @@ function get(url){
   });
 }
 async function main(){
+  // ⚠️ 2026-12-21: 관광공사가 옛 분류코드(cat1~3)를 비우고 새 분류체계(lclsSystm1~3)로 옮기는 중 — 옛 코드만으로는 계곡 181→4곳·단풍 306→18·꽃 75→5·온천 40→3으로 줄었다.
+  //    새 코드를 먼저, 옛 코드도 같이 조회해 contentid 로 합친다(옮기는 도중 어느 쪽에만 있는 곳이 있을 수 있다).
   const rows=100; let page=1, total=Infinity, all=[];
+  for (const Q of ['lclsSystm1=NA&lclsSystm2=NA01&lclsSystm3=NA010400', 'cat1=A01&cat2=A0101&cat3=A01010900']) { page=1; total=Infinity;
   while ((page-1)*rows < total){
-    const url = `${LIST}?serviceKey=${KEY}&MobileOS=ETC&MobileApp=chukjemoa&_type=json&numOfRows=${rows}&pageNo=${page}&contentTypeId=12&cat1=A01&cat2=A0101&cat3=A01010900&arrange=A`;
+    const url = `${LIST}?serviceKey=${KEY}&MobileOS=ETC&MobileApp=chukjemoa&_type=json&numOfRows=${rows}&pageNo=${page}&contentTypeId=12&${Q}&arrange=A`;
     let txt; try { txt = await get(url); } catch(e){ console.error('req err p'+page, e.message); break; }
     let j; try { j = JSON.parse(txt); } catch(e){ console.error('parse err p'+page, txt.slice(0,150)); break; }
     const body = j.response && j.response.body;
@@ -44,6 +47,7 @@ async function main(){
     if (items.length < rows) break;
     page++;
     if (page > 100) break;
+  }
   }
   console.log('');
   const seen=new Set(); const out=[];
