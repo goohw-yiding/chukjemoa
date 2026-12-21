@@ -1230,8 +1230,13 @@
   ],
   "category": "눈",
   "desc": "대형 눈조각과 눈썰매 설경 축제",
-  "confirmed": false,
-  "pending": true
+  "confirmed": true,
+  "sources": [
+   "https://www.kukinews.com/article/view/kuk202612170130",
+   "https://www.gwnews.org/news/articleView.html?idxno=273707",
+   "https://www.ysshinmun.com/news/articleView.html?idxno=14283"
+  ],
+  "verifiedAt": "2026-12-21"
  },
  {
   "name": "보성차밭빛축제",
@@ -2207,9 +2212,14 @@
   ],
   "category": "전통",
   "desc": "‘불로초원정대’는 경남 산청군 동의보감촌에서 진행되는 체험형 미션투어 이벤트로, 산청의 역사와 전설, 그리고 한방문화의 이야기를 직접 체험하며 즐길 수 있는 특별한 프로그램이다. 제18회 산청군 어",
-  "confirmed": false,
+  "confirmed": true,
   "apiSource": "TourAPI «불로초 원정대, 불로초를 찾아라!» id 3488961",
-  "pending": true
+  "sources": [
+   "https://www.newspim.com/news/view/20260415000541",
+   "https://taegeuknews.com/gyeongnam/7286/",
+   "https://www.jeonmae.co.kr/news/articleView.html?idxno=1248637"
+  ],
+  "verifiedAt": "2026-12-21"
  },
  {
   "name": "홍천 산나물축제",
@@ -2308,9 +2318,14 @@
   ],
   "category": "문화",
   "desc": "‘과학으로 자라는 어린이’는 인천어린이과학관에서 어린이날을 기념하여 개최하는 가족 대상 과학문화행사이다. 어린이와 가족이 함께 참여하여 과학을 쉽고 흥미롭게 체험할 수 있도록 공연, 참여형 이벤트,",
-  "confirmed": false,
+  "confirmed": true,
   "apiSource": "TourAPI «인천어린이과학관 과학으로 자라는 어린이» id 1806117",
-  "pending": true
+  "sources": [
+   "https://www.insiseol.or.kr/culture/icsmuseum/",
+   "https://www.kyeongin.com/article/1762586",
+   "https://www.m-i.kr/news/articleView.html?idxno=1364967"
+  ],
+  "verifiedAt": "2026-12-21"
  },
  {
   "name": "제14회 디아스포라영화제",
