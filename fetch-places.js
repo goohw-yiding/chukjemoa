@@ -68,7 +68,7 @@ function splitTitle(raw) {
 
 async function listAll(id) {
   const out = [];
-  for (let p = 1; p <= 40; p++) {
+  for (let p = 1; p <= 250; p++) { // 2026-12-21: 40쪽(8,000건)에서 끊겨 일본어 관광지 목록이 잘렸다 — 목록이 늘어 250쪽까지 본다
     const t = await get(`${B}areaBasedList2?serviceKey=${KEY}&MobileOS=ETC&MobileApp=chukjemoa&_type=json&numOfRows=200&pageNo=${p}&contentTypeId=${id}&arrange=A`);
     let b; try { b = JSON.parse(t).response.body; }
     catch (e) { console.log('  ⚠️ 목록 파싱 실패 p' + p + ' — ' + t.slice(0, 90).replace(/\s+/g, ' ')); break; }
@@ -86,14 +86,19 @@ async function listAll(id) {
   const prev = {};
   try { JSON.parse(fs.readFileSync(OUT, 'utf8')).forEach(r => { prev[r.id] = r; }); console.log('캐시', Object.keys(prev).length, '건'); } catch (e) { }
 
-  const rows = [];
+  const xyKey = (x, y) => (+x && +y) ? (+x).toFixed(4) + ',' + (+y).toFixed(4) : '';
+  const prevByXY = {}, prevByKo = {};
+  Object.values(prev).forEach(r => { if (!r.ovDone && !r.addrKo) return; const k = xyKey(r.x, r.y); if (k && !prevByXY[k]) prevByXY[k] = r; if (r.ko && !prevByKo[r.ko + '|' + r.regnCd]) prevByKo[r.ko + '|' + r.regnCd] = r; });
+  delete prevByXY[''];  const rows = [];
   for (const K of KINDS) {
     const list = await listAll(K.id);
     console.log(`${K.label}(${K.id}) 목록 ${list.length}건`);
     for (const x of list) {
       const { t, ko } = splitTitle(x.title);
       if (!t) continue;
-      const p = prev[x.contentid] || {};
+      // 🔴 2026-12-21: 관광공사가 외국어 목록을 새로 만들면서 같은 장소에 «새 번호»를 붙였다(일본어 3,312 → 13,957건, 옛 번호 826곳 사라짐).
+      //    번호로만 캐시를 찾으면 이미 받아 둔 개요·한글주소를 잃고 도시 페이지 7곳이 재료 미달로 빠졌다 → 좌표·한글원제로 옛 기록을 찾아 이어 붙인다.
+      const p = prev[x.contentid] || (splitTitle(x.title).ko && prevByKo[splitTitle(x.title).ko + '|' + String(x.lDongRegnCd || x.regnCd || '')]) || {};
       const addr = clean(x.addr1 || '');
       const regnCd = String(x.lDongRegnCd || x.regnCd || ''), signguCd = String(x.lDongSignguCd || x.signguCd || '');
       const okXY = x.mapx && x.mapy && validCoord(x.mapx, x.mapy);
@@ -110,6 +115,21 @@ async function listAll(id) {
     await sleep(150);
   }
 
+  // 🔴 2026-12-21: 관광공사 외국어 목록이 분류체계 개편 중이라 주마다 크게 출렁인다(일본어 관광지 2,631 → 8,000 → 2,901).
+  //    한 주 목록에 안 보였다고 이미 개요·한글주소를 받아 둔 곳을 버리면 도시 페이지가 재료 미달로 통째로 사라진다(일본어 도시 7곳).
+  //    → 목록에서 빠진 옛 장소는 마지막으로 본 날(lastSeen)부터 60일 동안 그대로 둔다. 60일 넘게 안 보이면 그때 뺀다.
+  const TODAYS = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  rows.forEach(r => { r.lastSeen = TODAYS; });
+  const seen = new Set(rows.map(r => r.id));
+  const cutoff = new Date(Date.now() + 9 * 3600e3 - 60 * 86400e3).toISOString().slice(0, 10);
+  let keptOld = 0;
+  Object.values(prev).forEach(r => {
+    if (seen.has(String(r.id)) || !r.ovDone) return;
+    if (!r.lastSeen) r.lastSeen = TODAYS; // 이 장치를 넣기 전 기록은 오늘부터 센다
+    if (r.lastSeen < cutoff) return;
+    rows.push(r); keptOld++;
+  });
+  if (keptOld) console.log('목록에 없지만 60일 안에 본 장소 ' + keptOld + '곳은 그대로 둠');
   const todo = rows.filter(r => !r.ovDone);
   console.log(`개요 수집 대상 ${todo.length}건 (캐시로 건너뜀 ${rows.length - todo.length}건)`);
   const T0 = Date.now();

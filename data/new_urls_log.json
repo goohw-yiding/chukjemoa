@@ -523,5 +523,18 @@
    "/zh/trip/third-time/",
    "/tw/trip/third-time/"
   ]
+ },
+ {
+  "d": "2026-12-21",
+  "n": 7,
+  "urls": [
+   "/ja/places/sejong/",
+   "/ja/tongyeong/",
+   "/ja/gongju/",
+   "/ja/gunsan/",
+   "/ja/taean/",
+   "/ja/chungju/",
+   "/ja/gapyeong/"
+  ]
  }
 ]

@@ -1,52 +1,52 @@
 {
- "generatedAt": "2026-12-21T13:45",
+ "generatedAt": "2026-12-21T14:28",
  "stats": {
   "en": {
    "total": 501,
    "linked": 62,
-   "confirmed": 51,
-   "pending": 2,
+   "confirmed": 53,
+   "pending": 0,
    "tbc": 8,
    "est": 1,
    "redated": 0,
    "restored": 0,
-   "review": 3,
+   "review": 0,
    "removed": 0
   },
   "ja": {
    "total": 461,
    "linked": 55,
-   "confirmed": 47,
-   "pending": 2,
+   "confirmed": 49,
+   "pending": 0,
    "tbc": 6,
    "est": 0,
    "redated": 0,
    "restored": 0,
-   "review": 4,
+   "review": 1,
    "removed": 0
   },
   "zh": {
    "total": 431,
    "linked": 48,
-   "confirmed": 40,
-   "pending": 2,
+   "confirmed": 42,
+   "pending": 0,
    "tbc": 6,
    "est": 0,
    "redated": 0,
    "restored": 0,
-   "review": 4,
+   "review": 1,
    "removed": 0
   },
   "tw": {
    "total": 426,
    "linked": 51,
-   "confirmed": 42,
-   "pending": 2,
+   "confirmed": 44,
+   "pending": 0,
    "tbc": 7,
    "est": 0,
    "redated": 0,
    "restored": 0,
-   "review": 11,
+   "review": 0,
    "removed": 0
   }
  },
@@ -589,7 +589,7 @@
    },
    "4189870": {
     "ko": "불로초 원정대, 불로초를 찾아라!",
-    "kv": "pending",
+    "kv": "confirmed",
     "signals": [
      "img",
      "tel",
@@ -674,7 +674,7 @@
    },
    "4191169": {
     "ko": "인천어린이과학관 과학으로 자라는 어린이",
-    "kv": "pending",
+    "kv": "confirmed",
     "signals": [
      "img",
      "geo",
@@ -1171,7 +1171,7 @@
    },
    "4189872": {
     "ko": "불로초 원정대, 불로초를 찾아라!",
-    "kv": "pending",
+    "kv": "confirmed",
     "signals": [
      "img",
      "tel",
@@ -1256,7 +1256,7 @@
    },
    "4191170": {
     "ko": "인천어린이과학관 과학으로 자라는 어린이",
-    "kv": "pending",
+    "kv": "confirmed",
     "signals": [
      "img",
      "geo",
@@ -1678,7 +1678,7 @@
    },
    "4189873": {
     "ko": "불로초 원정대, 불로초를 찾아라!",
-    "kv": "pending",
+    "kv": "confirmed",
     "signals": [
      "img",
      "tel",
@@ -1763,7 +1763,7 @@
    },
    "4191171": {
     "ko": "인천어린이과학관 과학으로 자라는 어린이",
-    "kv": "pending",
+    "kv": "confirmed",
     "signals": [
      "img",
      "geo",
@@ -2214,7 +2214,7 @@
    },
    "4189876": {
     "ko": "불로초 원정대, 불로초를 찾아라!",
-    "kv": "pending",
+    "kv": "confirmed",
     "signals": [
      "img",
      "tel",
@@ -2299,7 +2299,7 @@
    },
    "4191172": {
     "ko": "인천어린이과학관 과학으로 자라는 어린이",
-    "kv": "pending",
+    "kv": "confirmed",
     "signals": [
      "img",
      "geo",
@@ -2332,33 +2332,6 @@
  },
  "review": [
   {
-   "lang": "en",
-   "id": "4190688",
-   "title": "2025 K-Wave Dance Festival",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "차 없는 잠수교 뚜벅뚜벅 축제"
-   ]
-  },
-  {
-   "lang": "en",
-   "id": "4189711",
-   "title": "Incheon Children Science Museum: Play Your Way into Science!",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "인천어린이과학관 과학으로 자라는 어린이"
-   ]
-  },
-  {
-   "lang": "en",
-   "id": "4191017",
-   "title": "2026 Yonggol Dance Festa",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "작당페스타"
-   ]
-  },
-  {
    "lang": "ja",
    "id": "3495921",
    "title": "ソウル食品流通大展",
@@ -2369,165 +2342,12 @@
    ]
   },
   {
-   "lang": "ja",
-   "id": "4190689",
-   "title": "2025 K-ウェーブダンスフェスティバル",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "차 없는 잠수교 뚜벅뚜벅 축제"
-   ]
-  },
-  {
-   "lang": "ja",
-   "id": "4189712",
-   "title": "仁川子ども科学館 遊んでいるうちに科学！",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "인천어린이과학관 과학으로 자라는 어린이"
-   ]
-  },
-  {
-   "lang": "ja",
-   "id": "4191018",
-   "title": "2026 ヨンゴルダンスフェスタ",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "작당페스타"
-   ]
-  },
-  {
    "lang": "zh",
    "id": "3502131",
    "title": "首尔食品流通大展（K-FOOD SHOW）서울식품유통대전",
    "why": "신호 1개(img)뿐",
    "ko": [
     "2026 서울식품유통대전(K푸드쇼)",
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
-   ]
-  },
-  {
-   "lang": "zh",
-   "id": "4190690",
-   "title": "2025 K-Wave舞蹈节",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "차 없는 잠수교 뚜벅뚜벅 축제"
-   ]
-  },
-  {
-   "lang": "zh",
-   "id": "4189713",
-   "title": "仁川儿童科学馆 玩着玩着就学到科学！",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "인천어린이과학관 과학으로 자라는 어린이"
-   ]
-  },
-  {
-   "lang": "zh",
-   "id": "4191019",
-   "title": "2026龙谷舞蹈节",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "작당페스타"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4190691",
-   "title": "2025 K-Wave舞蹈節",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "차 없는 잠수교 뚜벅뚜벅 축제"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4191052",
-   "title": "第22屆釜山都市農業博覽會",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "강서 낙동강30리 벚꽃축제"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4189714",
-   "title": "仁川兒童科學館 玩著玩著就學會科學！",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "인천어린이과학관 과학으로 자라는 어린이"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4188745",
-   "title": "2026釜山國際遊艇展",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 대한민국 과학축제 with 부산과학축전"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4190472",
-   "title": "第104屆兒童節紀念活動",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4190976",
-   "title": "2026青年編舞家創作公演",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "D.FESTA 거리공연축제"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4191020",
-   "title": "2026龍谷舞蹈節",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "작당페스타"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4190058",
-   "title": "漫畫世界 SUMMER 2026",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "MyK FESTA(마이케이 페스타)"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4191120",
-   "title": "第4屆多大浦夕陽電影節",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "부산바다축제"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4188819",
-   "title": "2026星海釜山「夜間露營野餐」",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
-    "부산바다축제"
-   ]
-  },
-  {
-   "lang": "tw",
-   "id": "4190667",
-   "title": "文化流淌的首爾廣場",
-   "why": "신호 1개(geo)뿐",
-   "ko": [
     "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
    ]
   }

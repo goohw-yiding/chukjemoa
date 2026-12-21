@@ -341,6 +341,25 @@ ${mapScript('en')}
   if (fs.existsSync(dir)) {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
       if (!e.isDirectory() || keep.has(e.name)) continue;
+      // 🔴 2026-12-21: 영문 목록에서 이름이 바뀌거나(광안리 «Drone Light Show» → «Drone x Laser Show») 잠시 빠진 축제가
+      //    끝나기도 전에 지워져 404 가 됐고, 커밋 관문이 매일 막았다. → 끝나지 않은 축제 페이지는 지우지 않는다.
+      //    같은 축제가 새 주소로 있으면 옛 주소는 새 주소로 넘겨 주는 안내 페이지로 바꾼다. 끝난 뒤에야 지운다.
+      const oldFile = path.join(dir, e.name, 'index.html');
+      const oldHtml = fs.existsSync(oldFile) ? fs.readFileSync(oldFile, 'utf8') : '';
+      const oldEnd = (oldHtml.match(/"endDate"\s*:\s*"(\d{4}-\d{2}-\d{2})/) || [])[1];
+      const isRedirect = /http-equiv="refresh"/.test(oldHtml);
+      const head = e.name.split('-')[0];
+      const toks = new Set(e.name.split('-').filter(w => w.length > 3));
+      const twin = rows.find(r => r.slug.split('-')[0] === head && String(r.end || '') >= TODAY8
+        && r.slug.split('-').filter(w => w.length > 3 && toks.has(w)).length >= 2);
+      if (oldEnd && oldEnd >= TODAY && (twin || !isRedirect)) {
+        if (twin) {
+          const to = `/en/festival/${twin.slug}/`;
+          fs.writeFileSync(oldFile, `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0; url=${to}"><title>Moved</title><script type="application/ld+json">{"@context":"https://schema.org","@type":"Festival","name":"${esc(twin.title)}","endDate":"${oldEnd}"}</script></head><body><p>This festival page has moved: <a href="${to}">${esc(twin.title)}</a></p></body></html>`, 'utf8');
+          console.log('  ↪ /en/festival/' + e.name + '/ → ' + to + ' (이름이 바뀐 같은 축제, ' + oldEnd + ' 까지 안내)');
+        } else console.log('  ⏸ /en/festival/' + e.name + '/ 유지 — 목록에서 빠졌지만 ' + oldEnd + ' 에 끝나는 축제라 끝날 때까지 둔다');
+        continue;
+      }
       fs.rmSync(path.join(dir, e.name), { recursive: true, force: true });
       console.log('  🗑 유령 페이지 삭제 /en/festival/' + e.name + '/');
       gone++;
