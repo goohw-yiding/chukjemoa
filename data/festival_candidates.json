@@ -9,5 +9,38 @@
   ],
   "proposedAt": "2026-12-14",
   "from": "2026-04-25~2026-05-03"
+ },
+ "태백산눈축제": {
+  "start": "2027-01-30",
+  "end": "2027-02-09",
+  "place": "",
+  "sources": [
+   "https://www.kukinews.com/article/view/kuk202612170130",
+   "https://www.gwnews.org/news/articleView.html?idxno=273707"
+  ],
+  "proposedAt": "2026-12-21",
+  "from": "2027-01-30~2027-02-07"
+ },
+ "인천어린이과학관 과학으로 자라는 어린이": {
+  "start": "2026-05-05",
+  "end": "2026-05-05",
+  "place": "",
+  "sources": [
+   "https://www.insiseol.or.kr/culture/icsmuseum/",
+   "https://www.kyeongin.com/article/1762586"
+  ],
+  "proposedAt": "2026-12-21",
+  "from": "2026-05-05~2026-05-05"
+ },
+ "불로초 원정대, 불로초를 찾아라!": {
+  "start": "2026-05-02",
+  "end": "2026-05-02",
+  "place": "",
+  "sources": [
+   "https://www.newspim.com/news/view/20260415000541",
+   "https://taegeuknews.com/gyeongnam/7286/"
+  ],
+  "proposedAt": "2026-12-21",
+  "from": "2026-05-02~2026-05-02"
  }
 }

@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-21T09:52",
+ "generatedAt": "2026-12-21T10:50",
  "stats": {
   "en": {
    "total": 501,
    "linked": 62,
    "confirmed": 51,
-   "pending": 0,
-   "tbc": 10,
+   "pending": 2,
+   "tbc": 8,
    "est": 1,
-   "redated": 4,
+   "redated": 0,
    "restored": 0,
    "review": 3,
    "removed": 0
@@ -17,10 +17,10 @@
    "total": 461,
    "linked": 55,
    "confirmed": 47,
-   "pending": 0,
-   "tbc": 8,
+   "pending": 2,
+   "tbc": 6,
    "est": 0,
-   "redated": 3,
+   "redated": 0,
    "restored": 0,
    "review": 4,
    "removed": 0
@@ -29,10 +29,10 @@
    "total": 431,
    "linked": 48,
    "confirmed": 40,
-   "pending": 0,
-   "tbc": 8,
+   "pending": 2,
+   "tbc": 6,
    "est": 0,
-   "redated": 3,
+   "redated": 0,
    "restored": 0,
    "review": 4,
    "removed": 0
@@ -41,8 +41,8 @@
    "total": 426,
    "linked": 51,
    "confirmed": 42,
-   "pending": 0,
-   "tbc": 9,
+   "pending": 2,
+   "tbc": 7,
    "est": 0,
    "redated": 0,
    "restored": 0,
@@ -589,7 +589,7 @@
    },
    "4189870": {
     "ko": "불로초 원정대, 불로초를 찾아라!",
-    "kv": "tbc",
+    "kv": "pending",
     "signals": [
      "img",
      "tel",
@@ -674,7 +674,7 @@
    },
    "4191169": {
     "ko": "인천어린이과학관 과학으로 자라는 어린이",
-    "kv": "tbc",
+    "kv": "pending",
     "signals": [
      "img",
      "geo",
@@ -1171,7 +1171,7 @@
    },
    "4189872": {
     "ko": "불로초 원정대, 불로초를 찾아라!",
-    "kv": "tbc",
+    "kv": "pending",
     "signals": [
      "img",
      "tel",
@@ -1256,7 +1256,7 @@
    },
    "4191170": {
     "ko": "인천어린이과학관 과학으로 자라는 어린이",
-    "kv": "tbc",
+    "kv": "pending",
     "signals": [
      "img",
      "geo",
@@ -1678,7 +1678,7 @@
    },
    "4189873": {
     "ko": "불로초 원정대, 불로초를 찾아라!",
-    "kv": "tbc",
+    "kv": "pending",
     "signals": [
      "img",
      "tel",
@@ -1763,7 +1763,7 @@
    },
    "4191171": {
     "ko": "인천어린이과학관 과학으로 자라는 어린이",
-    "kv": "tbc",
+    "kv": "pending",
     "signals": [
      "img",
      "geo",
@@ -2214,7 +2214,7 @@
    },
    "4189876": {
     "ko": "불로초 원정대, 불로초를 찾아라!",
-    "kv": "tbc",
+    "kv": "pending",
     "signals": [
      "img",
      "tel",
@@ -2299,7 +2299,7 @@
    },
    "4191172": {
     "ko": "인천어린이과학관 과학으로 자라는 어린이",
-    "kv": "tbc",
+    "kv": "pending",
     "signals": [
      "img",
      "geo",
