@@ -1,40 +1,40 @@
 {
- "generatedAt": "2026-12-21T07:14",
+ "generatedAt": "2026-12-21T09:52",
  "stats": {
   "en": {
-   "total": 498,
+   "total": 501,
    "linked": 62,
    "confirmed": 51,
    "pending": 0,
    "tbc": 10,
    "est": 1,
-   "redated": 0,
+   "redated": 4,
    "restored": 0,
    "review": 3,
    "removed": 0
   },
   "ja": {
-   "total": 457,
+   "total": 461,
    "linked": 55,
    "confirmed": 47,
    "pending": 0,
    "tbc": 8,
    "est": 0,
-   "redated": 0,
+   "redated": 3,
    "restored": 0,
-   "review": 3,
+   "review": 4,
    "removed": 0
   },
   "zh": {
-   "total": 429,
+   "total": 431,
    "linked": 48,
    "confirmed": 40,
    "pending": 0,
    "tbc": 8,
    "est": 0,
-   "redated": 0,
+   "redated": 3,
    "restored": 0,
-   "review": 3,
+   "review": 4,
    "removed": 0
   },
   "tw": {
@@ -151,6 +151,7 @@
     "ko": "평창송어축제",
     "kv": "confirmed",
     "signals": [
+     "img",
      "tel",
      "geo"
     ],
@@ -172,6 +173,7 @@
     "kv": "confirmed",
     "signals": [
      "img",
+     "geo",
      "date"
     ],
     "apiId": "507599"
@@ -770,6 +772,7 @@
     "ko": "평창송어축제",
     "kv": "confirmed",
     "signals": [
+     "img",
      "tel",
      "geo"
     ],
@@ -780,6 +783,7 @@
     "kv": "confirmed",
     "signals": [
      "img",
+     "geo",
      "date"
     ],
     "apiId": "507599"
@@ -1116,6 +1120,7 @@
     "ko": "제14회 디아스포라영화제",
     "kv": "confirmed",
     "signals": [
+     "img",
      "geo",
      "decision"
     ],
@@ -1393,6 +1398,7 @@
     "kv": "confirmed",
     "signals": [
      "img",
+     "geo",
      "date"
     ],
     "apiId": "507599"
@@ -1507,6 +1513,7 @@
     "ko": "평창송어축제",
     "kv": "confirmed",
     "signals": [
+     "img",
      "tel",
      "geo"
     ],
@@ -2353,6 +2360,16 @@
   },
   {
    "lang": "ja",
+   "id": "3495921",
+   "title": "ソウル食品流通大展",
+   "why": "신호 1개(img)뿐",
+   "ko": [
+    "2026 서울식품유통대전(K푸드쇼)",
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
+   ]
+  },
+  {
+   "lang": "ja",
    "id": "4190689",
    "title": "2025 K-ウェーブダンスフェスティバル",
    "why": "신호 1개(geo)뿐",
@@ -2376,6 +2393,16 @@
    "why": "신호 1개(geo)뿐",
    "ko": [
     "작당페스타"
+   ]
+  },
+  {
+   "lang": "zh",
+   "id": "3502131",
+   "title": "首尔食品流通大展（K-FOOD SHOW）서울식품유통대전",
+   "why": "신호 1개(img)뿐",
+   "ko": [
+    "2026 서울식품유통대전(K푸드쇼)",
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
    ]
   },
   {
