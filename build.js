@@ -5092,6 +5092,7 @@ ${heroMapPtsHtml}
 </div>
 <!-- 새해 해맞이 띠: 매년 12/15~1/1만 (2026-12-14) -->
 ${(TODAY >= '2026-12-15' && TODAY <= '2027-01-01') || (TODAY.slice(5) >= '12-15' || TODAY.slice(5) <= '01-01') ? `<a class="home-sunrise-band" href="/winter/sunrise/" style="display:block;margin:18px 0 4px;padding:12px 14px;border-radius:12px;background:linear-gradient(90deg,#fff1e0,#ffe3d1);color:#8a3b12;text-decoration:none;font-weight:700">🌅 새해 해맞이·해넘이·제야의 종 — 전국 행사 날짜표와 1월 1일 해 뜨는 시각 →</a>` : ''}
+${/* 2026-12-22 연간 검색 달력: «얼음낚시·산천어» 검색이 1월 첫 주부터 오른다 — 12/26~2/7 첫 화면에 띠 */ (TODAY.slice(5) >= '12-26' || TODAY.slice(5) <= '02-07') ? `<a class="home-icefish-band" href="/winter/ice-fishing/" style="display:block;margin:8px 0 4px;padding:12px 14px;border-radius:12px;background:linear-gradient(90deg,#e6f4ff,#d8ecff);color:#0b4a7a;text-decoration:none;font-weight:700">🎣 산천어·송어·빙어 얼음낚시 축제 — 전국 날짜·요금·어종 한눈에 →</a>` : ''}
 <h2 class="sec" id="weekend-title">이번 주말 갈 만한 축제</h2>
 <div class="wkgrid" id="weekend"></div>
 <p class="note" style="margin-top:8px">저희가 정리한 축제와 <b>한국관광공사 TourAPI</b>의 축제를 함께 봅니다. 45일 넘게 이어지는 상설 프로그램은 빼고, 실제로 그 주말에 열리는 것만 골랐습니다. 일정은 주최 측 사정으로 바뀔 수 있으니 방문 전에 확인해 주세요.</p>

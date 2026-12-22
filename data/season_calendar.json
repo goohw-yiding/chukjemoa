@@ -90,7 +90,11 @@
      "fall": "01-27",
      "peak_over_median": 118.1
     }
-   ]
+   ],
+   "done": {
+    "date": "2026-12-22",
+    "what": "/winter/ice-fishing/ 확인 — 화천(1/9~31)·평창(1/1~31) 확정, 영양·안성·인제는 12/22 현재 공식 발표 없어 «지난 시즌·예년 기준» 표시 유지. 첫 화면에 12/26~2/7 띠 추가"
+   }
   },
   {
    "topic": "겨울축제",
@@ -225,7 +229,7 @@
      "peak": "12-23",
      "rise": "11-04",
      "fall": "12-30",
-     "peak_over_median": 4.0
+     "peak_over_median": 4
     },
     {
      "y": 2025,
@@ -234,7 +238,11 @@
      "fall": "02-24",
      "peak_over_median": 4.7
     }
-   ]
+   ],
+   "done": {
+    "date": "2026-12-22",
+    "what": "/onsen/ 확인 — 날짜 없는 상시 목록, 12/21 새 분류코드로 수집 복구, 첫 화면·1월·겨울 페이지 링크 있음"
+   }
   },
   {
    "topic": "설 연휴 가볼만한곳",
@@ -469,7 +477,7 @@
      "peak": "04-14",
      "rise": "03-03",
      "fall": "06-02",
-     "peak_over_median": 12.0
+     "peak_over_median": 12
     }
    ]
   },
@@ -492,7 +500,7 @@
      "peak": "03-25",
      "rise": "03-25",
      "fall": "03-25",
-     "peak_over_median": 1583.0
+     "peak_over_median": 1583
     },
     {
      "y": 2025,
@@ -584,7 +592,7 @@
      "peak": "06-16",
      "rise": "03-24",
      "fall": "07-07",
-     "peak_over_median": 5.0
+     "peak_over_median": 5
     }
    ]
   },
@@ -605,7 +613,7 @@
      "peak": "04-08",
      "rise": "04-01",
      "fall": "04-22",
-     "peak_over_median": 268.0
+     "peak_over_median": 268
     },
     {
      "y": 2025,
@@ -747,14 +755,14 @@
      "peak": "05-13",
      "rise": "05-13",
      "fall": "05-20",
-     "peak_over_median": 232.0
+     "peak_over_median": 232
     },
     {
      "y": 2025,
      "peak": "05-19",
      "rise": "05-12",
      "fall": "06-02",
-     "peak_over_median": 194.0
+     "peak_over_median": 194
     }
    ]
   },
@@ -783,7 +791,7 @@
      "peak": "02-03",
      "rise": "01-27",
      "fall": "04-07",
-     "peak_over_median": 4.0
+     "peak_over_median": 4
     }
    ],
    "note": "2025년 2월 튐(축제와 무관한 검색)은 버리고 2024년 흐름 사용"
@@ -1186,7 +1194,7 @@
      "peak": "09-01",
      "rise": "08-25",
      "fall": "09-15",
-     "peak_over_median": 26.0
+     "peak_over_median": 26
     }
    ]
   },
@@ -1414,7 +1422,7 @@
      "peak": "11-10",
      "rise": "10-20",
      "fall": "11-17",
-     "peak_over_median": 6.0
+     "peak_over_median": 6
     }
    ]
   },
