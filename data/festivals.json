@@ -1312,14 +1312,16 @@
   "region": "강원",
   "city": "평창군",
   "place": "대관령면 횡계리 일원",
-  "start": "2027-01-15",
-  "end": "2027-01-24",
+  "start": "2027-01-29",
+  "end": "2027-02-09",
   "month": [
-   1
+   1,
+   2
   ],
   "category": "눈",
   "desc": "눈의 고장 대관령 설원 축제",
-  "confirmed": false
+  "confirmed": false,
+  "apiSource": "TourAPI «대관령눈꽃축제» id 391883"
  },
  {
   "name": "아침고요수목원 오색별빛정원전",

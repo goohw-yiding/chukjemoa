@@ -1,4 +1,4 @@
-# 축제모아 정밀 점검 — 2026-12-23
+# 축제모아 정밀 점검 — 2026-12-24
 `node audit.js` 자동 생성. 숫자는 전부 실측입니다.
 
 ## 1. 데이터 위생
@@ -15,56 +15,56 @@
 
 ## 2. 데이터 갱신 상태
 🟠 21일 넘게 갱신 안 된 파일 50개
-- busan_places.json — 31일
-- cafes_ko.json — 31일
-- jp_holidays.json — 31일
-- markets_api.json — 31일
-- markets_en.json — 31일
-- mountains_en.json — 31일
-- mountains_ja.json — 31일
-- mountains_ko.json — 31일
-- mountains_tw.json — 31일
-- mountains_zh.json — 31일
-- naver-kwcache.json — 31일
-- naver-queue.json — 31일
-- places_en.json — 31일
-- places_es.json — 31일
-- places_tw.json — 31일
-- places_zh.json — 31일
-- restaurants_en.json — 31일
-- restaurants_ja.json — 31일
-- restaurants_ko.json — 31일
-- restaurants_tw.json — 31일
-- restaurants_zh.json — 31일
-- spots_en.json — 31일
-- spots_es.json — 31일
-- spots_ja.json — 31일
-- spots_ko.json — 31일
-- spots_tw.json — 31일
-- spots_zh.json — 31일
-- stays_en.json — 31일
-- stays_ja.json — 31일
-- stays_ko.json — 31일
-- stays_tw.json — 31일
-- stays_zh.json — 31일
-- train_time.json — 31일
-- _places_ja.bak.json — 31일
-- climate_normals_ja.json — 30일
-- coupang_map.json — 30일
-- festival_ov_override.json — 30일
-- fest_intro_manual.json — 30일
-- field_notes.json — 30일
-- frozen_notice.json — 30일
-- index_age_history.json — 30일
-- intl_evidence.json — 30일
-- jangteo_gate.json — 30일
-- jeju_hub.json — 30일
-- prune_noindex.json — 30일
-- sea_exp.json — 30일
-- sigungu_slug.json — 30일
-- tide_stations.json — 30일
-- visitjeju.json — 30일
-- jangteo_exceptions.json — 22일
+- busan_places.json — 32일
+- cafes_ko.json — 32일
+- jp_holidays.json — 32일
+- markets_api.json — 32일
+- markets_en.json — 32일
+- mountains_en.json — 32일
+- mountains_ja.json — 32일
+- mountains_ko.json — 32일
+- mountains_tw.json — 32일
+- mountains_zh.json — 32일
+- naver-kwcache.json — 32일
+- naver-queue.json — 32일
+- places_en.json — 32일
+- places_es.json — 32일
+- places_tw.json — 32일
+- places_zh.json — 32일
+- restaurants_en.json — 32일
+- restaurants_ja.json — 32일
+- restaurants_ko.json — 32일
+- restaurants_tw.json — 32일
+- restaurants_zh.json — 32일
+- spots_en.json — 32일
+- spots_es.json — 32일
+- spots_ja.json — 32일
+- spots_ko.json — 32일
+- spots_tw.json — 32일
+- spots_zh.json — 32일
+- stays_en.json — 32일
+- stays_ja.json — 32일
+- stays_ko.json — 32일
+- stays_tw.json — 32일
+- stays_zh.json — 32일
+- train_time.json — 32일
+- _places_ja.bak.json — 32일
+- climate_normals_ja.json — 31일
+- coupang_map.json — 31일
+- festival_ov_override.json — 31일
+- fest_intro_manual.json — 31일
+- field_notes.json — 31일
+- frozen_notice.json — 31일
+- index_age_history.json — 31일
+- intl_evidence.json — 31일
+- jangteo_gate.json — 31일
+- jeju_hub.json — 31일
+- prune_noindex.json — 31일
+- sea_exp.json — 31일
+- sigungu_slug.json — 31일
+- tide_stations.json — 31일
+- visitjeju.json — 31일
+- jangteo_exceptions.json — 23일
 
 ## 3. 시·도 커버리지 (0인 곳 = 「전국」과 어긋남)
 | 데이터 | 건수 | 비어 있는 시·도 |
@@ -78,7 +78,7 @@
 | 카페 | 1756 | 없음 |
 | 반려 | 1381 | 없음 |
 | 무장애 | 12228 | 없음 |
-| 축제 | 888 | 없음 |
+| 축제 | 891 | 없음 |
 
 ## 4. 설명(개요) 채움률 — 낮으면 페이지가 이름 나열이 된다
 | 데이터 | 건수 | 개요 있음 | 전화번호 있음 |
@@ -101,17 +101,17 @@
 ## 5. 축제 재고 — 앞으로 몇 개가 남나
 | 시점 | 아직 안 끝난 축제 상세 |
 |---|---|
-| 오늘 | 42 / 749 |
-| +30일 (2027-01-22) | 15 / 749 |
-| +60일 (2027-02-21) | 5 / 749 |
-| +90일 (2027-03-23) | 3 / 749 |
-| +120일 (2027-04-22) | 2 / 749 |
-| +150일 (2027-05-22) | 1 / 749 |
+| 오늘 | 48 / 752 |
+| +30일 (2027-01-23) | 20 / 752 |
+| +60일 (2027-02-22) | 6 / 752 |
+| +90일 (2027-03-24) | 4 / 752 |
+| +120일 (2027-04-23) | 3 / 752 |
+| +150일 (2027-05-23) | 1 / 752 |
 
 ## 5-B. Override 재확인 후보 (개요 보강분 신선도)
 개요를 사람이 직접 써 넣은(override) 127건 중, 아직 안 열렸고 개막이 임박한 것과 끝난 지 얼마 안 된 것을 뽑았습니다. 전자는 취소·연기·변경 위험, 후자는 「정말 열렸는지」 확인이 목적입니다.
 
-(override 8건은 상세 페이지가 없어 제외했습니다 — API 목록에서 빠진 축제라 렌더되는 곳이 없습니다.)
+(override 7건은 상세 페이지가 없어 제외했습니다 — API 목록에서 빠진 축제라 렌더되는 곳이 없습니다.)
 
 **① 임박 재확인 후보 (D-14 이내, 아직 미개최) — 0건**
 없음
@@ -119,11 +119,11 @@
 **② 지난 축제 표본 점검 후보 (종료 14일 이내) — 0건 중 최대 5건 표본**
 없음
 
-**출처 시점 태그 현황** — pre(사전공지) 3 · post(사후보도) 0 · unknown(미태그) 116
+**출처 시점 태그 현황** — pre(사전공지) 3 · post(사후보도) 0 · unknown(미태그) 117
 (override 항목에 `sourceTiming: "pre"|"post"` 를 남기면 위 ①·② 판정 없이도 「사전공지만 있고 아직 사후 확인이 없는 것」을 바로 걸러낼 수 있습니다. 지금은 날짜 기준으로만 판정합니다.)
 
-## 6. 빌드 산출물 점검 (1949페이지)
-_고아는 홈에서 BFS로 잰다. 「끝나서 링크를 뗀」 지난달 달력·종료 축제 686장은 정상이라 제외했다._
+## 6. 빌드 산출물 점검 (1955페이지)
+_고아는 홈에서 BFS로 잰다. 「끝나서 링크를 뗀」 지난달 달력·종료 축제 685장은 정상이라 제외했다._
 | 항목 | 건수 |
 |---|---|
 | 끊긴 내부 링크 | 0 |
@@ -142,34 +142,32 @@ _고아는 홈에서 BFS로 잰다. 「끝나서 링크를 뗀」 지난달 달�
 |---|---|---|---|---|---|---|
 | 걷기길 | 37 | 2584 | 7907 | 48584 | 0 | 0.042 |
 | 블로그 | 74 | 2628 | 5608 | 7478 | 0 | 0.042 |
-| 오일장 시도 | 122 | 2809 | 4222 | 21450 | 0 | 0.132 |
-| 외국어 | 200 | 1195 | 6434 | 41763 | **5** | 0.063 |
-| 월별 | 12 | 4967 | 6558 | 15117 | 0 | 0.097 |
-| 축제상세 | 43 | 4345 | 5585 | 6392 | 0 | 0.147 |
+| 오일장 시도 | 123 | 2836 | 4225 | 22268 | 0 | 0.134 |
+| 외국어 | 201 | 1195 | 6510 | 41877 | **3** | 0.062 |
+| 월별 | 12 | 4967 | 6558 | 15828 | 0 | 0.094 |
+| 축제상세 | 49 | 3905 | 5490 | 6360 | 0 | 0.147 |
 | 코스 | 12 | 3382 | 4509 | 6060 | 0 | 0.184 |
-| 허브·기타 | 205 | 735 | 8685 | 73157 | **2** | 0.007 |
+| 허브·기타 | 205 | 735 | 8733 | 73157 | **2** | 0.007 |
 
-🟠 본문 2,000자 미만 색인 페이지 5개 (의도적 예외 2개 제외)
+🟠 본문 2,000자 미만 색인 페이지 3개 (의도적 예외 2개 제외)
 - 735자  /contact/  ← 의도적(법적·안내 페이지는 늘리지 않는다)
 - 1195자  /zh/chuseok/
 - 1197자  /tw/chuseok/
 - 1267자  /privacy/  ← 의도적(법적·안내 페이지는 늘리지 않는다)
 - 1474자  /ja/chuseok/
-- 1945자  /tw/calendar/2027-01/
-- 1951자  /zh/calendar/2027-01/
 
 ## 8. 「N곳」이라 말하는데 실제로 보여주는 항목 수
 | 페이지 | 본문 | 항목(h2/h3) | 항목당 글자 |
 |---|---|---|---|
-| /onsen/ | 14114자 | 65 | 217자 |
-| /flower/ | 14329자 | 60 | 239자 |
+| /onsen/ | 14130자 | 65 | 217자 |
+| /flower/ | 14334자 | 60 | 239자 |
 | /pet/ | 11629자 | 60 | 194자 |
 | /accessible/ | 9709자 | 60 | 162자 |
-| /valley/ | 14228자 | 60 | 237자 |
-| /maple/ | 14322자 | 60 | 239자 |
+| /valley/ | 14224자 | 60 | 237자 |
+| /maple/ | 14344자 | 60 | 239자 |
 | /mountains/ | 50482자 | 272 | 186자 |
 | /cafe/ | 48944자 | 241 | 203자 |
-| /jangteo/ | 52817자 | 27 | 1956자 |
+| /jangteo/ | 52650자 | 27 | 1950자 |
 
 ---
 ## 요약
@@ -180,6 +178,6 @@ _고아는 홈에서 BFS로 잰다. 「끝나서 링크를 뗀」 지난달 달�
   - 계곡 — 빈 시도 3개(광주,대전,세종)
   - 명산 — 빈 시도 4개(대구,광주,대전,세종)
   - 무장애 개요 필드 자체 없음
-  - 30일 뒤 축제 재고 15건 (임계 40 미만)
+  - 30일 뒤 축제 재고 20건 (임계 40 미만)
   - 홈에서 도달 불가(고아) 1건
-  - 본문 2,000자 미만 색인 페이지 5개 (의도적 예외 2개 제외)
+  - 본문 2,000자 미만 색인 페이지 3개 (의도적 예외 2개 제외)
