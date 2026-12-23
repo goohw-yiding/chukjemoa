@@ -158,8 +158,10 @@ ${faq.map(([q, a]) => `<p style="line-height:1.8"><b>${esc(q)}</b><br>${esc(a)}<
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
   const desc = `2026~2027 겨울 빛축제·눈꽃(얼음)축제 전국 ${items.length}곳. 빛축제 ${light.length}곳은 ${MD(lightMed)} 전후 점등, 얼음·눈 축제 ${ice.length}곳은 ${MD(iceMed)} 전후 개막. 확정·등록 ${fixed.length}곳 표시, 날짜를 고르면 그날 열리는 곳만 보여 줍니다.`;
   writePage('winter/light', layout('2026 겨울 빛축제·눈꽃축제 일정 — 언제 어디서? 전국 ' + items.length + '곳 | ' + SITE_NAME, desc, '/winter/light/', content,
-    { jsonld: `<script type="application/ld+json">${JSON.stringify(faqLd)}</script>`, ogImage: '/img/cat2-snow-b.webp' }));
+    { jsonld: `<script type="application/ld+json">${JSON.stringify(faqLd)}</script>`, ogImage: '/img/cat2-snow-b.webp', alternates: [{ hreflang: 'ko', href: '/winter/light/' }, { hreflang: 'en', href: '/en/winter/light/' }, { hreflang: 'x-default', href: '/winter/light/' }] }));
   console.log('✓ /winter/light/ — 빛', light.length, '· 얼음·눈', ice.length, '· 확정/등록', fixed.length);
-  return ['/winter/light/'];
+  // 2026-12-23 AI 노출 실행: 같은 items 로 영어 질문=페이지 /en/winter/light/ (hreflang ko-en)
+  let enUrls = []; try { enUrls = require('./winter-light-en.js').build({ ROOT, layout, writePage, items, TODAY }); } catch (e) { console.log('⚠ /en/winter/light/ 실패:', e.message); }
+  return ['/winter/light/', ...enUrls];
 }
 module.exports = { build };

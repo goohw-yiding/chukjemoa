@@ -2567,6 +2567,11 @@ function writePage(rel, html) {
     if (i > 0) html = html.slice(0, i) + bb + html.slice(i);
   }
   html = koryInject(rel, html);
+  // ✨ 2026-12-23 AI 노출 실행 — 영어 겨울 빛축제 질문=페이지(/en/winter/light/)로 가는 내부링크. 겨울(~2027-02)에만, 영어 축제 목록·서울·12~2월 달력에.
+  if (/^en\/(festival|seoul|calendar\/(2026-1[12]|2027-0[12]))$/.test(rel) && new Date() < new Date('2027-03-01') && fs.existsSync(path.join(ROOT, 'en/winter/light/index.html')) && html.indexOf('href="/en/winter/light/"') < 0) {
+    const j = html.lastIndexOf('</main>');
+    if (j > 0) html = html.slice(0, j) + '<div class="wrap"><p style="margin:14px 0;padding:12px 16px;background:#ecfdf8;border:1.5px solid #bfe9df;border-radius:12px;font-weight:700">✨ <a href="/en/winter/light/" style="color:#0a6c63">Winter light festivals in Korea 2026–27 — dates, where to go and what\'s on now</a></p></div>' + html.slice(j);
+  }
   const dir = path.join(ROOT, rel);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html);
