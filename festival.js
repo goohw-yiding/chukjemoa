@@ -718,6 +718,12 @@ ${mapScript('ko')}
             if (keptEx.length < 8) keptEx.push(`${d.name}(종료 ${daysPast(rec.end)}일 전·마지막 생성 ${daysPast(rec.last)}일 전)`);
             return;
           }
+          // 2026-12-24 — 지우기 전에 주소를 기록해 그 지역 페이지로 301 넘김(festival-gone.js)
+          try {
+            const oldF = path.join(ROOT, 'festival', d.name, 'index.html');
+            const info = rec || (h => ({ sido: (h.match(/"addressRegion"\s*:\s*"([^"]*)"/) || [])[1], sigungu: (h.match(/"addressLocality"\s*:\s*"([^"]*)"/) || [])[1], title: (h.match(/<title>([^<]*)/) || [])[1], end: (h.match(/"endDate"\s*:\s*"([^"]*)"/) || [])[1] }))(fs.existsSync(oldF) ? fs.readFileSync(oldF, 'utf8') : '');
+            require('./festival-gone').record('ko', d.name, info);
+          } catch (e) { console.log('  ⚠️ 넘김 기록 실패 ' + d.name + ': ' + e.message); }
           fs.rmSync(path.join(ROOT, 'festival', d.name), { recursive: true, force: true });
           delete led[d.name];
           gone++;
@@ -731,6 +737,7 @@ ${mapScript('ko')}
     }
     if (gone) console.log(`  └ 더 이상 생성되지 않는 축제 페이지 ${gone}개 삭제 (종료 ${GRACE}일 초과 또는 ${STALE_MAX}일 넘게 미생성)`);
     if (!kept && !gone) console.log('  └ 유령 페이지 없음');
+    try { require('./festival-gone').sync(console.log); } catch (e) { console.log('  ⚠️ 축제 넘김 동기화 실패: ' + e.message); }
   }
 
   // 축제명 → 슬러그 맵. 모달이 "이 축제 상세 페이지가 있나?"를 물어볼 때 쓴다.

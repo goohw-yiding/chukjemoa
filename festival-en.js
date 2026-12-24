@@ -360,6 +360,7 @@ ${mapScript('en')}
         } else console.log('  ⏸ /en/festival/' + e.name + '/ 유지 — 목록에서 빠졌지만 ' + oldEnd + ' 에 끝나는 축제라 끝날 때까지 둔다');
         continue;
       }
+      try { require('./festival-gone').record('en', e.name, null); require('./festival-gone').sync(); } catch (er) { console.log('  ⚠️ 넘김 기록 실패 ' + e.name + ': ' + er.message); }
       fs.rmSync(path.join(dir, e.name), { recursive: true, force: true });
       console.log('  🗑 유령 페이지 삭제 /en/festival/' + e.name + '/');
       gone++;

@@ -26,56 +26,6 @@
       "permanent": true
     },
     {
-      "source": "/festival/donggangttenmokchukje",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/donggangttenmokchukje/",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/gimcheonpodochukje",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/gimcheonpodochukje/",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/gyeyangaraonwoteochukje",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/gyeyangaraonwoteochukje/",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/samcheok-bichi-sseom-peseutibeol",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/samcheok-bichi-sseom-peseutibeol/",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/seourilleoseuteureisyeonpeeov-21",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/seourilleoseuteureisyeonpeeov-21/",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
       "source": "/blog/festival-gear-checklist",
       "destination": "/blog/",
       "permanent": true
@@ -83,56 +33,6 @@
     {
       "source": "/blog/festival-gear-checklist/",
       "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/janghang-maengmundong-kkot-chukje",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/janghang-maengmundong-kkot-chukje/",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/siyf",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/siyf/",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/wanju-geundaeyeoksa-munhwachukje-samnyeyeokjeonpocha",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/wanju-geundaeyeoksa-munhwachukje-samnyeyeokjeonpocha/",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/hanyeoreum-bamui-sinjeongho-byeolbitchukje",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/hanyeoreum-bamui-sinjeongho-byeolbitchukje/",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/jinju-gukgayusanyahaeng",
-      "destination": "/festival/",
-      "permanent": true
-    },
-    {
-      "source": "/festival/jinju-gukgayusanyahaeng/",
-      "destination": "/festival/",
       "permanent": true
     },
     {
@@ -158,6 +58,3516 @@
     {
       "source": "/:path((?!api(?:/|$))[^.]*[^./])",
       "destination": "/:path/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/busan-jung-gu-pet-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/busan-jung-gu-pet-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/busan-street-festa-in-gwangbok",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/busan-street-festa-in-gwangbok/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/cheongdo-seedless-persimmon-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/cheongdo-seedless-persimmon-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/ganggyeong-salted-seafood-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/ganggyeong-salted-seafood-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/ganghwa-yango-ice-fishing-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/ganghwa-yango-ice-fishing-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/gochang-blue-farm-lavender-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/gochang-blue-farm-lavender-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/gochang-moyang-fortress-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/gochang-moyang-fortress-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/goseong-myeongtae-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/goseong-myeongtae-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/gwangju-design-biennale",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/gwangju-design-biennale/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/gyeongnam-goseong-dinosaur-world-expo",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/gyeongnam-goseong-dinosaur-world-expo/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/hanseong-baekje-cultural-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/hanseong-baekje-cultural-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/hantangang-garden-festa",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/hantangang-garden-festa/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/hongcheon-ginseng-hanwoo-myeongpum-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/hongcheon-ginseng-hanwoo-myeongpum-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/iksan-gukhwa-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/iksan-gukhwa-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/jeju-food-and-wine-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/jeju-food-and-wine-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/jeonju-hanji-culture-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/jeonju-hanji-culture-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/jinju-traditional-crafts-biennale",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/jinju-traditional-crafts-biennale/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/naganeupseong-folk-culture-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/naganeupseong-folk-culture-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/october-festa-in-gwangalli",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/october-festa-in-gwangalli/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/palace-royal-guard-changing-ceremony",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/palace-royal-guard-changing-ceremony/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/seoul-silver-grass-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/seoul-silver-grass-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/starry-night-in-busan-night-festa",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/starry-night-in-busan-night-festa/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/taean-international-horticultural-healing-expo",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/taean-international-horticultural-healing-expo/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/tripitaka-koreana-cultural-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/tripitaka-koreana-cultural-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/wanju-wild-local-food-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/wanju-wild-local-food-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/yangyang-pine-mushroom-salmon-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/yangyang-pine-mushroom-salmon-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/yeongcheon-traditional-korean-medicine-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/yeongcheon-traditional-korean-medicine-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/yeosu-night-sea-fireworks-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/yeosu-night-sea-fireworks-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/yesan-market-samguk-festival",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/yesan-market-samguk-festival/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/young-mic-chungcheong-region-special-performance",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/en/festival/young-mic-chungcheong-region-special-performance/",
+      "destination": "/en/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1018469",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1018469/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1018971",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1018971/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1073801",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1073801/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1078905",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1078905/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1086249",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1086249/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1087020",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1087020/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1100492",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1100492/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1105347",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1105347/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1147035",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1147035/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1230074",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1230074/",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1250585",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1250585/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1266642",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1266642/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1275743",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1275743/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1307813",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1307813/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1336591",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1336591/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1344850",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1344850/",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1389228",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1389228/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1390147",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1390147/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/140752",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/140752/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/140799",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/140799/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/140880",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/140880/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/141234",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/141234/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142080",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142080/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142191",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142191/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142193",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142193/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142197",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142197/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142228",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/142228/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1539730",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1539730/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1689321",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1689321/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1718060",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1718060/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1718137",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1718137/",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1725929",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1725929/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1829696",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1829696/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1840830",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1840830/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1844150",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1844150/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1846797",
+      "destination": "/gunsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1846797/",
+      "destination": "/gunsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1847202",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1847202/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1849007",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1849007/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1939183",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1939183/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1945450",
+      "destination": "/jeonju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1945450/",
+      "destination": "/jeonju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1953493",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/1953493/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2026-daehanminguk-haeyang-mobilliti-anjeon-ekseupo",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2026-daehanminguk-haeyang-mobilliti-anjeon-ekseupo/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2026-je14hoe-gyeonggijeongwonmunhwabangnamhoe",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2026-je14hoe-gyeonggijeongwonmunhwabangnamhoe/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2026-jejuollegeotgichukje",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2026-jejuollegeotgichukje/",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2026-urissal-urisul-k-raiseupeseuta",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2026-urissal-urisul-k-raiseupeseuta/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2029491",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2029491/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2031318",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2031318/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/229048",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/229048/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/229054",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/229054/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/232325",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/232325/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/234232",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/234232/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2372235",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2372235/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2392105",
+      "destination": "/daegu/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2392105/",
+      "destination": "/daegu/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2394558",
+      "destination": "/gangneung/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2394558/",
+      "destination": "/gangneung/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2408959",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2408959/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2412052",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2412052/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2433596",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2433596/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2434545",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2434545/",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2499947",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2499947/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2539802",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2539802/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2541883",
+      "destination": "/gangneung/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2541883/",
+      "destination": "/gangneung/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2547013",
+      "destination": "/jeonju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2547013/",
+      "destination": "/jeonju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2550263",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2550263/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2551117",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2551117/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2554814",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2554814/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2556687",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2556687/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2557842",
+      "destination": "/jeonju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2557842/",
+      "destination": "/jeonju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2558866",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2558866/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2598331",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2598331/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2612274",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2612274/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2614198",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2614198/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2614763",
+      "destination": "/gongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2614763/",
+      "destination": "/gongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2622679",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2622679/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2644679",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2644679/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2651042",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2651042/",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2657619",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2657619/",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2667707",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2667707/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2699287",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2699287/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2720203",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2720203/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2724153",
+      "destination": "/gunsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2724153/",
+      "destination": "/gunsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2728613",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2728613/",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2736033",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2736033/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2746930",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2746930/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2751090",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2751090/",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2766000",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2766000/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2774275",
+      "destination": "/mokpo/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2774275/",
+      "destination": "/mokpo/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2786391",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2786391/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2809535",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2809535/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2828336",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2828336/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2828431",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2828431/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2829118",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2829118/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2843521",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2843521/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2846353",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2846353/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2853756",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2853756/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2856675",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2856675/",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2865136",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2865136/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2867141",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2867141/",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2872196",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2872196/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2877244",
+      "destination": "/gongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2877244/",
+      "destination": "/gongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/292961",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/292961/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/293030",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/293030/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/293084",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/293084/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2987489",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2987489/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2989846",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2989846/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2989981",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2989981/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2990881",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2990881/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2991394",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2991394/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2992940",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2992940/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2996478",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/2996478/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3006246",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3006246/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3017799",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3017799/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3028462",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3028462/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3107059",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3107059/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3111722",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3111722/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3113265",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3113265/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3116066",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3116066/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3302552",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3302552/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3305165",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3305165/",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3335616",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3335616/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3351268",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3351268/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3351451",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3351451/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3377038",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3377038/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3377995",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3377995/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3383613",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3383613/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3383748",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3383748/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3399432",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3399432/",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3473295",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3473295/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3478890",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3478890/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3481597",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3481597/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3486887",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3486887/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3488421",
+      "destination": "/paju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3488421/",
+      "destination": "/paju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3488655",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3488655/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3492276",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3492276/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3492576",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3492576/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3493864",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3493864/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3495437",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3495437/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3497353",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3497353/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3497454",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3497454/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3499401",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3499401/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3501104",
+      "destination": "/ulsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3501104/",
+      "destination": "/ulsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3509748",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3509748/",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3509884",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3509884/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3512205",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3512205/",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3520743",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3520743/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3524889",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3524889/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3532372",
+      "destination": "/daejeon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3532372/",
+      "destination": "/daejeon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3544886",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/3544886/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4033328",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4033328/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4046174",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4046174/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4058556",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4058556/",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4060434",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4060434/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4062064",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4062064/",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4062805",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4062805/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4067214",
+      "destination": "/yeosu/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4067214/",
+      "destination": "/yeosu/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4070865",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4070865/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4075091",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4075091/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4080078",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4080078/",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4082595",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4082595/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4086427",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4086427/",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4087092",
+      "destination": "/paju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4087092/",
+      "destination": "/paju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4087207",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4087207/",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4089090",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4089090/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4090201",
+      "destination": "/ulsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4090201/",
+      "destination": "/ulsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4090802",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4090802/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4091116",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4091116/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4091713",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4091713/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4093222",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4093222/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4093783",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4093783/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4094595",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/4094595/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506465",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506465/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506523",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506523/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506534",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506534/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506600",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506600/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506616",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506616/",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506670",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506670/",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506690",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506690/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506766",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506766/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506809",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506809/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506895",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506895/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506926",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506926/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506935",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/506935/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/507454",
+      "destination": "/tongyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/507454/",
+      "destination": "/tongyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/507599",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/507599/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/507635",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/507635/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/563458",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/563458/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/573459",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/573459/",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/574014",
+      "destination": "/mokpo/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/574014/",
+      "destination": "/mokpo/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/574285",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/574285/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/588175",
+      "destination": "/pohang/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/588175/",
+      "destination": "/pohang/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/589386",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/589386/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/604097",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/604097/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/604454",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/604454/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/606549",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/606549/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/613316",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/613316/",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/638241",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/638241/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/692682",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/692682/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/763974",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/763974/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/825295",
+      "destination": "/gangneung/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/825295/",
+      "destination": "/gangneung/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/914138",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/914138/",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/921212",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/921212/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/anadeurim-peseutibeol",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/anadeurim-peseutibeol/",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/boeundaechu-chukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/boeundaechu-chukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/bomulchatgi-chukje-geumgoereul-chajara",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/bomulchatgi-chukje-geumgoereul-chajara/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/buanbugeunnoeulchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/buanbugeunnoeulchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/bungnae-geumdangcheon-samsaekbyeolmichukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/bungnae-geumdangcheon-samsaekbyeolmichukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/busangeullobeorweptunpeseutibeol",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/busangeullobeorweptunpeseutibeol/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/busansujemaekjumaseuteoseuchaellinji",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/busansujemaekjumaseuteoseuchaellinji/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/cheongdobansichukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/cheongdobansichukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/cheongjeongwando-gaeul-seom-yeohaeng",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/cheongjeongwando-gaeul-seom-yeohaeng/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/chiaksan-hanuchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/chiaksan-hanuchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/choenamdan-bangeo-chukje",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/choenamdan-bangeo-chukje/",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/choenamdanbangeochukje",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/choenamdanbangeochukje/",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/chuncheonaenitoipeseutibeol",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/chuncheonaenitoipeseutibeol/",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/chuncheonmakguksudakgalbichukje",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/chuncheonmakguksudakgalbichukje/",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/daedeokdaecheonghomulgyeolchukje",
+      "destination": "/daejeon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/daedeokdaecheonghomulgyeolchukje/",
+      "destination": "/daejeon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/daegu-gukgayusanyahaeng",
+      "destination": "/daegu/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/daegu-gukgayusanyahaeng/",
+      "destination": "/daegu/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/daehanminguk-joayong-peseutibeol",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/daehanminguk-joayong-peseutibeol/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/daejeon-donggudongnak-chukje",
+      "destination": "/daejeon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/daejeon-donggudongnak-chukje/",
+      "destination": "/daejeon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/dangjinhaenaruhwangtogogumahongbopanchokhaengsa",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/dangjinhaenaruhwangtogogumahongbopanchokhaengsa/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/danyangondalmunhwachukje",
+      "destination": "/danyang/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/danyangondalmunhwachukje/",
+      "destination": "/danyang/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/dasanjeongyagyongmunhwaje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/dasanjeongyagyongmunhwaje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/ddp-bakangseu-myujikpeseutibeol",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/ddp-bakangseu-myujikpeseutibeol/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/dogilmaeul-maekjuchukje",
+      "destination": "/namhae/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/dogilmaeul-maekjuchukje/",
+      "destination": "/namhae/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/donggangdumchit",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/donggangdumchit/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/donggangttenmokchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/donggangttenmokchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/donghae-mureungje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/donghae-mureungje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/eobujangteoxpoteubilliji-tongyeong",
+      "destination": "/tongyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/eobujangteoxpoteubilliji-tongyeong/",
+      "destination": "/tongyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/ganggyeongjeotgalchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/ganggyeongjeotgalchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gangjinhamaekchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gangjinhamaekchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gangjinman-chumchuneun-galdaechukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gangjinman-chumchuneun-galdaechukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/geumcheonhamonichukje",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/geumcheonhamonichukje/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/geumcheonsiheunghaenggungmunhwaje",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/geumcheonsiheunghaenggungmunhwaje/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gijang-imnang-welliseu-gwangwangchukje",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gijang-imnang-welliseu-gwangwangchukje/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gijangeupseongchukje",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gijangeupseongchukje/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gimcheonpodochukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gimcheonpodochukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gimhae-gukgayusanyahaeng",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gimhae-gukgayusanyahaeng/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gimje-jawonsunhwan-saerobomi-chukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gimje-jawonsunhwan-saerobomi-chukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gochangmoyangseongje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gochangmoyangseongje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/goheungyujachukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/goheungyujachukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/goseongmyeongtaechukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/goseongmyeongtaechukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gwanakganggamchanchukje",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gwanakganggamchanchukje/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gwangjusi-namhansanseongmunhwaje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gwangjusi-namhansanseongmunhwaje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gyechon-hyu-buk-myujik-peseutibeol",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gyechon-hyu-buk-myujik-peseutibeol/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gyeongsan-gatbawisowonseongchwichukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gyeongsan-gatbawisowonseongchwichukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gyeyangaraonwoteochukje",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gyeyangaraonwoteochukje/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hamyangsansamchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hamyangsansamchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hangugyugyomunhwachukjeon",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hangugyugyomunhwachukjeon/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hanseongbaekjemunhwaje",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hanseongbaekjemunhwaje/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hanyeoreum-bamui-sinjeongho-byeolbitchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hanyeoreum-bamui-sinjeongho-byeolbitchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/heojunchukje",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/heojunchukje/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/heosimcheongbeuroi-oktobeopeseuteu",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/heosimcheongbeuroi-oktobeopeseuteu/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hoengseonghanuchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hoengseonghanuchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hongcheon-insamhanu-myeongpumchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hongcheon-insamhanu-myeongpumchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hongseonggeullobeolbabikyupeseutibeol",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hongseonggeullobeolbabikyupeseutibeol/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hwadojin-chukje",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hwadojin-chukje/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hwangmaesan-eoksaechukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hwangmaesan-eoksaechukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hwasununjumunhwachukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hwasununjumunhwachukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hyeonchungsa-dalbichyahaeng",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/hyeonchungsa-dalbichyahaeng/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/icheoninsamgeongangchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/icheoninsamgeongangchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/iksancheonmansongi-gukhwachukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/iksancheonmansongi-gukhwachukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/incheongaehangjang-gukgayusanyahaeng",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/incheongaehangjang-gukgayusanyahaeng/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jangaeinmunhwayesulchukje-a-festival",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jangaeinmunhwayesulchukje-a-festival/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/janghang-maengmundong-kkot-chukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/janghang-maengmundong-kkot-chukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jangseong-hwangnyonggang-gaeulkkotchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jangseong-hwangnyonggang-gaeulkkotchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jejumachukje",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jejumachukje/",
+      "destination": "/jeju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeongeup-gujeolcho-kkotchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeongeup-gujeolcho-kkotchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeonggwansaengtaehacheonhakseummunhwachukje",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeonggwansaengtaehacheonhakseummunhwachukje/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeongjohyomunhwaje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeongjohyomunhwaje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeonju-gukgayusanyahaeng",
+      "destination": "/jeonju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeonju-gukgayusanyahaeng/",
+      "destination": "/jeonju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeungpyeonginsamgolchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jeungpyeonginsamgolchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jinangowon-gimchibossamchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jinangowon-gimchibossamchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jinju-gukgayusanyahaeng",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jinju-gukgayusanyahaeng/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jipyeongjeontongbalhyochukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/jipyeongjeontongbalhyochukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/miryang-maeunmat-chukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/miryang-maeunmat-chukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/nudeuldaejeonchukje",
+      "destination": "/daejeon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/nudeuldaejeonchukje/",
+      "destination": "/daejeon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/oegyein-daechukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/oegyein-daechukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/oseullou-bintiji-maket",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/oseullou-bintiji-maket/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/pohang-haebyeongdaemunhwa-chukje",
+      "destination": "/pohang/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/pohang-haebyeongdaemunhwa-chukje/",
+      "destination": "/pohang/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/pohang-haetteumyeon-guksuchukje",
+      "destination": "/pohang/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/pohang-haetteumyeon-guksuchukje/",
+      "destination": "/pohang/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/pyeongchangnongak-sangolpudeuchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/pyeongchangnongak-sangolpudeuchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/sacheoneeosyo",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/sacheoneeosyo/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/saenggeojincheon-munhwachukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/saenggeojincheon-munhwachukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/samcheok-bichi-sseom-peseutibeol",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/samcheok-bichi-sseom-peseutibeol/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/segyeyusanchukjeon",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/segyeyusanchukjeon/",
+      "destination": "/andong/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/sejongdaewanggwa-chojeongyaksuchukje",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/sejongdaewanggwa-chojeongyaksuchukje/",
+      "destination": "/cheongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seocho-ai-peseuta",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seocho-ai-peseuta/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seongnamtekeuateupeseutibeol",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seongnamtekeuateupeseutibeol/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seoul-babikyu-peseutibeol",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seoul-babikyu-peseutibeol/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seourilleoseuteureisyeonpeeov-21",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seourilleoseuteureisyeonpeeov-21/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seourwaubukpeseutibeol",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/seourwaubukpeseutibeol/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/siheungwolgotpoguchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/siheungwolgotpoguchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/sillamunhwaje",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/sillamunhwaje/",
+      "destination": "/gyeongju/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/siyf",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/siyf/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/soyanggangmunhwaje",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/soyanggangmunhwaje/",
+      "destination": "/chuncheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/suwonnammunsijang-bulchwimugwi-yasijang",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/suwonnammunsijang-bulchwimugwi-yasijang/",
+      "destination": "/suwon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/tteokbokki-peseutibeol",
+      "destination": "/daegu/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/tteokbokki-peseutibeol/",
+      "destination": "/daegu/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/uiryeongnichirichipeseutibeol",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/uiryeongnichirichipeseutibeol/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/ulsan-junggu-gukgayusanyahaeng",
+      "destination": "/ulsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/ulsan-junggu-gukgayusanyahaeng/",
+      "destination": "/ulsan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/wanju-geundaeyeoksa-munhwachukje-samnyeyeokjeonpocha",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/wanju-geundaeyeoksa-munhwachukje-samnyeyeokjeonpocha/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/wanju-waildeu-rokeolpudeuchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/wanju-waildeu-rokeolpudeuchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/wonjumanduchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/wonjumanduchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/wonjuyongsugolgaeulkkotchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/wonjuyongsugolgaeulkkotchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yangjae-peullawo-peseuta",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yangjae-peullawo-peseuta/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yangju-cheonilhong-gaeul-peseuta",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yangju-cheonilhong-gaeul-peseuta/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yangyangsongiyeoneochukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yangyangsongiyeoneochukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yecheonhwalchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yecheonhwalchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeoncheongoryeoinsamchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeoncheongoryeoinsamchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongcheonbohyeonsanbyeolbitchukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongcheonbohyeonsanbyeolbitchukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongdeok-welliseupeseuta",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongdeok-welliseupeseuta/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongdeungpogu-miraeinjae-gwahakchukje",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongdeungpogu-miraeinjae-gwahakchukje/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongdeungposeonyudowonchukje",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongdeungposeonyudowonchukje/",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongdongpodochukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongdongpodochukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongju-museomoenamudarichukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeongju-museomoenamudarichukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeonsandaechumunhwachukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeonsandaechumunhwachukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeonsu-neungheodae-munhwachukje",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yeonsu-neungheodae-munhwachukje/",
+      "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yes-kijeujon",
+      "destination": "/daegu/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/yes-kijeujon/",
+      "destination": "/daegu/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/cheongnamdae-bomkkotchukje-yeongchunje-2",
+      "destination": "/ja/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/cheongnamdae-bomkkotchukje-yeongchunje-2/",
+      "destination": "/ja/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/gangbuk-baengmaekchukje",
+      "destination": "/ja/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/gangbuk-baengmaekchukje/",
+      "destination": "/ja/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/jangseong-hwangnyonggang-gaeulkkotchukje",
+      "destination": "/ja/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/jangseong-hwangnyonggang-gaeulkkotchukje/",
+      "destination": "/ja/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/jungangasia-bommajichukje",
+      "destination": "/ja/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/jungangasia-bommajichukje/",
+      "destination": "/ja/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/yongsancheongnyeonchukje",
+      "destination": "/ja/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/festival/yongsancheongnyeonchukje/",
+      "destination": "/ja/festival/",
       "permanent": true
     }
   ],

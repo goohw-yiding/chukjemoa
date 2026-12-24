@@ -314,6 +314,7 @@ ${mapScript('ja')}
   if (fs.existsSync(dir)) {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
       if (!e.isDirectory() || keep.has(e.name)) continue;
+      try { require('./festival-gone').record('ja', e.name, null); require('./festival-gone').sync(); } catch (er) { console.log('  ⚠️ 넘김 기록 실패 ' + e.name + ': ' + er.message); }
       fs.rmSync(path.join(dir, e.name), { recursive: true, force: true });
       console.log('  🗑 유령 페이지 삭제 /ja/festival/' + e.name + '/');
     }
