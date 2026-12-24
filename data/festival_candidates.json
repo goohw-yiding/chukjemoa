@@ -9,5 +9,16 @@
   ],
   "proposedAt": "2026-12-14",
   "from": "2026-04-25~2026-05-03"
+ },
+ "이순신 축제": {
+  "start": "2026-04-25",
+  "end": "2026-04-25",
+  "place": "",
+  "sources": [
+   "https://www.news1.kr/society/general-society/6148770",
+   "https://www.dailian.co.kr/news/view/1636439/"
+  ],
+  "proposedAt": "2026-12-24",
+  "from": "2026-04-25~2026-04-25"
  }
 }
