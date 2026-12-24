@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:07",
+ "updated": "2026-12-25T07:07",
  "posts": [
   {
    "id": "224528796228",
@@ -22,6 +22,28 @@
     "/winter/"
    ],
    "fest": null
+  },
+  {
+   "id": "224528827720",
+   "title": "이번 주 주말 부산·경북 겨울 축제 4곳 (토 12/26~일 12/27) — 광안리 드론쇼·해운대 빛축제",
+   "date": "2026-12-24",
+   "cat": "이번 주 축제·주말 나들이",
+   "url": "https://blog.naver.com/goohw/224528827720",
+   "targets": [
+    "/winter/light/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224528810695",
+   "title": "이번 주 주말 서울·경기 겨울 빛 축제 3곳 (토 12/26~일 12/27) — 서울라이트 광화문·아침고요 별빛",
+   "date": "2026-12-24",
+   "cat": "이번 주 축제·주말 나들이",
+   "url": "https://blog.naver.com/goohw/224528810695",
+   "targets": [
+    "/festival/seoullaiteu-gwanghwamun/"
+   ],
+   "fest": "seoullaiteu-gwanghwamun"
   },
   {
    "id": "224528335472",
@@ -516,7 +538,7 @@
    "targets": [
     "/2026-12/"
    ],
-   "fest": null
+   "fest": "hongcheongang-kkongkkongchukje"
   },
   {
    "id": "224515199840",

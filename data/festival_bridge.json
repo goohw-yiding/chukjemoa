@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T10:50",
+ "generatedAt": "2026-12-25T07:07",
  "stats": {
   "en": {
    "total": 501,
@@ -15,26 +15,26 @@
   },
   "ja": {
    "total": 461,
-   "linked": 55,
-   "confirmed": 49,
+   "linked": 56,
+   "confirmed": 50,
    "pending": 0,
    "tbc": 6,
    "est": 0,
    "redated": 0,
    "restored": 0,
-   "review": 1,
+   "review": 0,
    "removed": 0
   },
   "zh": {
    "total": 431,
-   "linked": 48,
-   "confirmed": 42,
+   "linked": 49,
+   "confirmed": 43,
    "pending": 0,
    "tbc": 6,
    "est": 0,
    "redated": 0,
    "restored": 0,
-   "review": 1,
+   "review": 0,
    "removed": 0
   },
   "tw": {
@@ -1124,6 +1124,15 @@
     ],
     "apiId": "3097834"
    },
+   "3495921": {
+    "ko": "2026 서울식품유통대전(K푸드쇼)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "decision"
+    ],
+    "apiId": "3491755"
+   },
    "3497772": {
     "ko": "2026 인천개항장 페스타 - 1901 라이브로드",
     "kv": "tbc",
@@ -1628,6 +1637,15 @@
      "date"
     ],
     "apiId": "3496655"
+   },
+   "3502131": {
+    "ko": "2026 서울식품유통대전(K푸드쇼)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "decision"
+    ],
+    "apiId": "3491755"
    },
    "4076125": {
     "ko": "남해 마늘한우축제",
@@ -2326,28 +2344,7 @@
    }
   }
  },
- "review": [
-  {
-   "lang": "ja",
-   "id": "3495921",
-   "title": "ソウル食品流通大展",
-   "why": "신호 1개(img)뿐",
-   "ko": [
-    "2026 서울식품유통대전(K푸드쇼)",
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
-   ]
-  },
-  {
-   "lang": "zh",
-   "id": "3502131",
-   "title": "首尔食品流通大展（K-FOOD SHOW）서울식품유통대전",
-   "why": "신호 1개(img)뿐",
-   "ko": [
-    "2026 서울식품유통대전(K푸드쇼)",
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
-   ]
-  }
- ],
+ "review": [],
  "removed": [],
  "conflicts": []
 }
