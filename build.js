@@ -4272,6 +4272,21 @@ const REF_NATIONAL = [
   ['https://www.data.go.kr/', '공공데이터포털', '축제·반려동물 동반·무장애 정보 개방 데이터 원본']
 ];
 const POST_REFS = {
+  // 이주의 축제모아 Vol.15 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-12-24 확인)
+  'chukjemoa-weekly-vol15': [
+    ['https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=3', '문화체육관광부', '2026 함평 겨울빛축제 12월 18~31일 함평엑스포공원·함평읍 시가지, 16~21시'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=497053', '스페셜타임스', '함평 겨울빛축제 12월 18~31일 함평엑스포공원 및 읍 시가지, 16~21시, 무료(한국관광공사 정보)'],
+    ['https://www.wikitree.co.kr/articles/1182961', '위키트리', '함평 겨울빛축제 18~31일, 25일 정동하·31일 경서 공연'],
+    ['https://mediahub.seoul.go.kr/archives/2020347', '서울시 미디어허브', '2026 광화문 마켓 12월 11일~2027년 1월 10일 광화문광장 남측·세종로공원, 무료, 31일 0시 30분까지 연장'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=487993', '스페셜타임스', '울산 크리스마스 마켓 11월 27일~12월 26일 울산대공원 풍차 일원, 18~22시, 성탄 주간 12월 23~26일 나흘 운영'],
+    ['https://www.newsis.com/view/NISX20261221_0003917348', '뉴시스', '울산 성남동 눈꽃축제 24~27일, 26일 크리스마스 합창대회·27일 마지막 날'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=494352', '스페셜타임스', '청계천의 빛 12월 11~31일 청계광장, 올해 12회째'],
+    ['https://popga.co.kr/content/magazine/629', '팝가', '청계천의 빛 2026 12월 11~31일 18:00~22:00 청계광장 일대 무료'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=498856', '스페셜타임스', 'ACC 윈터 페스타 12월 18~27일 국립아시아문화전당 아시아문화광장, 17~21시, 무료(회전목마 1,000원)'],
+    ['https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=4271041', '한국관광공사', 'ACC 윈터 페스타 2026.12.18~12.27, 어린이극장 크리스마스 특별공연 25~27일'],
+    ['https://www.wikitree.co.kr/articles/1180197', '위키트리', '2026년 성탄절 12월 25일(금), 25~27일 3일 연휴'],
+    ['https://dallyeok.com/holiday/xmas/2026/', '달력', '2026년 성탄절 평일이라 대체공휴일 없음']
+  ],
   // 이주의 축제모아 Vol.14 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-12-17 확인)
   'chukjemoa-weekly-vol14': [
     ['https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_2_1.jsp?cid=3432658', '한국관광공사', '2026 함평 겨울빛축제 12월 18~31일 함평엑스포공원·함평읍 시가지, 16~21시, 야간경관은 2027년 1월 17일까지'],
