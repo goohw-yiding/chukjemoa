@@ -1810,7 +1810,7 @@
   "name": "이순신 축제",
   "region": "서울",
   "city": "중구",
-  "place": "서울특별시 중구 마른내로 47 (초동)",
+  "place": "명보아트홀 사거리 일원",
   "start": "2026-04-25",
   "end": "2026-04-25",
   "month": [
@@ -1818,9 +1818,14 @@
   ],
   "category": "전통",
   "desc": "서울특별시 중구는 충무공 이순신 장군이 태어난 역사적 정체성을 되새기며 장군의 생일을 기념하는 특별한 축제인 2026 이순신 축제를 개최한다. 이순신의 지혜와 용기가 시작된 이곳 중구에서 481명의",
-  "confirmed": false,
+  "confirmed": true,
   "apiSource": "TourAPI «이순신 축제» id 4054203",
-  "pending": true
+  "sources": [
+   "https://www.news1.kr/society/general-society/6148770",
+   "https://www.dailian.co.kr/news/view/1636439/",
+   "https://news.tf.co.kr/read/life/2317126.htm"
+  ],
+  "verifiedAt": "2026-12-24"
  },
  {
   "name": "진도신비의바닷길축제",
