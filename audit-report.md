@@ -1,4 +1,4 @@
-# 축제모아 정밀 점검 — 2026-12-26
+# 축제모아 정밀 점검 — 2026-12-27
 `node audit.js` 자동 생성. 숫자는 전부 실측입니다.
 
 ## 1. 데이터 위생
@@ -15,58 +15,58 @@
 
 ## 2. 데이터 갱신 상태
 🟠 21일 넘게 갱신 안 된 파일 52개
-- busan_places.json — 34일
-- cafes_ko.json — 34일
-- jp_holidays.json — 34일
-- markets_api.json — 34일
-- markets_en.json — 34일
-- mountains_en.json — 34일
-- mountains_ja.json — 34일
-- mountains_ko.json — 34일
-- mountains_tw.json — 34일
-- mountains_zh.json — 34일
-- naver-kwcache.json — 34일
-- naver-queue.json — 34일
-- places_en.json — 34일
-- places_es.json — 34일
-- places_tw.json — 34일
-- places_zh.json — 34일
-- restaurants_en.json — 34일
-- restaurants_ja.json — 34일
-- restaurants_ko.json — 34일
-- restaurants_tw.json — 34일
-- restaurants_zh.json — 34일
-- spots_en.json — 34일
-- spots_es.json — 34일
-- spots_ja.json — 34일
-- spots_ko.json — 34일
-- spots_tw.json — 34일
-- spots_zh.json — 34일
-- stays_en.json — 34일
-- stays_ja.json — 34일
-- stays_ko.json — 34일
-- stays_tw.json — 34일
-- stays_zh.json — 34일
-- train_time.json — 34일
-- _places_ja.bak.json — 34일
-- climate_normals_ja.json — 33일
-- coupang_map.json — 33일
-- festival_ov_override.json — 33일
-- fest_intro_manual.json — 33일
-- field_notes.json — 33일
-- frozen_notice.json — 33일
-- index_age_history.json — 33일
-- intl_evidence.json — 33일
-- jangteo_gate.json — 33일
-- jeju_hub.json — 33일
-- prune_noindex.json — 33일
-- sea_exp.json — 33일
-- sigungu_slug.json — 33일
-- tide_stations.json — 33일
-- visitjeju.json — 33일
-- jangteo_exceptions.json — 25일
-- winter_mountains.json — 22일
-- winter_mountains_ov.json — 22일
+- busan_places.json — 35일
+- cafes_ko.json — 35일
+- jp_holidays.json — 35일
+- markets_api.json — 35일
+- markets_en.json — 35일
+- mountains_en.json — 35일
+- mountains_ja.json — 35일
+- mountains_ko.json — 35일
+- mountains_tw.json — 35일
+- mountains_zh.json — 35일
+- naver-kwcache.json — 35일
+- naver-queue.json — 35일
+- places_en.json — 35일
+- places_es.json — 35일
+- places_tw.json — 35일
+- places_zh.json — 35일
+- restaurants_en.json — 35일
+- restaurants_ja.json — 35일
+- restaurants_ko.json — 35일
+- restaurants_tw.json — 35일
+- restaurants_zh.json — 35일
+- spots_en.json — 35일
+- spots_es.json — 35일
+- spots_ja.json — 35일
+- spots_ko.json — 35일
+- spots_tw.json — 35일
+- spots_zh.json — 35일
+- stays_en.json — 35일
+- stays_ja.json — 35일
+- stays_ko.json — 35일
+- stays_tw.json — 35일
+- stays_zh.json — 35일
+- train_time.json — 35일
+- _places_ja.bak.json — 35일
+- climate_normals_ja.json — 34일
+- coupang_map.json — 34일
+- festival_ov_override.json — 34일
+- fest_intro_manual.json — 34일
+- field_notes.json — 34일
+- frozen_notice.json — 34일
+- index_age_history.json — 34일
+- intl_evidence.json — 34일
+- jangteo_gate.json — 34일
+- jeju_hub.json — 34일
+- prune_noindex.json — 34일
+- sea_exp.json — 34일
+- sigungu_slug.json — 34일
+- tide_stations.json — 34일
+- visitjeju.json — 34일
+- jangteo_exceptions.json — 26일
+- winter_mountains.json — 23일
+- winter_mountains_ov.json — 23일
 
 ## 3. 시·도 커버리지 (0인 곳 = 「전국」과 어긋남)
 | 데이터 | 건수 | 비어 있는 시·도 |
@@ -103,12 +103,12 @@
 ## 5. 축제 재고 — 앞으로 몇 개가 남나
 | 시점 | 아직 안 끝난 축제 상세 |
 |---|---|
-| 오늘 | 45 / 752 |
-| +30일 (2027-01-25) | 15 / 752 |
-| +60일 (2027-02-24) | 6 / 752 |
-| +90일 (2027-03-26) | 4 / 752 |
-| +120일 (2027-04-25) | 3 / 752 |
-| +150일 (2027-05-25) | 1 / 752 |
+| 오늘 | 43 / 752 |
+| +30일 (2027-01-26) | 15 / 752 |
+| +60일 (2027-02-25) | 6 / 752 |
+| +90일 (2027-03-27) | 4 / 752 |
+| +120일 (2027-04-26) | 2 / 752 |
+| +150일 (2027-05-26) | 1 / 752 |
 
 ## 5-B. Override 재확인 후보 (개요 보강분 신선도)
 개요를 사람이 직접 써 넣은(override) 127건 중, 아직 안 열렸고 개막이 임박한 것과 끝난 지 얼마 안 된 것을 뽑았습니다. 전자는 취소·연기·변경 위험, 후자는 「정말 열렸는지」 확인이 목적입니다.
@@ -144,12 +144,12 @@ _고아는 홈에서 BFS로 잰다. 「끝나서 링크를 뗀」 지난달 달�
 |---|---|---|---|---|---|---|
 | 걷기길 | 37 | 2584 | 7907 | 48584 | 0 | 0.042 |
 | 블로그 | 76 | 2627 | 5656 | 7477 | 0 | 0.043 |
-| 오일장 시도 | 123 | 2833 | 4225 | 22104 | 0 | 0.133 |
-| 외국어 | 200 | 1195 | 6510 | 42074 | **3** | 0.063 |
-| 월별 | 12 | 4745 | 6557 | 15184 | 0 | 0.095 |
-| 축제상세 | 46 | 3905 | 5490 | 6299 | 0 | 0.146 |
+| 오일장 시도 | 123 | 2833 | 4210 | 21926 | 0 | 0.132 |
+| 외국어 | 198 | 1195 | 6434 | 42108 | **3** | 0.063 |
+| 월별 | 12 | 4548 | 6557 | 14964 | 0 | 0.096 |
+| 축제상세 | 44 | 3905 | 5436 | 6262 | 0 | 0.148 |
 | 코스 | 12 | 3382 | 4509 | 6060 | 0 | 0.184 |
-| 허브·기타 | 205 | 735 | 8756 | 73157 | **2** | 0.007 |
+| 허브·기타 | 205 | 735 | 8741 | 73157 | **2** | 0.007 |
 
 🟠 본문 2,000자 미만 색인 페이지 3개 (의도적 예외 2개 제외)
 - 735자  /contact/  ← 의도적(법적·안내 페이지는 늘리지 않는다)
@@ -161,15 +161,15 @@ _고아는 홈에서 BFS로 잰다. 「끝나서 링크를 뗀」 지난달 달�
 ## 8. 「N곳」이라 말하는데 실제로 보여주는 항목 수
 | 페이지 | 본문 | 항목(h2/h3) | 항목당 글자 |
 |---|---|---|---|
-| /onsen/ | 14191자 | 65 | 218자 |
-| /flower/ | 14404자 | 60 | 240자 |
+| /onsen/ | 14200자 | 65 | 218자 |
+| /flower/ | 14432자 | 60 | 241자 |
 | /pet/ | 11629자 | 60 | 194자 |
 | /accessible/ | 9709자 | 60 | 162자 |
 | /valley/ | 14356자 | 60 | 239자 |
-| /maple/ | 14454자 | 60 | 241자 |
+| /maple/ | 14455자 | 60 | 241자 |
 | /mountains/ | 50482자 | 272 | 186자 |
 | /cafe/ | 48944자 | 241 | 203자 |
-| /jangteo/ | 51967자 | 27 | 1925자 |
+| /jangteo/ | 52014자 | 27 | 1926자 |
 
 ---
 ## 요약
