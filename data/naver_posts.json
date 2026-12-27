@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-27T07:07",
+ "updated": "2026-12-28T07:14",
  "posts": [
+  {
+   "id": "224532672823",
+   "title": "원주장날 — 민속풍물시장 2·7일, 문막시장 3·8일 12월·1월 날짜 총정리",
+   "date": "2026-12-27",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224532672823",
+   "targets": [
+    "/jangteo/wonju/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224532642362",
+   "title": "광복로 겨울빛 트리축제 2026 — 부산 12월 4일~1월 31일 점등 시간·무료·프로그램과 지난해 비교",
+   "date": "2026-12-27",
+   "cat": "축제총정리",
+   "url": "https://blog.naver.com/goohw/224532642362",
+   "targets": [
+    "/winter/"
+   ],
+   "fest": "gwangbongno-gyeoulbit-teurichukje"
+  },
   {
    "id": "224531282147",
    "title": "순천 가볼만한곳 겨울 여행, 순천만습지·국가정원·낙안읍성 하루 코스와 입장료",
@@ -373,7 +395,7 @@
    "targets": [
     "/winter/"
    ],
-   "fest": "ulsan-keuriseumaseu-maket"
+   "fest": null
   },
   {
    "id": "224521357134",
@@ -428,7 +450,7 @@
    "targets": [
     "/2026-12/"
    ],
-   "fest": "ulsan-keuriseumaseu-maket"
+   "fest": null
   },
   {
    "id": "224520035237",
