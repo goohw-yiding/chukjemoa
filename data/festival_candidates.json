@@ -9,5 +9,27 @@
   ],
   "proposedAt": "2026-12-14",
   "from": "2026-04-25~2026-05-03"
+ },
+ "대관령눈꽃축제": {
+  "start": "2027-01-29",
+  "end": "2027-02-09",
+  "place": "",
+  "sources": [
+   "https://www.joongdo.co.kr/web/view.php?key=20261227010008524",
+   "https://www.gangneungnews.kr/news/articleView.html?idxno=71399"
+  ],
+  "proposedAt": "2026-12-28",
+  "from": "2027-01-29~2027-02-09"
+ },
+ "양재천 벚꽃 등(燈) 축제": {
+  "start": "2026-03-30",
+  "end": "2026-04-19",
+  "place": "",
+  "sources": [
+   "https://mediahub.seoul.go.kr/archives/2017698",
+   "https://www.heraldk.com/article/2026032815453640207"
+  ],
+  "proposedAt": "2026-12-28",
+  "from": "2026-03-30~2026-04-19"
  }
 }
