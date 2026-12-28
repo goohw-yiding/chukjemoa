@@ -137,13 +137,21 @@ function build(ctx) {
 
   // 슬러그 — 한국어 원제 로마자가 1순위, 없으면 (일본어 제목은 못 쓰므로) 그 축제는 건너뛴다.
   // ⚠️ 슬러그를 못 만드는 걸 억지로 id 로 만들면 「/ja/festival/2874521/」 같은 읽을 수 없는 URL이 된다.
+  // 2026-12-28: 한번 정한 주소는 지킨다 — 옛 행사가 목록에 다시 나타나면 끝난 2025년 행사가 원래 주소를 가져가고 2026년 행사가 «-2» 로 밀렸다.
+  //   지난 빌드의 번호→주소 표를 먼저 따르고, 남이 쓰던 주소는 새 행사에 주지 않는다.
+  let prevSlug = {};
+  try { prevSlug = JSON.parse(fs.readFileSync(path.join(ctx.ROOT || __dirname, 'data', 'ja_festival_slugs.json'), 'utf8')); } catch (e) {}
+  const here = new Set(fes.map(f => String(f.id))), owner = {};
+  for (const [id, s] of Object.entries(prevSlug)) if (here.has(id)) owner[s] = id;
   const used = new Set(), rows = [];
   fes.forEach(f => {
     const m = koOf(f);
     const base = slugify(romanizeMixed(m ? m.title : ''));
     if (!base) return;
     let s = base, n = 2;
-    while (used.has(s)) s = `${base}-${n++}`;
+    const mine = prevSlug[String(f.id)];
+    if (mine && !used.has(mine) && (mine === base || (mine.startsWith(base + '-') && /^\d+$/.test(mine.slice(base.length + 1))))) s = mine;
+    else while (used.has(s) || (owner[s] && owner[s] !== String(f.id))) s = `${base}-${n++}`;
     used.add(s);
     rows.push({ ...f, _slug: s, _ko: m });
   });

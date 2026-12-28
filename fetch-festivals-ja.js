@@ -33,7 +33,8 @@ async function main(){
   try{JSON.parse(fs.readFileSync(fpath,'utf8')).forEach(f=>{if(f.ov||f.hp)cache[f.id]={ov:f.ov||'',hp:f.hp||''};});}catch(e){}
   out.forEach(f=>{const c=cache[f.id];if(c){if(c.ov)f.ov=c.ov;if(c.hp)f.hp=c.hp;}});
   async function common(cid){const u=`${BASE}/detailCommon2?serviceKey=${KEY}&MobileOS=ETC&MobileApp=chukjemoa&_type=json&numOfRows=1&pageNo=1&contentId=${cid}`;try{const j=JSON.parse(await get(u));const it=j.response&&j.response.body&&j.response.body.items;const d=it&&it.item?(Array.isArray(it.item)?it.item[0]:it.item):null;if(!d)return null;return{ov:(d.overview||'').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/\s{2,}/g,' ').trim().slice(0,600),hp:hpUrl(d.homepage)};}catch(e){return null;}}
-  const need=out.filter(f=>!(f.ov||f.hp)).slice(0,600); let en=0;
+  require('./keep-seen').festivals(out,fpath); // 목록에서 잠시 빠진 축제를 60일 지킨다(2026-12-28)
+  const need=out.filter(f=>!f.gone&&!(f.ov||f.hp)).slice(0,600); let en=0;
   for(let i=0;i<need.length;i+=10){const ch=need.slice(i,i+10);const ds=await Promise.all(ch.map(f=>common(f.id)));ds.forEach((d,k)=>{if(d){if(d.ov){ch[k].ov=d.ov;en++;}if(d.hp)ch[k].hp=d.hp;}});process.stdout.write('\roverview '+Math.min(i+10,need.length)+'/'+need.length);}
   console.log('');
   fs.writeFileSync(fpath, JSON.stringify(out));

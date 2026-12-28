@@ -54,7 +54,7 @@ function splitTitle(t) {
 
 async function listAll(id) {
   const out = [];
-  for (let p = 1; p <= 40; p++) {
+  for (let p = 1; p <= 250; p++) { // 2026-12-28: 40쪽(8,000건)에서 끊기지 않게
     const t = await get(`${B}areaBasedList2?serviceKey=${KEY}&MobileOS=ETC&MobileApp=chukjemoa`
       + `&_type=json&numOfRows=200&pageNo=${p}&contentTypeId=${id}&arrange=A`);
     let b;
@@ -113,7 +113,8 @@ async function listAll(id) {
     await sleep(150);
   }
 
-  const todo = rows.filter(r => !r.ovDone);
+  require('./keep-seen').places(rows, OUT); // 목록에서 잠시 빠진 장소를 60일 지킨다(2026-12-28)
+  const todo = rows.filter(r => !r.ovDone && !r.gone);
   console.log(`개요 수집 대상 ${todo.length}건 (캐시로 건너뜀 ${rows.length - todo.length}건)`);
   let done = 0, err = 0;
   for (const r of todo) {

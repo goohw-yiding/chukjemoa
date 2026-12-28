@@ -1,52 +1,52 @@
 {
- "generatedAt": "2026-12-28T09:46",
+ "generatedAt": "2026-12-28T10:38",
  "stats": {
   "en": {
-   "total": 501,
+   "total": 503,
    "linked": 62,
    "confirmed": 53,
    "pending": 0,
    "tbc": 8,
    "est": 1,
-   "redated": 0,
+   "redated": 4,
    "restored": 0,
    "review": 0,
    "removed": 0
   },
   "ja": {
-   "total": 461,
+   "total": 464,
    "linked": 56,
    "confirmed": 50,
    "pending": 0,
    "tbc": 6,
    "est": 0,
-   "redated": 0,
+   "redated": 4,
    "restored": 0,
    "review": 0,
    "removed": 0
   },
   "zh": {
-   "total": 431,
+   "total": 435,
    "linked": 49,
    "confirmed": 43,
    "pending": 0,
    "tbc": 6,
    "est": 0,
-   "redated": 0,
+   "redated": 4,
    "restored": 0,
    "review": 0,
    "removed": 0
   },
   "tw": {
-   "total": 426,
-   "linked": 51,
-   "confirmed": 44,
+   "total": 436,
+   "linked": 53,
+   "confirmed": 45,
    "pending": 0,
-   "tbc": 7,
+   "tbc": 8,
    "est": 0,
-   "redated": 0,
+   "redated": 4,
    "restored": 0,
-   "review": 0,
+   "review": 1,
    "removed": 0
   }
  },
@@ -2080,6 +2080,16 @@
     ],
     "apiId": "1095732"
    },
+   "1563926": {
+    "ko": "서귀포 유채꽃 국제걷기대회",
+    "kv": "tbc",
+    "signals": [
+     "img",
+     "tel",
+     "geo"
+    ],
+    "apiId": "921281"
+   },
    "1821573": {
     "ko": "정남진장흥물축제",
     "kv": "confirmed",
@@ -2089,6 +2099,15 @@
      "date"
     ],
     "apiId": "767114"
+   },
+   "1821794": {
+    "ko": "대관령음악제",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "tel"
+    ],
+    "apiId": "590921"
    },
    "1825635": {
     "ko": "대구치맥페스티벌",
@@ -2344,7 +2363,18 @@
    }
   }
  },
- "review": [],
+ "review": [
+  {
+   "lang": "tw",
+   "id": "3502395",
+   "title": "首爾食品流通大展",
+   "why": "신호 1개(img)뿐",
+   "ko": [
+    "2026 서울식품유통대전(K푸드쇼)",
+    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
+   ]
+  }
+ ],
  "removed": [],
  "conflicts": []
 }
