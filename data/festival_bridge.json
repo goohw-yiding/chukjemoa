@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-28T10:38",
+ "generatedAt": "2026-12-28T14:21",
  "stats": {
   "en": {
    "total": 503,
    "linked": 62,
    "confirmed": 53,
-   "pending": 0,
+   "pending": 1,
    "tbc": 8,
-   "est": 1,
-   "redated": 4,
+   "est": 0,
+   "redated": 0,
    "restored": 0,
    "review": 0,
    "removed": 0
@@ -20,7 +20,7 @@
    "pending": 0,
    "tbc": 6,
    "est": 0,
-   "redated": 4,
+   "redated": 0,
    "restored": 0,
    "review": 0,
    "removed": 0
@@ -32,7 +32,7 @@
    "pending": 0,
    "tbc": 6,
    "est": 0,
-   "redated": 4,
+   "redated": 0,
    "restored": 0,
    "review": 0,
    "removed": 0
@@ -44,7 +44,7 @@
    "pending": 0,
    "tbc": 8,
    "est": 0,
-   "redated": 4,
+   "redated": 0,
    "restored": 0,
    "review": 1,
    "removed": 0
@@ -160,7 +160,7 @@
    },
    "679008": {
     "ko": "대관령눈꽃축제",
-    "kv": "est",
+    "kv": "pending",
     "signals": [
      "tel",
      "geo"

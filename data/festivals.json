@@ -1751,7 +1751,7 @@
   "name": "양재천 벚꽃 등(燈) 축제",
   "region": "서울",
   "city": "서초구",
-  "place": "서울특별시 서초구 양재동",
+  "place": "양재천 벚꽃길(영동1교~영동2교)",
   "start": "2026-03-30",
   "end": "2026-04-19",
   "month": [
@@ -1760,9 +1760,14 @@
   ],
   "category": "꽃",
   "desc": "제8회 양재천 벚꽃 등(燈) 축제는 서초문화원이 주관하는 봄철 문화예술 행사이다. 축제는 양재천 일대에서 일정 기간 동안 개최되며, 벚꽃 개화 시기에 맞추어 자연경관과 조명 연출을 결합한 야간 경관",
-  "confirmed": false,
+  "confirmed": true,
   "apiSource": "TourAPI «양재천 벚꽃 등(燈) 축제» id 2540520",
-  "pending": true
+  "sources": [
+   "https://mediahub.seoul.go.kr/archives/2017698",
+   "https://www.heraldk.com/article/2026032815453640207",
+   "https://www.khan.co.kr/article/202603301239001/amp"
+  ],
+  "verifiedAt": "2026-12-28"
  },
  {
   "name": "굿즈이즈굿V.2",

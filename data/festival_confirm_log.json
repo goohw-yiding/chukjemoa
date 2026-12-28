@@ -3342,5 +3342,38 @@
   "at": "2026-12-28",
   "name": "태백 천상의 산나물 축제",
   "note": "근거 부족(2026-12-28) — 4/24~4/26 개최 확실해 보이나 기계검증 통과 근거 2곳 없음: kukinews.com/article/view/kuk202604230238(«24일 개막»만), 나머지는 관광공사 재게시 사이트. 작년 2025 4/30~5/? (2024 04/26~04/28)"
+ },
+ {
+  "at": "2026-12-28",
+  "name": "대관령눈꽃축제",
+  "mismatch": "조사자 2027-01-29~2027-02-09 ≠ 검증자 2026-02-13~2026-02-22",
+  "sources": [
+   "https://www.joongdo.co.kr/web/view.php?key=20261227010008524",
+   "https://www.gangneungnews.kr/news/articleView.html?idxno=71399",
+   "https://www.kukinews.com/article/view/kuk202602110165"
+  ]
+ },
+ {
+  "at": "2026-12-28",
+  "name": "궁중문화축전",
+  "mismatch": "조사자 2026-04-25~2026-05-03 ≠ 검증자 2026-10-07~2026-10-11",
+  "sources": [
+   "https://www.newsis.com/view/NISX20260407_0003580656",
+   "https://www.fnnews.com/news/202604111101577707",
+   "https://www.korea.kr/news/reporterView.do?newsId=148973356"
+  ]
+ },
+ {
+  "at": "2026-12-28",
+  "name": "양재천 벚꽃 등(燈) 축제",
+  "from": "2026-03-30~2026-04-19",
+  "to": "2026-03-30~2026-04-19",
+  "place": "양재천 벚꽃길(영동1교~영동2교)",
+  "confirm": "교차확인(조사자 2곳 + 검증자 1곳, 기계 검증 통과)",
+  "sources": [
+   "https://mediahub.seoul.go.kr/archives/2017698",
+   "https://www.heraldk.com/article/2026032815453640207",
+   "https://www.khan.co.kr/article/202603301239001/amp"
+  ]
  }
 ]
