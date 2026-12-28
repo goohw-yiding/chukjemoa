@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-28T07:14",
+ "updated": "2026-12-29T07:07",
  "posts": [
+  {
+   "id": "224533640674",
+   "title": "이번 주 강원 축제 — 12/31 밤 강릉 해맞이 3곳, 주문진 도깨비 불꽃 축제 첫 개최 (12/28~1/3)",
+   "date": "2026-12-28",
+   "cat": "이번 주 축제·주말 나들이",
+   "url": "https://blog.naver.com/goohw/224533640674",
+   "targets": [
+    "/2026-12/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224533600483",
+   "title": "철원장날 — 이번 주 강원 오일장 (12/28~1/3) 날짜와 철원장 소개",
+   "date": "2026-12-28",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224533600483",
+   "targets": [
+    "/jangteo/cheorwon/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224533555058",
+   "title": "하남장날 — 이번 주 수도권 오일장 (12/28~1/3) 날짜와 하남장 소개",
+   "date": "2026-12-28",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224533555058",
+   "targets": [
+    "/jangteo/hanam/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224533507233",
+   "title": "홍천장날 — 이번 주 강원 오일장 (12/28~1/3) 날짜와 홍천장 소개",
+   "date": "2026-12-28",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224533507233",
+   "targets": [
+    "/jangteo/hongcheon/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224533460156",
+   "title": "오산장날 — 이번 주 수도권 오일장 (12/28~1/3) 날짜와 오색시장 소개",
+   "date": "2026-12-28",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224533460156",
+   "targets": [
+    "/jangteo/osan/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224533420171",
+   "title": "고양장날 — 이번 주 수도권 오일장 (12/28~1/3) 날짜와 일산장·능곡장 소개",
+   "date": "2026-12-28",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224533420171",
+   "targets": [
+    "/jangteo/gyeonggi/"
+   ],
+   "fest": null
+  },
+  {
+   "id": "224533384090",
+   "title": "보령장날 — 이번 주 충청 오일장 (12/28~1/3) 날짜와 보령장 소개",
+   "date": "2026-12-28",
+   "cat": "오일장·장날",
+   "url": "https://blog.naver.com/goohw/224533384090",
+   "targets": [
+    "/jangteo/boryeong/"
+   ],
+   "fest": null
+  },
   {
    "id": "224532672823",
    "title": "원주장날 — 민속풍물시장 2·7일, 문막시장 3·8일 12월·1월 날짜 총정리",
@@ -153,7 +230,7 @@
    "targets": [
     "/2026-12/"
    ],
-   "fest": "acc-winteo-peseuta"
+   "fest": null
   },
   {
    "id": "224527815428",
