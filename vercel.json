@@ -2761,6 +2761,16 @@
       "permanent": true
     },
     {
+      "source": "/festival/gumiramyeon-chukje",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gumiramyeon-chukje/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
       "source": "/festival/gwanakganggamchanchukje",
       "destination": "/seoul/",
       "permanent": true

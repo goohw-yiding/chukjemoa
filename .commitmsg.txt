@@ -1,4 +1,10 @@
-영어 주간 12/23: 강릉 해맞이(주문진 도깨비불꽃·경포·정동진) note·desc 추가, 날짜 대조 5건 기록, 목표 지표 갱신
+일본어 주간 관리 12/29: 그랜드세일 개막 사실 반영, 새해 블록 2026 일정, 날짜 대조 6건
+
+- /ja/grandsale/ 「まだ未発表」 → 개막(12/23 마실)·약 1,800사·할인권 약 35만 장 (연합·SBS·파이낸셜뉴스 12/23)
+- /ja/closed/new-year/ 2026년말 제야의 종 23:15~00:25(서울시 윈터페스티벌 발표 11/25), DDP 카운트다운, 아차산 새해맞이(광진구·연합 12/24). 교통통제는 2025 실적으로 명시
+- 크리스마스 연휴 블록(2026 행사 목록) 삭제 — 연휴 종료
+- 대조: 전주제야 맞음, 아차산 맞음, 그랜드세일 재확인, 군밤·양평빙송어·철원 미확인(재시도)
+- 일본어 이름 2건(全州除夜祭り·広津区 峨嵯山の新年祭り — 뜻 번역)
 
 Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_012MFxCL7eHyLa4h9ty9guAJ
+Claude-Session: https://claude.ai/code/session_012MFxCM5Qe3eMeDNJBrPzwJ
