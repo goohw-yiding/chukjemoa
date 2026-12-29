@@ -1385,9 +1385,14 @@
   "sources": [
    "https://www.hidomin.com/news/articleView.html?idxno=732124",
    "https://www.kpinews.kr/newsView/1065593256965235",
-   "https://www.reportera.co.kr/travel/pohang-homigot-new-year-sunrise/"
+   "https://www.reportera.co.kr/travel/pohang-homigot-new-year-sunrise/",
+   "https://www.segye.com/newsView/20261221518050"
   ],
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-29",
+  "traffic": {
+   "text": "12/31 14시~1/1 10시 호미곶길 등 3개 구간 통제. 구룡포읍 호미로 일원 임시주차장 2,500면 ↔ 행사장 셔틀버스 운행",
+   "url": "https://www.segye.com/newsView/20261221518050"
+  }
  },
  {
   "name": "성산일출축제",
@@ -2846,14 +2851,19 @@
    1
   ],
   "category": "기타",
-  "desc": "2026년 12월 31일 밤 11시 15분~2027년 1월 1일 0시 25분, 보신각 일대에서 33번 타종(무료). 교통 통제·지하철 막차 연장·종각역 무정차는 서울시가 추후 공지(지난해에는 지하철·버스 새벽 2시 연장).",
+  "desc": "2026년 12월 31일 밤 11시 15분~2027년 1월 1일 0시 25분, 보신각 일대에서 33번 타종(무료). 지하철 1~9호선·우이신설선·신림선 막차는 1월 1일 새벽 2시 종착 기준으로 연장되고, 1호선 종각역은 31일 밤 11시부터 무정차 통과합니다.",
   "confirmed": true,
   "sources": [
+   "https://mediahub.seoul.go.kr/archives/2020492",
    "https://mediahub.seoul.go.kr/archives/2019920",
    "https://www.seoul.go.kr/news/news_report.do?nttNo=449188",
    "https://www.gukjenews.com/news/articleView.html?idxno=3782918"
   ],
-  "verifiedAt": "2026-12-18"
+  "verifiedAt": "2026-12-29",
+  "traffic": {
+   "text": "12/31 18시~1/1 7시 종로(세종대로사거리~종로2가)·청계천로·우정국로 차량 통제, 시내버스 56개 노선 우회. 지하철·버스 막차 새벽 2시까지 연장, 종각역 31일 23시부터 무정차",
+   "url": "https://mediahub.seoul.go.kr/archives/2020492"
+  }
  },
  {
   "month": [
@@ -2862,7 +2872,7 @@
   ],
   "category": "기타",
   "confirmed": true,
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-29",
   "name": "강릉 해돋이 행사",
   "region": "강원",
   "city": "강릉시",
@@ -2871,8 +2881,13 @@
   "end": "2027-01-01",
   "desc": "새해 첫날 경포 «소원맞이 배 띄우기», 정동진 «모래시계 회전식». 같은 밤 주문진 도깨비 방파제에서 1월 1일 0시 불꽃놀이.",
   "sources": [
-   "https://www.reporternside.com/news/articleView.html?idxno=441455"
-  ]
+   "https://www.reporternside.com/news/articleView.html?idxno=441455",
+   "https://www.ajunews.com/view/20261224112632855"
+  ],
+  "traffic": {
+   "text": "해맞이 기간 정동진 정동삼거리~정동교 새 도로(180m) 임시 개통",
+   "url": "https://www.ajunews.com/view/20261224112632855"
+  }
  },
  {
   "month": [
@@ -2949,5 +2964,23 @@
    "https://www.newscj.com/news/articleView.html?idxno=3459529",
    "https://www.lecturernews.com/news/articleView.html?idxno=215831"
   ]
+ },
+ {
+  "name": "감악산 해맞이 행사",
+  "region": "경남",
+  "city": "거창군",
+  "place": "감악산 정상 일원",
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "month": [
+   1
+  ],
+  "category": "기타",
+  "desc": "제28회 감악산 해맞이 행사. 2027년 1월 1일 오전 6시~9시 감악산 정상 일원(일출 예상 7시 38분, 날씨에 따라 바뀔 수 있음). 거창군 주최, 남상면청년회 주관.",
+  "confirmed": true,
+  "sources": [
+   "https://www.knnews.co.kr/news/articleView.php?idxno=1558336"
+  ],
+  "verifiedAt": "2026-12-29"
  }
 ]

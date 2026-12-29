@@ -49,6 +49,7 @@ function build({ ROOT, layout, writePage, SITE_NAME }) {
     if (!(thisSeason(s) || lastSeason(s))) return;
     const g = get(t, f.region, f.city);
     if (f.place && !g.place) g.place = f.place;
+    if (f.traffic && f.traffic.text && thisSeason(s)) g.traffic = f.traffic;   // 2026-12-29: 교통 통제·셔틀 공식 안내 한 줄
     if (thisSeason(s)) { if (f.confirmed) g.now = { s, e, st: 'conf' }; else if (!g.now) g.now = { s, e, st: 'est' }; }
     else if (!g.prev) g.prev = { s, e };
   });
@@ -108,9 +109,9 @@ function build({ ROOT, layout, writePage, SITE_NAME }) {
   ];
 
   const REG = { '수도권': /^(서울|경기|인천)/, '동해안': /^(강원|경북|울산|부산)/, '충청': /^(대전|세종|충북|충남)/, '호남': /^(광주|전북|전남)/, '영남내륙': /^(대구|경남)/, '제주': /^제주/ };
-  const toolData = items.map(g => ({ n: g.name, r: (g.sido + ' ' + g.sig).trim(), k: g.kind, s: g.win.s, e: g.win.e, a: g.win.approx ? 1 : 0, st: g.st, p: (g.place || '').slice(0, 30), u: g.slug ? '/festival/' + g.slug + '/' : '', t: sunTxt(g) }));
+  const toolData = items.map(g => ({ n: g.name, r: (g.sido + ' ' + g.sig).trim(), k: g.kind, s: g.win.s, e: g.win.e, a: g.win.approx ? 1 : 0, st: g.st, p: (g.place || '').slice(0, 30), u: g.slug ? '/festival/' + g.slug + '/' : '', t: sunTxt(g), tr: g.traffic ? g.traffic.text : '' }));
   const tbl = `<div style="overflow-x:auto"><table class="wltbl"><thead><tr><th>행사</th><th>지역·장소</th><th>올해 일정</th><th>지난해</th></tr></thead><tbody>
-${items.map(g => `<tr><td><b>${nm(g)}</b><br><small>${KIND[g.kind]}</small></td><td>${esc(g.sido)} ${esc(g.sig)}${g.place ? `<br><small>${esc(g.place.slice(0, 30))}</small>` : ''}</td><td>${whenNow(g)}<br>${badge(g.st)}${sunTxt(g) ? `<br><small style="color:#b45309;font-weight:700">${g.kind === 'set' ? '🌇' : '🌅'} ${esc(sunTxt(g))}</small>` : ''}</td><td>${whenPrev(g)}</td></tr>`).join('')}
+${items.map(g => `<tr><td><b>${nm(g)}</b><br><small>${KIND[g.kind]}</small></td><td>${esc(g.sido)} ${esc(g.sig)}${g.place ? `<br><small>${esc(g.place.slice(0, 30))}</small>` : ''}</td><td>${whenNow(g)}<br>${badge(g.st)}${sunTxt(g) ? `<br><small style="color:#b45309;font-weight:700">${g.kind === 'set' ? '🌇' : '🌅'} ${esc(sunTxt(g))}</small>` : ''}${g.traffic ? `<br><small style="color:#475569">🚦 ${esc(g.traffic.text)}${g.traffic.url ? ` <a href="${esc(g.traffic.url)}" rel="nofollow noopener" target="_blank">출처</a>` : ''}</small>` : ''}</td><td>${whenPrev(g)}</td></tr>`).join('')}
 </tbody></table></div>`;
   const dayTbl = `<div style="overflow-x:auto"><table class="wltbl"><thead><tr><th>날짜</th><th>열리는 곳</th><th>그중 올해 날짜 있는 곳</th><th>어디</th></tr></thead><tbody>
 ${dayRows.map(w => `<tr><td><b>${w.l}</b></td><td>${w.n}곳</td><td>${w.f}곳</td><td><small>${esc(w.names.slice(0, 8).join(', '))}${w.names.length > 8 ? ' 외' : ''}</small></td></tr>`).join('')}
@@ -132,7 +133,7 @@ var R={${Object.entries(REG).map(([k, v]) => `'${k}':${v.toString()}`).join(',')
 function f(d){return (+d.slice(4,6))+'.'+(+d.slice(6,8))}
 function run(){var k=document.getElementById('srKind').value,g=document.getElementById('srReg').value,x0=document.getElementById('srFix').checked;
 var r=D.filter(function(x){return (!k||x.k===k||(x.k==='both'&&k!=='bell'))&&(!g||R[g].test(x.r))&&(!x0||x.st==='conf'||x.st==='reg')});
-document.getElementById('srOut').innerHTML='<p>고른 조건에 맞는 곳 <b>'+r.length+'곳</b></p>'+(r.length?'<ul>'+r.map(function(x){return '<li>'+K[x.k]+(x.u?'<a href="'+x.u+'">'+x.n+'</a>':x.n)+' <span>'+x.r+(x.p?' · '+x.p:'')+' · '+(x.a?'≈':'')+(x.s===x.e?f(x.s):f(x.s)+'~'+f(x.e))+' ('+L[x.st]+')'+(x.t?' · '+x.t:'')+'</span></li>'}).join('')+'</ul>':'<p class="note">이 조건에 맞는 곳이 없습니다.</p>')}
+document.getElementById('srOut').innerHTML='<p>고른 조건에 맞는 곳 <b>'+r.length+'곳</b></p>'+(r.length?'<ul>'+r.map(function(x){return '<li>'+K[x.k]+(x.u?'<a href="'+x.u+'">'+x.n+'</a>':x.n)+' <span>'+x.r+(x.p?' · '+x.p:'')+' · '+(x.a?'≈':'')+(x.s===x.e?f(x.s):f(x.s)+'~'+f(x.e))+' ('+L[x.st]+')'+(x.t?' · '+x.t:'')+(x.tr?' · 🚦 '+x.tr:'')+'</span></li>'}).join('')+'</ul>':'<p class="note">이 조건에 맞는 곳이 없습니다.</p>')}
 ['srKind','srReg','srFix'].forEach(function(i){document.getElementById(i).addEventListener('change',run)});run()})();</script>
 
 <h2 class="sec">📅 날짜별로 열리는 곳</h2>
