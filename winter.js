@@ -76,10 +76,16 @@ ${curW.slice(0, 30).map(f => `<li><b>${esc(f.name)}</b> <span style="color:#9ca3
     seenT.add(k);
     liveList.push(x);
   });
-  const liveBlock = liveList.length ? `
-<h2 class="sec">올겨울 이미 등록된 일정 <span style="color:#9ca3af;font-weight:600;font-size:.9rem">— ${liveList.length}건</span></h2>
+  // 2026-12-30 AI 노출 실행(운영판 할 일 0-5): 이미 끝난 일정(개천절·11월 홍보행사 등)이 목록 맨 앞을 차지하던 것을 뺀다.
+  //   집계(아래 winterNow)는 원래 end ≥ 오늘로 셌다 — 목록도 같은 기준으로 맞춘다. 날짜 순서·출처는 그대로.
+  const todayK = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10).replace(/-/g, '');
+  //   같은 김에 «축제입니다»라고 소개하는 목록에 전시·공연·박람회가 맨 앞에 서던 것도 뺀다(아래 집계의 NOT 과 같은 말).
+  const NOT_FEST = /전시|거장|사진|마라톤|세일|연극|공연|AI|과학|박람회|포럼/;
+  const liveOpen = liveList.filter(x => n(x.end) >= todayK && !NOT_FEST.test(x.title || ''));
+  const liveBlock = liveOpen.length ? `
+<h2 class="sec">올겨울 이미 등록된 일정 <span style="color:#9ca3af;font-weight:600;font-size:.9rem">— 아직 안 끝난 ${liveOpen.length}건</span></h2>
 <p style="color:#6b7280;font-size:.94rem">한국관광공사와 행정안전부 공공데이터에 <b>2026~27년 날짜로 올라온</b> 축제입니다. 주최 측 확정 전일 수 있어 <b>날짜가 바뀔 수 있으니</b> 출발 전 공식 채널을 확인하세요.</p>
-<ul style="list-style:none;padding:0;margin:12px 0 0">${liveList.slice(0, 40).map(x => {
+<ul style="list-style:none;padding:0;margin:12px 0 0">${liveOpen.slice(0, 40).map(x => {
     const slug = pageById.get(String(x.id)) || pageByTitle.get(String(x.title).replace(/\s/g, ''));
     const t = slug ? '<a href="/festival/' + slug + '/" style="color:#0a6c63">' + esc(x.title) + '</a>' : esc(x.title);
     return '<li style="margin:0 0 12px;padding:0 0 12px;border-bottom:1px solid #eef2f1"><b style="font-size:1rem">' + t + '</b>'
