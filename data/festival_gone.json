@@ -2110,5 +2110,11 @@
   "title": "구미라면 축제",
   "end": "20261108",
   "gone": "2026-12-29"
+ },
+ "/festival/gwangalli-m-marvelous-deuron-raiteusyo": {
+  "to": "/busan/",
+  "title": "광안리 M(Marvelous) 드론 라이트쇼",
+  "end": "20261231",
+  "gone": "2026-12-30"
  }
 }

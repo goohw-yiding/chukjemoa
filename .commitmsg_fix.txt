@@ -1,3 +1,9 @@
-감사 🔴 수리 — 주간 소식 6호의 원주만두축제 끊긴 링크 제거(글자는 유지)
+감사 자동 수리 — 블로그 weekly-vol8 끊긴 링크 1건 교정
 
-없는 페이지 /festival/wonjumanduchukje/ 로 가던 링크를 벗겨 감사 🔴 1→0.
+/blog/chukjemoa-weekly-vol8/ 의 구미라면 축제 링크가 존재하지 않는
+/festival/gumiramyeon-chukje/ 를 가리키고 있어 실제 페이지
+/festival/gumiramyeonchukje/ 로 바꿈. 감사 🔴 1 -> 0.
+빌드 산출물(sitemap·rss·lastmod 등) 동반 갱신.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_012MFxCNV6wBwNMTSksSGjw3

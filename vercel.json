@@ -2781,6 +2781,16 @@
       "permanent": true
     },
     {
+      "source": "/festival/gwangalli-m-marvelous-deuron-raiteusyo",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/gwangalli-m-marvelous-deuron-raiteusyo/",
+      "destination": "/busan/",
+      "permanent": true
+    },
+    {
       "source": "/festival/gwangjusi-namhansanseongmunhwaje",
       "destination": "/festival/",
       "permanent": true
