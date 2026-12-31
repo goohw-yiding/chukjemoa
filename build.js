@@ -4272,6 +4272,22 @@ const REF_NATIONAL = [
   ['https://www.data.go.kr/', '공공데이터포털', '축제·반려동물 동반·무장애 정보 개방 데이터 원본']
 ];
 const POST_REFS = {
+  // 이주의 축제모아 Vol.16 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-12-31 확인)
+  'chukjemoa-weekly-vol16': [
+    ['https://www.busan.go.kr/news/totalnews01/view?dataNo=73640', '부산시', '제13회 해운대 빛축제 2026년 11월 28일~2027년 1월 10일 구남로·해운대해수욕장 일원, 무료'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=488467', '스페셜타임스', '해운대 빛축제 11월 28일~1월 10일, 18:00~23:00, 무료, 주말 체험(한국관광공사 정보)'],
+    ['https://mediahub.seoul.go.kr/archives/2020365', '서울시 미디어허브', '2026 서울빛초롱축제 12월 11일~2027년 1월 31일 52일, 청계광장~삼일교 약 1.2km, 18~23시'],
+    ['https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732', '한국관광공사', '2026 서울빛초롱축제 2026.12.11~2027.1.31, 매일 18~23시'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=491351', '스페셜타임스', '양평빙송어축제 2026년 12월 5일~2027년 3월 7일 봉상2리 일원, 10:00~17:00, 유료(한국관광공사 정보)'],
+    ['https://www.news-wa.com/article/travel/tour-korea/2026/11/30/20261130500039', '뉴스와', '양평빙송어축제 2026년 12월 5일부터 3월 7일까지 봉상2리 일원'],
+    ['https://mediahub.seoul.go.kr/archives/2020347', '서울시 미디어허브', '2026 광화문 마켓 12월 11일~1월 10일 31일간, 광화문광장 남측·세종로공원, 무료, 일~목 17:30~22:00·금토 22:30'],
+    ['https://mediahub.seoul.go.kr/archives/2020337', '서울시 미디어허브', '서울라이트 광화문 미디어파사드 12월 11일~2027년 1월 3일 매일 상영, 광화문 마켓은 1월 10일까지'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=497049', '스페셜타임스', '제4회 온천천 빛축제 2026년 12월 18일~2027년 2월 10일 동래역 하부~수안초 앞, 17~23시, 무료(한국관광공사 정보)'],
+    ['https://www.specialtimes.co.kr/news/articleView.html?idxno=499299', '스페셜타임스', '수성빛예술제 2026년 12월 24일~2027년 1월 3일 수성못, 17~22시, 무료(한국관광공사 정보)'],
+    ['https://www.imaeil.com/page/view/2026122310022649606', '매일신문', '제8회 수성빛예술제 24일 개막, 내년 1월 3일까지 11일간 수성못 일원'],
+    ['https://www.wikitree.co.kr/articles/1143785', '위키트리', '2027년 1월 1일(금)~3일(일) 신정 연휴'],
+    ['https://dallyeok.com/holiday/2027/', '달력', '새해 첫날(1월 1일)은 대체공휴일이 적용되지 않는 공휴일']
+  ],
   // 이주의 축제모아 Vol.15 — TOP5 날짜·장소를 교차 확인한 보도·공식 페이지(2026-12-24 확인)
   'chukjemoa-weekly-vol15': [
     ['https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp?pCurrentPage=3', '문화체육관광부', '2026 함평 겨울빛축제 12월 18~31일 함평엑스포공원·함평읍 시가지, 16~21시'],
