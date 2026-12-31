@@ -1,0 +1,6 @@
+이주의 축제모아 Vol.16 발행 (2027-01-02~03 신정 연휴 주말)
+
+- 검색 TOP5: 해운대 빛축제·서울빛초롱축제·양평빙송어축제·광화문 마켓·온천천 빛축제 (날짜·장소 보도 교차 확인)
+- 2·7일장 81곳 / 3·8일장 97곳, /hot/ 2025-12 기준 1위 서울 동작구 ×1.19
+- 출처를 build.js POST_REFS 에 추가
+- 포함: 새 글·/·/blog/·/letter/·/about/·rss.xml·sitemap-blog.xml·build.js·data/posts.json

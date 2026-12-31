@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-31T09:34",
+ "generatedAt": "2027-01-01T07:06",
  "stats": {
   "en": {
    "total": 503,
    "linked": 62,
-   "confirmed": 53,
+   "confirmed": 54,
    "pending": 1,
-   "tbc": 8,
+   "tbc": 7,
    "est": 0,
    "redated": 0,
    "restored": 0,
@@ -39,14 +39,14 @@
   },
   "tw": {
    "total": 436,
-   "linked": 53,
-   "confirmed": 45,
+   "linked": 54,
+   "confirmed": 46,
    "pending": 0,
    "tbc": 8,
    "est": 0,
    "redated": 0,
    "restored": 0,
-   "review": 1,
+   "review": 0,
    "removed": 0
   }
  },
@@ -491,7 +491,7 @@
    },
    "3108087": {
     "ko": "여주흥천남한강 벚꽃축제",
-    "kv": "tbc",
+    "kv": "confirmed",
     "signals": [
      "img",
      "tel",
@@ -2181,6 +2181,15 @@
     ],
     "apiId": "3479057"
    },
+   "3502395": {
+    "ko": "2026 서울식품유통대전(K푸드쇼)",
+    "kv": "confirmed",
+    "signals": [
+     "img",
+     "decision"
+    ],
+    "apiId": "3491755"
+   },
    "3502867": {
     "ko": "2026 인천개항장 페스타 - 1901 라이브로드",
     "kv": "tbc",
@@ -2363,18 +2372,7 @@
    }
   }
  },
- "review": [
-  {
-   "lang": "tw",
-   "id": "3502395",
-   "title": "首爾食品流通大展",
-   "why": "신호 1개(img)뿐",
-   "ko": [
-    "2026 서울식품유통대전(K푸드쇼)",
-    "2026 농촌여행 페스티벌 (제14회 도농교류의 날 기념)"
-   ]
-  }
- ],
+ "review": [],
  "removed": [],
  "conflicts": []
 }
