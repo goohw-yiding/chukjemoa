@@ -3459,5 +3459,14 @@
    "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=2541370",
    "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_2_1.jsp?cid=2541370"
   ]
+ },
+ {
+  "at": "2026-12-31",
+  "name": "보성차밭빛축제",
+  "action": "cancel",
+  "reason": "보성군: 보성차정원 조성 공사로 당분간 개최 계획 없음(2026-12-31 보성군 문화관광과 연락)",
+  "sources": [
+   "https://www.boseong.go.kr/tour/festivity/light_festival"
+  ]
  }
 ]

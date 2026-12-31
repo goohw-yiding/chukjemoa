@@ -21,6 +21,10 @@
 //   node confirm-festivals.js --desc "축제명" "새 설명" | "옛 부분" "새 부분"    설명 문구 고치기(날짜 어긋난 문구 즉시 수정)
 //   node confirm-festivals.js --list-blind    검증자용: 후보 이름·지역만(조사자 날짜·근거를 가림)
 //   node confirm-festivals.js --note "축제명" "메모"                          미발표·의심 기록
+//   node confirm-festivals.js --cancel "축제명" "사유" URL1 [URL2]            폐지·미개최: 공식(go.kr·or.kr) 1곳 또는 서로 다른 2곳이
+//                                                                             «개최 계획 없음·취소·미개최·중단·폐지» 문구를 담고 있으면 목록에서 뺀다
+//     (2026-12-31 신설: 보성차밭빛축제 — 조사자가 12/10에 보성군 공식 «당분간 개최 계획 없음»을 찾아 «삭제 검토»로
+//      15번 기록했지만, 이 도구에 «빼기» 동작이 없어 아무도 못 뺐다 → 12/18부터 «진행 중»으로 떠 보성군 민원.)
 //
 // 파일: data/festivals.json(확정 반영) · data/festival_candidates.json(대기 후보) · data/festival_confirm_log.json(전 기록)
 const fs = require('fs');
@@ -209,6 +213,32 @@ async function verifyAll(urls, s, e) {
     saveAll(); console.log(`✏️ 설명 고침 ${name}: ${f.desc.slice(0, 80)}…`); return;
   }
 
+  if (args[0] === '--cancel') {
+    const [, name, reason, ...urls] = args; const f = findF(name);
+    if (!reason || !urls.length) { console.log('❌ 사용: --cancel "축제명" "사유" URL1 [URL2]'); process.exit(1); }
+    const STOP = /개최\s*계획이?\s*없|개최하지\s*않|열리지\s*않|미개최|(축제|행사)[^.。]{0,20}(취소|중단|폐지|무산)/;
+    const core = norm(f.name).replace(/축제$/, '');
+    const ok = [];
+    for (const u of urls) {
+      const r = await fetchText(u);
+      const t = r.txt || '', tn = norm(t);
+      const nameHit = tn.includes(core) || tn.includes(core.slice(0, 4));
+      // 미개최 문구는 축제 이름 가까이(앞 200자·뒤 100자)에 있어야 인정 — «브라우저 지원이 중단» 같은 안내문 오탐 방지
+      const m = [...t.matchAll(new RegExp(STOP.source, 'g'))].find(x => { const w = norm(t.slice(Math.max(0, x.index - 200), x.index + 100)); return w.includes(core) || w.includes(core.slice(0, 4)); });
+      console.log(`  ${host(u)}: ${!r.ok ? '못 읽음(' + (r.status || r.err) + ')' : !nameHit ? '축제 이름 없음' : !m ? '미개최 문구 없음' : '통과 «' + t.slice(Math.max(0, m.index - 40), m.index + 30).trim() + '»'}`);
+      if (r.ok && nameHit && m) ok.push(u);
+    }
+    const official = ok.some(u => /\.(go|or)\.kr$/.test(host(u)));
+    const two = new Set(ok.map(host)).size >= 2;
+    if (!official && !two) { console.log('❌ 빼지 않음: 공식(go.kr·or.kr) 1곳 또는 서로 다른 사이트 2곳의 근거가 필요'); process.exit(1); }
+    const PX = path.join(__dirname, 'data', 'festival_cancelled.json');
+    const cx = fs.existsSync(PX) ? JSON.parse(fs.readFileSync(PX, 'utf8')) : [];
+    cx.push({ name: f.name, region: f.region, city: f.city, place: f.place, was: `${f.start}~${f.end}`, at: today, reason, sources: ok });
+    fs.writeFileSync(PX, JSON.stringify(cx, null, 1) + '\n');
+    L.splice(L.indexOf(f), 1); changed++;
+    log.push({ at: today, name: f.name, action: 'cancel', reason, sources: ok });
+    saveAll(); console.log(`🚫 목록에서 뺌: ${f.name} (${reason})`); return;
+  }
   if (args[0] === '--note') {
     const [, name, note] = args; findF(name);
     log.push({ at: today, name, note }); saveAll(); console.log(`📝 기록 ${name}: ${note}`); return;
@@ -259,6 +289,11 @@ async function verifyAll(urls, s, e) {
   const gone = L.filter(f => !f.confirmed && !cands[f.name] && !prio.has(f.name) && f.end < today && f.end >= past).sort((a, b) => a.end < b.end ? 1 : -1);
   console.log(`\n🔎 조사 필요 ① 곧 열림 (미확정 · ${DAYS}일 안): ${up.length}건`); up.forEach(f => console.log(line(f)));
   console.log(`\n🔎 조사 필요 ② 날짜가 지났는데 미확정 (사이트엔 «올해 일정 확인 중»): ${gone.length}건 — 최근 것부터`); gone.forEach(f => console.log(line(f)));
+  // ③ 폐지·중단 의심 — 기록만 쌓이고 아무도 안 빼던 구멍(2026-12-31 보성차밭빛축제). 공식 근거가 있으면 --cancel 로 바로 뺀다.
+  const SUS = /폐지|중단|개최\s*계획이?\s*없|미개최|취소|무산/;
+  const sus = L.filter(f => !f.confirmed && f.end >= today && (lastNote(f.name) || {}).note && SUS.test(lastNote(f.name).note));
+  console.log(`\n🚫 조치 필요 ③ 폐지·중단 의심 기록이 있는데 아직 목록에 있음: ${sus.length}건 — 공식 근거가 있으면 기록만 하지 말고 --cancel 로 뺄 것`);
+  sus.forEach(f => console.log(line(f)));
   const wait = Object.entries(cands);
   console.log(`\n🧪 검증 대기 후보 (조사자 등록 → 검증자 확인 필요): ${wait.length}건`);
   wait.forEach(([n, c]) => console.log(`- ${n} | 후보 ${c.start}~${c.end} | 조사자 근거: ${c.sources.map(host).join(', ')}`));
