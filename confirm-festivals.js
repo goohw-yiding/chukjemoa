@@ -141,6 +141,14 @@ async function verifyAll(urls, s, e) {
     const [, name, s, e, u1, u2, place] = args; checkDates(s, e);
     // 외국인 선호 축제인데 한국어 목록에 없던 것(intl-picks.js 가 자동으로 올린 대기열) — 검증을 통과하면 새 줄로 들어간다
     let f = L.find(x => x.name === name), isNew = false;
+    // 🚫 2026-12-31 폐지(--cancel) 축제는 «공식(go.kr·or.kr) 근거가 낀 재개최 발표»로만 다시 넣는다. 통과하면 폐지 기록에 lifted 를 붙인다.
+    const PX = path.join(__dirname, 'data', 'festival_cancelled.json');
+    const cxList = fs.existsSync(PX) ? JSON.parse(fs.readFileSync(PX, 'utf8')) : [];
+    const cxHit = cxList.find(c => !c.lifted && (norm(c.name) === norm(name)));
+    if (cxHit) {
+      if (![u1, u2].some(u => /\.(go|or)\.kr$/.test(host(u)))) { console.log(`⛔ «${name}» 은 폐지(미개최) 기록이 있다(${cxHit.at}: ${cxHit.reason}). 다시 넣으려면 근거 2곳 중 1곳은 공식(go.kr·or.kr) 재개최 발표여야 한다`); process.exit(1); }
+      if (!f) { f = { name: cxHit.name, region: cxHit.region, city: cxHit.city, place: place || cxHit.place || '', start: s, end: e, month: [], category: '축제', desc: '', confirmed: false, addedFrom: 'reopen' }; isNew = true; }
+    }
     if (!f) {
       const w = (fs.existsSync(PW) ? JSON.parse(fs.readFileSync(PW, 'utf8')) : []).find(x => x.name === name);
       if (!w) { console.log(`❌ 이름이 없음(한국어 목록·외국인 선호 대기열 모두): ${name}`); process.exit(1); }
@@ -157,7 +165,8 @@ async function verifyAll(urls, s, e) {
     const was = cands[name] ? cands[name].from : `${f.start}~${f.end}`;
     cands[name] = { start: s, end: e, place: place || '', sources: v.map(x => x.url), proposedAt: today, from: was };
     f.start = s; f.end = e; f.month = months(s, e); f.pending = true; if (place) f.place = place; changed++;
-    if (isNew) { L.push(f); console.log(`🆕 외국인 선호 대기열 → 한국어 목록에 새로 추가: ${name}`); }
+    if (isNew) { L.push(f); console.log(cxHit ? `♻️ 폐지 기록 해제(공식 재개최 발표) → 한국어 목록에 다시 추가: ${name}` : `🆕 외국인 선호 대기열 → 한국어 목록에 새로 추가: ${name}`); }
+    if (cxHit) { cxHit.lifted = { at: today, start: s, end: e, sources: v.map(x => x.url) }; fs.writeFileSync(PX, JSON.stringify(cxList, null, 1) + '\n'); }
     log.push({ at: today, name, propose: `${s}~${e}`, from: was, place: place || undefined, sources: v.map(x => x.url) });
     saveAll(); console.log(`📋 후보 등록·반영(미확정): ${name} ${was} → ${s}~${e} — 검증자(--approve)의 독립 확인을 기다림`); return;
   }
@@ -280,7 +289,9 @@ async function verifyAll(urls, s, e) {
   const line = f => { const nt = lastNote(f.name); return `- ${f.name} | 적힌 날짜 ${f.start}~${f.end} | ${f.city || ''} ${f.place || ''}${f.apiSource ? ' | 공공데이터 1곳' : ''}${nt ? ` | 지난 기록(${nt.at}): ${nt.note || nt.mismatch}` : ''}`; };
   // ⓪ 외국인 선호(외국어판 선정, intl-picks.js 자동) — 조사자는 이것부터. 외국어판 신뢰가 여기서 갈린다.
   const readA = p => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { return []; } };
-  const prio = new Set(readA(PP)); const wish = readA(PW).filter(w => !L.some(x => x.name === w.name) && !cands[w.name]);
+  // 폐지(--cancel) 축제는 외국어 대기열에 떠도 «새 축제»로 안 보여 준다(2026-12-31)
+  const cxNames = new Set(readA(path.join(__dirname, 'data', 'festival_cancelled.json')).filter(c => !c.lifted).map(c => norm(c.name)));
+  const prio = new Set(readA(PP)); const wish = readA(PW).filter(w => !L.some(x => x.name === w.name) && !cands[w.name] && !cxNames.has(norm(w.name)));
   const pf = L.filter(f => prio.has(f.name) && !f.confirmed && !cands[f.name]);
   console.log(`\n⭐ 조사 필요 ⓪ 외국인 선호 축제 — 먼저 할 것: 미확정 ${pf.length}건 + 한국어 목록에 없는 것 ${wish.length}건`);
   pf.forEach(f => console.log(line(f)));

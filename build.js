@@ -80,8 +80,17 @@ const PRUNE_NOINDEX = new Set((() => { try { return JSON.parse(require('fs').rea
 //    반드시 아래 readFileSync 들보다 위에 있어야 한다.
 require('./fix-data').repair();
 require('./verify-content').merge();
+// 🚫 2026-12-31 폐지·미개최 축제 차단(장남님: «완벽하게 잘못된 게 없도록») — 보성차밭빛축제가 미개최인데 «진행 중»으로 떴다.
+//    ① 공공데이터 원본(festivals_api·cltur_fstvl)에서 폐지 줄을 «파일째» 뺀다 — 이 파일을 직접 읽는 생성기가 많아서.
+//    ② 큐레이션(festivals.json)도 메모리에서 한 번 더 거른다(손편집·다른 경로로 다시 들어와도 안 나가게).
+//    ③ 빌드 끝에 결과물(fest.json·fest-live.json·검색 데이터)을 다시 훑어 남아 있으면 빌드 실패로 끝낸다(배포 안 됨).
+//    폐지 목록 = data/festival_cancelled.json + 로그 action 'cancel'·'removed'(ko-verified.cancelledNames). 재개최는 lifted 로 푼다.
+const KVC = require('./ko-verified');
+try { KVC.purgeFiles(); } catch (e) { console.log('⚠️ 폐지 축제 파일 정리 실패:', String(e.message).slice(0, 80)); }
+const CANCELLED = KVC.cancelledNames();
 
-const festivals = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/festivals.json'), 'utf8'));
+const festivals = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/festivals.json'), 'utf8'))
+  .filter(f => !(f && KVC.isCancelledTitle(f.name, CANCELLED) && (console.log(`🚫 폐지 축제 제외(festivals.json): ${f.name} — confirm-festivals.js --cancel 로 목록에서 빼야 함`), true)));
 const markets = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/markets.json'), 'utf8'));
 const posts = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/posts.json'), 'utf8'));
 // 2026-09-23: 홈 「축제 가이드」·/blog/ 목록이 posts.json «추가 순서»로 나와 최신 글(9/20·9/17…)이 맨 아래에 묻혀 있었다.
@@ -9252,3 +9261,26 @@ try {
 
 require('./geo.js').audit(ROOT);
 console.log('빌드 완료:', urls.length, '페이지');
+
+// 🚫 2026-12-31 폐지 축제 최종 점검 — 모든 쓰기(비동기 포함)가 끝난 뒤 결과물을 다시 훑는다.
+//    남아 있으면 종료 코드 1 → 예약작업의 «BUILD_DONE» 이 안 찍혀 배포(커밋·푸시)가 멈춘다. 정정 글(블로그)은 대상이 아니다.
+process.once('beforeExit', () => {
+  try {
+    const names = [...CANCELLED].filter(n => n.length >= 4);
+    if (!names.length) return;
+    const flat = t => KVC.norm(t);
+    const leaks = [];
+    const outs = ['fest.json', 'fest-live.json', 'hsearch.json', 'search/data.json', 'en/search/data.json', 'ja/search/data.json', 'zh/search/data.json', 'tw/search/data.json', 'es/search/data.json'];
+    for (const o of outs) { const p = path.join(ROOT, o); if (!fs.existsSync(p)) continue; const t = flat(fs.readFileSync(p, 'utf8')); names.forEach(n => { if (t.includes(n)) leaks.push(`${o} ← ${n}`); }); }
+    const fd = path.join(ROOT, 'festival');
+    if (fs.existsSync(fd)) for (const s of fs.readdirSync(fd)) {
+      const p = path.join(fd, s, 'index.html'); if (!fs.existsSync(p)) continue;
+      const h = fs.readFileSync(p, 'utf8').slice(0, 6000); const m = h.match(/<title>([^<]*)<\/title>/);
+      if (m && KVC.isCancelledTitle(m[1].split(/[|—·]/)[0], CANCELLED)) leaks.push(`festival/${s}/ ← ${m[1].slice(0, 40)}`);
+    }
+    if (leaks.length) {
+      console.log(`⛔ 폐지 축제가 결과물에 남아 있음 ${leaks.length}곳 — 빌드 실패로 끝냄(배포 안 됨):\n   ` + leaks.slice(0, 20).join('\n   '));
+      process.exitCode = 1;
+    } else console.log(`✓ 폐지 축제 최종 점검 통과(${names.length}건 차단 중)`);
+  } catch (e) { console.log('⚠️ 폐지 축제 최종 점검 생략:', String(e.message).slice(0, 80)); }
+});

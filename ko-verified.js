@@ -12,10 +12,47 @@ const norm = s => String(s || '').replace(/제\s*\d+\s*회|20\d\d|\(.*?\)|（.*?
 const d8 = s => String(s || '').replace(/\D/g, '').slice(0, 8);
 const today = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 
+// 폐지·미개최 이름 — ①로그 action:'removed'(옛 방식) ②로그 action:'cancel'(2026-12-31 --cancel) ③data/festival_cancelled.json.
+//   (2026-12-31 장남님: 보성차밭빛축제 — --cancel 은 'cancel' 로 적는데 여기선 'removed' 만 봐서 외국어판·국문 공공데이터엔 안 흘렀다.)
+//   재개최가 공식 확인되면 festival_cancelled.json 그 항목에 lifted:{at,sources} 가 붙고(confirm-festivals.js --propose), 그때부터 막지 않는다.
+function cancelledNames() {
+  const log = readJ('festival_confirm_log.json', []);
+  const cx = readJ('festival_cancelled.json', []);
+  const lifted = new Set((Array.isArray(cx) ? cx : []).filter(c => c && c.lifted).map(c => norm(c.name)));
+  const out = new Set();
+  (Array.isArray(log) ? log : []).filter(r => r && (r.action === 'removed' || r.action === 'cancel')).forEach(r => out.add(norm(r.name)));
+  (Array.isArray(cx) ? cx : []).filter(c => c && !c.lifted).forEach(c => out.add(norm(c.name)));
+  lifted.forEach(n => out.delete(n));
+  out.delete('');
+  return out;
+}
+// 제목 하나가 폐지 이름과 같은 축제인가 — intl-bridge 와 같은 규칙(같거나, 4자 이상끼리 포함)
+function isCancelledTitle(title, names) {
+  const n = norm(title); if (!n) return false;
+  for (const r of names || cancelledNames()) if (r === n || (r.length >= 4 && n.length >= 4 && (n.includes(r) || r.includes(n)))) return true;
+  return false;
+}
+// 공공데이터 원본 파일에서 폐지 축제 줄을 «제자리에서» 뺀다(build.js 맨 앞). 이 파일들을 직접 읽는 생성기가 많아
+//   메모리에서만 거르면 새는 곳이 생긴다 — 파일 자체를 깨끗하게 둔다. 바뀐 게 없으면 파일을 건드리지 않는다.
+function purgeFiles(opts = {}) {
+  const names = cancelledNames(); const res = {};
+  if (!names.size) return res;
+  for (const fn of ['festivals_api.json', 'cltur_fstvl.json']) {
+    const fp = D(fn); if (!fs.existsSync(fp)) continue;
+    let arr; try { arr = JSON.parse(fs.readFileSync(fp, 'utf8')); } catch (e) { continue; }
+    if (!Array.isArray(arr)) continue;
+    const gone = arr.filter(x => x && isCancelledTitle(x.title, names));
+    if (!gone.length) continue;
+    fs.writeFileSync(fp, JSON.stringify(arr.filter(x => !gone.includes(x))));
+    res[fn] = gone.map(x => x.title);
+    if (!opts.quiet) console.log(`🚫 폐지 축제 ${gone.length}줄 뺌 — ${fn}: ${res[fn].join(', ')}`);
+  }
+  return res;
+}
+
 function load() {
   const ko = readJ('festivals.json', []);
-  const log = readJ('festival_confirm_log.json', []);
-  const removed = new Set((Array.isArray(log) ? log : []).filter(r => r && r.action === 'removed').map(r => norm(r.name)));
+  const removed = cancelledNames();
   const T = today();
   const byName = {};   // norm(name) → 상태
   for (const f of ko) {
@@ -34,7 +71,7 @@ function load() {
 //   같은 이름이 여러 줄(작년·올해 회차)이면 시작일이 가장 늦은 한 줄에만 씌운다(중복 카드 방지).
 function applyToKoApi(list) {
   const V = load(); let n = 0; const before = list.length;
-  for (let i = list.length - 1; i >= 0; i--) if (V.removed.has(norm(list[i].title))) list.splice(i, 1);   // 제자리에서 뺀다(호출 쪽이 const 배열)
+  for (let i = list.length - 1; i >= 0; i--) if (isCancelledTitle(list[i].title, V.removed)) list.splice(i, 1);   // 제자리에서 뺀다(호출 쪽이 const 배열)
   const kept = list;
   const pick = {};
   kept.forEach(f => { const k = norm(f.title), v = V.byName[k];
@@ -47,4 +84,4 @@ function applyToKoApi(list) {
   return { list: kept, changed: n, removed: before - kept.length };
 }
 
-module.exports = { load, applyToKoApi, norm, d8 };
+module.exports = { load, applyToKoApi, norm, d8, cancelledNames, isCancelledTitle, purgeFiles };
