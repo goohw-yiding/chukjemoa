@@ -2116,5 +2116,23 @@
   "title": "광안리 M(Marvelous) 드론 라이트쇼 —  1월 1일 일정·가는 길·근처 맛집 | 축제모아",
   "end": "2026-12-31",
   "gone": "2026-12-31"
+ },
+ "/festival/komigwoldeu-summer-2026": {
+  "to": "/festival/",
+  "title": "코믹월드 SUMMER 2026",
+  "end": "20260719",
+  "gone": "2027-01-01"
+ },
+ "/festival/mungujeon-2026-yeoreum": {
+  "to": "/seoul/",
+  "title": "문구전 2026 여름",
+  "end": "20260705",
+  "gone": "2027-01-01"
+ },
+ "/festival/pocheonpetseuta": {
+  "to": "/pocheon/",
+  "title": "포천펫스타",
+  "end": "20261129",
+  "gone": "2027-01-01"
  }
 }

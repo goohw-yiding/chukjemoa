@@ -3111,6 +3111,16 @@
       "permanent": true
     },
     {
+      "source": "/festival/komigwoldeu-summer-2026",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/komigwoldeu-summer-2026/",
+      "destination": "/festival/",
+      "permanent": true
+    },
+    {
       "source": "/festival/miryang-maeunmat-chukje",
       "destination": "/festival/",
       "permanent": true
@@ -3118,6 +3128,16 @@
     {
       "source": "/festival/miryang-maeunmat-chukje/",
       "destination": "/festival/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/mungujeon-2026-yeoreum",
+      "destination": "/seoul/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/mungujeon-2026-yeoreum/",
+      "destination": "/seoul/",
       "permanent": true
     },
     {
@@ -3148,6 +3168,16 @@
     {
       "source": "/festival/oseullou-bintiji-maket/",
       "destination": "/incheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/pocheonpetseuta",
+      "destination": "/pocheon/",
+      "permanent": true
+    },
+    {
+      "source": "/festival/pocheonpetseuta/",
+      "destination": "/pocheon/",
       "permanent": true
     },
     {
